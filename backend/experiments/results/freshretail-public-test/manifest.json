@@ -1,0 +1,28 @@
+{
+  "command": "uv run python -I experiments/freshretail_test/run.py",
+  "cpu": "Apple M1 Pro",
+  "cpu_count": 8,
+  "dataset_revision": "c374e85975c82816c495acfa904cc55ab14a47d3",
+  "dataset_sha256": "6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d",
+  "packages": {
+    "catboost": "1.2.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1"
+  },
+  "pairs_sha256": "c024e7572de96a0206539a87535e94d344f9d47aec4b8fd0fc85c5c1f9ad032a",
+  "platform": "Darwin arm64",
+  "python": "3.12.2",
+  "source_sha256": {
+    "experiments/forecast_final/run.py": "cb1f52fc82dc193c1b67383ecc98d8c1058dec37cb751e582931619379b978e0",
+    "experiments/forecast_h1/model.py": "c4a9109f8e85d23ef2b42cac67a6528b6a79344a89661a688d149c9c6de62bcc",
+    "experiments/freshretail/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/freshretail/data.py": "7c3daf6df9c8f862bc2d3c94c0e21930112c15f40e1038a542bf0bcb54d71e75",
+    "experiments/freshretail/fetch.py": "917b15cc7f65ec1cbb0ba021078909e2e1bc53d026377b18cfef342b0608be52",
+    "experiments/freshretail/run.py": "96b1111b15989691c03f37bbc1070142990f92aea3c6cf71e776558f5369360a",
+    "experiments/freshretail_test/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/freshretail_test/run.py": "7964c60bbeaf4e083807c59ba7cc73de24bc8a89c9e5853f1df970106552f639",
+    "experiments/freshretail_test/verify.py": "04aa0564faa4a02a1fba8d364d3ee3f68f9dce3cc7f0e67df494544f3633b8a9"
+  },
+  "uv_lock_sha256": "bcf39b6a25132a4c91e8b5ca4017f8f0064a37a4e2a000c77a80c5aedc1b3c9f"
+}

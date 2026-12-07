@@ -1,0 +1,84 @@
+{
+  "name": "freshretail-public-test",
+  "protocol_fixed_at": "2026-12-04T06:12:53-05:00",
+  "data_origin": "real_public_dataset",
+  "dataset": {
+    "id": "Dingdong-Inc/FreshRetailNet-50K",
+    "revision": "c374e85975c82816c495acfa904cc55ab14a47d3",
+    "license": "CC BY 4.0",
+    "file": "data/train.parquet",
+    "sha256": "6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d",
+    "units": "sale_amount: дневные продажи после глобальной нормализации коэффициентом"
+  },
+  "task": "в конце дня D предсказать нормализованные продажи D+1",
+  "pairs": {
+    "file": "experiments/results/freshretail-val-pass1/pairs.csv",
+    "sha256": "c024e7572de96a0206539a87535e94d344f9d47aec4b8fd0fc85c5c1f9ad032a",
+    "count": 1000
+  },
+  "calendar": {
+    "history_from": "2024-03-28",
+    "train_targets": [
+      "2024-04-04",
+      "2024-06-18"
+    ],
+    "test": [
+      "2024-06-19",
+      "2024-06-25"
+    ],
+    "official_eval": "не скачивается и не читается; зарезервирован для финальной проверки"
+  },
+  "methods_order": [
+    "FourWeekMean",
+    "C2"
+  ],
+  "four_week_mean_lags": [
+    7,
+    14,
+    21,
+    28
+  ],
+  "features": [
+    "lag_1",
+    "lag_7",
+    "mean_7",
+    "zero_rate_7",
+    "weekday"
+  ],
+  "categorical_features": [
+    "weekday"
+  ],
+  "c2_params": {
+    "random_seed": 42,
+    "task_type": "CPU",
+    "thread_count": 4,
+    "loss_function": "RMSE",
+    "depth": 4,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 5,
+    "boosting_type": "Plain",
+    "iterations": 303,
+    "use_best_model": false
+  },
+  "fit": "одно обучение на всех целевых днях train_targets; 303 дерева; без ранней остановки; веса на test не меняются",
+  "forecasting": "на день вперёд: для даты T доступны продажи только до T-1; история пополняется после каждого завершившегося дня",
+  "postprocessing": "прогноз C2 не меньше 0; прогнозы сохраняются с 6 знаками, без округления до целых",
+  "primary_metric": "MAE по всем 7000 прогнозам в нормализованных единицах продаж",
+  "secondary_metrics": [
+    "относительная разница MAE",
+    "WAPE",
+    "смещение (прогноз - факт)",
+    "число пар (по сумме абсолютных ошибок за 7 дней) и дней (по MAE дня), где C2 точнее",
+    "в дни полного наличия: доля прогнозов ниже факта и среднее max(факт - прогноз, 0) по всем таким дням"
+  ],
+  "availability": {
+    "full": "stock_hour6_22_cnt == 0",
+    "absent": "stock_hour6_22_cnt > 0",
+    "use": "только разбор результатов, не признак"
+  },
+  "validation_reference": {
+    "dir": "experiments/results/freshretail-val-pass1",
+    "mae_reduction_percent": 14.289
+  },
+  "after_viewing": "кандидаты, признаки, параметры и метрики по результатам public test не меняются"
+}

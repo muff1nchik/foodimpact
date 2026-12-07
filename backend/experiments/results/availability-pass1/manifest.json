@@ -1,0 +1,28 @@
+{
+  "command": "uv run python -I experiments/availability/run.py",
+  "cpu": "Apple M1 Pro",
+  "cpu_count": 8,
+  "inputs": {
+    "config_sha256": "404ff5a8031e6ca600d0ee506ae31f5547c256c20209df090fabea8a5c85a383",
+    "pairs_sha256": "3c74241f93d9731964ed804277d5f5ac96a7fa62baed2f990d9ebe494a092ba7",
+    "saved_at": "2026-12-04T15:04:36-05:00"
+  },
+  "packages": {
+    "catboost": "1.2.10",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1"
+  },
+  "platform": "Darwin arm64",
+  "python": "3.12.2",
+  "source_sha256": {
+    "experiments/availability/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/availability/run.py": "d3fe1eb0b387c5c9266ec1bc8b47562b9251e2fc1d91b810825e410287e0ebe8",
+    "experiments/availability/select.py": "c63095568435961a6b1d7ee965c550ca608626742a75d38a365cf726d16281fe",
+    "experiments/availability/verify.py": "af3e8420432de02cfb15d01647b721f5068e3ce8f2da3146bef8af9ea30c7dfb",
+    "experiments/forecast_h1/model.py": "c4a9109f8e85d23ef2b42cac67a6528b6a79344a89661a688d149c9c6de62bcc",
+    "experiments/transfer_h1/run.py": "7c3e8ae3581adb3a8c6091381ab671186aecc1e5de37bfef6160de4c2b7c429d",
+    "experiments/transfer_margin/run.py": "4aadc522cf1f2ea8fa15ea4892db0bb0473cdb22058900af8bdcc0c3c3a4e3da"
+  },
+  "uv_lock_sha256": "2c850d43a633557f3290ca6e5d74c8979a2ddb66e21dc0a41dbb7a9662f9a4a1"
+}

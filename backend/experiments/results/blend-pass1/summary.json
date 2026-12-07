@@ -1,0 +1,435 @@
+{
+  "accuracy": {
+    "absent": {
+      "Blend_C2": {
+        "bias": 0.002403234835648931,
+        "mae": 0.42156015723483564,
+        "mean_underforecast": 0.20957846119959336,
+        "predictions": 5902,
+        "under_share": 0.5445611657065401,
+        "wape": 0.3536390500938234
+      },
+      "Blend_Hybrid": {
+        "bias": 0.007467844290071161,
+        "mae": 0.42085691138597087,
+        "mean_underforecast": 0.20669453354794987,
+        "predictions": 5902,
+        "under_share": 0.5464249406980685,
+        "wape": 0.35304911010612094
+      },
+      "C2": {
+        "bias": -0.01362734225686208,
+        "mae": 0.4292493690274483,
+        "mean_underforecast": 0.2214383556421552,
+        "predictions": 5902,
+        "under_share": 0.5496441884107083,
+        "wape": 0.36008938821910075
+      },
+      "Hybrid": {
+        "bias": -0.0009658117587258567,
+        "mae": 0.4276941309725517,
+        "mean_underforecast": 0.21432997136563875,
+        "predictions": 5902,
+        "under_share": 0.5521856997627923,
+        "wape": 0.35878472766481356
+      },
+      "MLP": {
+        "bias": 0.013090277871907826,
+        "mae": 0.42111640325313454,
+        "mean_underforecast": 0.20401306269061337,
+        "predictions": 5902,
+        "under_share": 0.5433751270755676,
+        "wape": 0.35326679305323044
+      },
+      "Ridge": {
+        "bias": -0.006299204676380892,
+        "mae": 0.4312155920027109,
+        "mean_underforecast": 0.2187573983395459,
+        "predictions": 5902,
+        "under_share": 0.5599796679091833,
+        "wape": 0.3617388164520852
+      }
+    },
+    "by_week": {
+      "official_eval_week": {
+        "Blend_C2": {
+          "bias": -0.018223099571428574,
+          "mae": 0.3853825861428572,
+          "mean_underforecast": 0.20180284285714284,
+          "predictions": 7000,
+          "under_share": 0.48857142857142855,
+          "wape": 0.3163204728675926
+        },
+        "Blend_Hybrid": {
+          "bias": -0.008423125857142855,
+          "mae": 0.3837156901428571,
+          "mean_underforecast": 0.196069408,
+          "predictions": 7000,
+          "under_share": 0.487,
+          "wape": 0.3149522913516129
+        },
+        "C2": {
+          "bias": -0.016558309714285714,
+          "mae": 0.39651516685714283,
+          "mean_underforecast": 0.2065367382857143,
+          "predictions": 7000,
+          "under_share": 0.4815714285714286,
+          "wape": 0.32545805023200963
+        },
+        "Hybrid": {
+          "bias": 0.007941604142857144,
+          "mae": 0.38845781442857147,
+          "mean_underforecast": 0.19025810514285715,
+          "predictions": 7000,
+          "under_share": 0.47785714285714287,
+          "wape": 0.31884460784537894
+        },
+        "MLP": {
+          "bias": -0.01933295257142857,
+          "mae": 0.3854378054285714,
+          "mean_underforecast": 0.202385379,
+          "predictions": 7000,
+          "under_share": 0.4928571428571429,
+          "wape": 0.31636579663466613
+        },
+        "Ridge": {
+          "bias": 0.004702183857142854,
+          "mae": 0.3940413107142857,
+          "mean_underforecast": 0.19466956342857145,
+          "predictions": 7000,
+          "under_share": 0.48142857142857143,
+          "wape": 0.32342751908438566
+        }
+      },
+      "public_test_week": {
+        "Blend_C2": {
+          "bias": -0.04117935342857144,
+          "mae": 0.383504722,
+          "mean_underforecast": 0.21234203771428573,
+          "predictions": 7000,
+          "under_share": 0.5172857142857142,
+          "wape": 0.3222508248535214
+        },
+        "Blend_Hybrid": {
+          "bias": -0.03471507414285715,
+          "mae": 0.3780835647142857,
+          "mean_underforecast": 0.20639931942857143,
+          "predictions": 7000,
+          "under_share": 0.5231428571428571,
+          "wape": 0.31769554220179413
+        },
+        "C2": {
+          "bias": -0.06805785728571428,
+          "mae": 0.39759701557142857,
+          "mean_underforecast": 0.23282743642857145,
+          "predictions": 7000,
+          "under_share": 0.5294285714285715,
+          "wape": 0.33409227807941116
+        },
+        "Hybrid": {
+          "bias": -0.05189713171428572,
+          "mae": 0.38414791685714283,
+          "mean_underforecast": 0.21802252428571428,
+          "predictions": 7000,
+          "under_share": 0.535,
+          "wape": 0.32279128775101823
+        },
+        "MLP": {
+          "bias": -0.02326036271428572,
+          "mae": 0.3789959055714286,
+          "mean_underforecast": 0.20112813414285713,
+          "predictions": 7000,
+          "under_share": 0.5134285714285715,
+          "wape": 0.31846216273316236
+        },
+        "Ridge": {
+          "bias": -0.05335613328571429,
+          "mae": 0.3881885532857143,
+          "mean_underforecast": 0.22077234328571427,
+          "predictions": 7000,
+          "under_share": 0.5422857142857143,
+          "wape": 0.3261865482193895
+        }
+      }
+    },
+    "comparisons": {
+      "Blend_C2_vs_MLP": {
+        "by_week": {
+          "official_eval_week": -5.52192857142253e-05,
+          "public_test_week": 0.004508816428571427
+        },
+        "checks": {
+          "beats": false,
+          "full_underforecast_within_5_percent": true,
+          "reduction_at_least_1_percent": false
+        },
+        "ci95": {
+          "high": 0.0074451557589286215,
+          "low": -0.0011157488142857412,
+          "replicates": 2000
+        },
+        "mae_difference": 0.002226798571428601,
+        "practical_gain": false,
+        "relative_percent": 0.582600829708464,
+        "seed_differences": {
+          "2024": 0.001959786714285705,
+          "42": 0.002226798571428601,
+          "7": 0.0011234697857142595
+        },
+        "weeks_better": 1
+      },
+      "Blend_Hybrid_vs_Blend_C2": {
+        "by_week": {
+          "official_eval_week": -0.0016668960000000843,
+          "public_test_week": -0.005421157285714295
+        },
+        "checks": {
+          "beats": true,
+          "full_underforecast_within_5_percent": true,
+          "reduction_at_least_1_percent": false
+        },
+        "ci95": {
+          "high": -8.665399464283657e-05,
+          "low": -0.008523054612499921,
+          "replicates": 2000
+        },
+        "mae_difference": -0.0035440266428571343,
+        "practical_gain": false,
+        "relative_percent": -0.9218585364394295,
+        "seed_differences": {
+          "2024": -0.00266569307142861,
+          "42": -0.0035440266428571343,
+          "7": -0.0034319862857142835
+        },
+        "weeks_better": 2
+      },
+      "Blend_Hybrid_vs_Hybrid": {
+        "by_week": {
+          "official_eval_week": -0.004742124285714355,
+          "public_test_week": -0.00606435214285711
+        },
+        "checks": {
+          "beats": true,
+          "full_underforecast_within_5_percent": true,
+          "reduction_at_least_1_percent": true
+        },
+        "ci95": {
+          "high": -0.0037839811232143242,
+          "low": -0.007137076116071476,
+          "replicates": 2000
+        },
+        "mae_difference": -0.005403238214285733,
+        "practical_gain": true,
+        "relative_percent": -1.3987051857081247,
+        "seed_differences": {
+          "2024": -0.00669112000000005,
+          "42": -0.005403238214285733,
+          "7": -0.004855795428571452
+        },
+        "weeks_better": 2
+      },
+      "Blend_Hybrid_vs_MLP": {
+        "by_week": {
+          "official_eval_week": -0.0017221152857143096,
+          "public_test_week": -0.0009123408571428682
+        },
+        "checks": {
+          "beats": true,
+          "full_underforecast_within_5_percent": true,
+          "reduction_at_least_1_percent": false
+        },
+        "ci95": {
+          "high": -0.0003037378035713646,
+          "low": -0.002382885273214294,
+          "replicates": 2000
+        },
+        "mae_difference": -0.0013172280714285334,
+        "practical_gain": false,
+        "relative_percent": -0.3446284622129998,
+        "seed_differences": {
+          "2024": -0.0007059063571429047,
+          "42": -0.0013172280714285334,
+          "7": -0.002308516500000024
+        },
+        "weeks_better": 2
+      },
+      "Hybrid_vs_MLP": {
+        "by_week": {
+          "official_eval_week": 0.0030200090000000457,
+          "public_test_week": 0.005152011285714242
+        },
+        "checks": {
+          "beats": false,
+          "full_underforecast_within_5_percent": true,
+          "reduction_at_least_1_percent": false
+        },
+        "ci95": {
+          "high": 0.006444858191071388,
+          "low": 0.0018386717392857301,
+          "replicates": 2000
+        },
+        "mae_difference": 0.004086010142857199,
+        "practical_gain": false,
+        "relative_percent": 1.0690292916339479,
+        "seed_differences": {
+          "2024": 0.005985213642857146,
+          "42": 0.004086010142857199,
+          "7": 0.002547278928571428
+        },
+        "weeks_better": 0
+      }
+    },
+    "decision": {
+      "add_hybrid": false,
+      "blend_hybrid_beats_blend_c2": true,
+      "blend_hybrid_beats_mlp": true,
+      "mae_leader": "Blend_Hybrid",
+      "practical_gain_over_blend_c2": false,
+      "practical_gain_over_mlp": false
+    },
+    "full": {
+      "Blend_C2": {
+        "bias": -0.05309966201531243,
+        "mae": 0.35739233255124725,
+        "mean_underforecast": 0.20524599728327983,
+        "predictions": 8098,
+        "under_share": 0.472585823660163,
+        "wape": 0.29462171685557603
+      },
+      "Blend_Hybrid": {
+        "bias": -0.04273186181773277,
+        "mae": 0.351777882563596,
+        "mean_underforecast": 0.19725487219066437,
+        "predictions": 8098,
+        "under_share": 0.4749320819955545,
+        "wape": 0.28999336100151085
+      },
+      "C2": {
+        "bias": -0.06321123672511732,
+        "mae": 0.37359292430229685,
+        "mean_underforecast": 0.21840208051370708,
+        "predictions": 8098,
+        "under_share": 0.47332674734502345,
+        "wape": 0.3079769170684572
+      },
+      "Hybrid": {
+        "bias": -0.037291735243269945,
+        "mae": 0.3561360037046184,
+        "mean_underforecast": 0.19671386947394418,
+        "predictions": 8098,
+        "under_share": 0.4730797727834033,
+        "wape": 0.29358604337291705
+      },
+      "MLP": {
+        "bias": -0.04635861039762905,
+        "mae": 0.3538660119782662,
+        "mean_underforecast": 0.20011231118794762,
+        "predictions": 8098,
+        "under_share": 0.47382069646826375,
+        "wape": 0.29171474172833034
+      },
+      "Ridge": {
+        "bias": -0.03746600889108422,
+        "mae": 0.3618886915287725,
+        "mean_underforecast": 0.19967735020992838,
+        "predictions": 8098,
+        "under_share": 0.4767843912077056,
+        "wape": 0.2983283576559002
+      }
+    },
+    "overall": {
+      "Blend_C2": {
+        "bias": -0.0297012265,
+        "mae": 0.38444365407142855,
+        "mean_underforecast": 0.2070724402857143,
+        "predictions": 14000,
+        "under_share": 0.5029285714285714,
+        "wape": 0.3192508704464716
+      },
+      "Blend_Hybrid": {
+        "bias": -0.0215691,
+        "mae": 0.3808996274285714,
+        "mean_underforecast": 0.2012343637142857,
+        "predictions": 14000,
+        "under_share": 0.5050714285714286,
+        "wape": 0.3163078290446036
+      },
+      "C2": {
+        "bias": -0.0423080835,
+        "mae": 0.3970560912142857,
+        "mean_underforecast": 0.21968208735714287,
+        "predictions": 14000,
+        "under_share": 0.5055,
+        "wape": 0.32972452892324916
+      },
+      "Hybrid": {
+        "bias": -0.021977763785714286,
+        "mae": 0.38630286564285715,
+        "mean_underforecast": 0.20414031471428573,
+        "predictions": 14000,
+        "under_share": 0.5064285714285715,
+        "wape": 0.3207948025838257
+      },
+      "MLP": {
+        "bias": -0.021296657642857146,
+        "mae": 0.38221685549999995,
+        "mean_underforecast": 0.20175675657142855,
+        "predictions": 14000,
+        "under_share": 0.5031428571428571,
+        "wape": 0.3174016855926999
+      },
+      "Ridge": {
+        "bias": -0.02432697471428572,
+        "mae": 0.391114932,
+        "mean_underforecast": 0.20772095335714286,
+        "predictions": 14000,
+        "under_share": 0.5118571428571429,
+        "wape": 0.3247908533883959
+      }
+    },
+    "seeds": {
+      "Blend_C2": {
+        "2024": 0.3822774387142857,
+        "42": 0.38444365407142855,
+        "7": 0.3848790565
+      },
+      "Blend_Hybrid": {
+        "2024": 0.3796117456428571,
+        "42": 0.3808996274285714,
+        "7": 0.3814470702142857
+      },
+      "Hybrid": {
+        "2024": 0.38630286564285715,
+        "42": 0.38630286564285715,
+        "7": 0.38630286564285715
+      },
+      "MLP": {
+        "2024": 0.380317652,
+        "42": 0.38221685549999995,
+        "7": 0.3837555867142857
+      }
+    }
+  },
+  "label": "проверка переноса на новые пары: отложенные пары новые, но недели 19.06–02.07 уже использовались на других парах",
+  "transfer": {
+    "Blend_C2_vs_MLP": {
+      "alternative": "снижение не доказано",
+      "changes": true,
+      "main": "доли разошлись"
+    },
+    "Blend_Hybrid_vs_Blend_C2": {
+      "alternative": "риск снижен",
+      "changes": true,
+      "main": "снижение не доказано"
+    },
+    "Blend_Hybrid_vs_MLP": {
+      "alternative": "снижение не доказано",
+      "changes": false,
+      "main": "снижение не доказано"
+    }
+  },
+  "weights": {
+    "Blend_C2": 0.4,
+    "Blend_Hybrid": 0.4
+  }
+}

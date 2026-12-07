@@ -1,0 +1,16 @@
+{
+  "columns_read": [
+    "store_id",
+    "product_id"
+  ],
+  "config_sha256": "404ff5a8031e6ca600d0ee506ae31f5547c256c20209df090fabea8a5c85a383",
+  "count": 1000,
+  "disjoint_from_sha256": {
+    "experiments/forecast_hybrid/heldout_pairs.csv": "cf73ed848f48b669ce50c0ede396febbf0099616fa764031b5044995edb9acb1",
+    "experiments/results/freshretail-val-pass1/pairs.csv": "c024e7572de96a0206539a87535e94d344f9d47aec4b8fd0fc85c5c1f9ad032a",
+    "experiments/transfer_margin/check_pairs.csv": "102c4f90a7ffc886eeb07efd9da2a57fc00dd67bfb4bed54da03f6a149bdc096"
+  },
+  "file": "experiments/availability/heldout_pairs.csv",
+  "saved_at": "2026-12-04T15:04:36-05:00",
+  "sha256": "3c74241f93d9731964ed804277d5f5ac96a7fa62baed2f990d9ebe494a092ba7"
+}

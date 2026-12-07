@@ -1,0 +1,140 @@
+{
+  "after_viewing": "фактический результат фиксируется при любом исходе; кандидаты, признаки, параметры, пары, метрики и критерии не меняются; подключение к демо — отдельным этапом после ревью",
+  "availability": {
+    "absent": "stock_hour6_22_cnt > 0",
+    "full": "stock_hour6_22_cnt == 0",
+    "use": "только разбор результатов, не признак"
+  },
+  "bootstrap": {
+    "interval": "2,5–97,5 перцентили разницы MAE",
+    "replicates": 2000,
+    "seed": 20261204,
+    "unit": "пара"
+  },
+  "c2": "параметры и 303 дерева из конфига C2 недели; обучение на всех целевых днях недели; без ранней остановки",
+  "candidates_order": [
+    "FourWeekMean",
+    "Ridge",
+    "C2",
+    "Hybrid"
+  ],
+  "categorical_features": [
+    "weekday"
+  ],
+  "check_weeks": {
+    "official_eval_week": {
+      "c2_config": "experiments/freshretail_eval/config.json",
+      "c2_config_sha256": "959ff7f0d9a1b2a4f8a848340b27193f84adcd851663d2c10a49ff9acc0538f1",
+      "dates": [
+        "2024-06-26",
+        "2024-07-02"
+      ],
+      "reproduction_reference": "experiments/results/freshretail-official-eval/predictions.csv",
+      "reproduction_sha256": "6989ef30c4e7bd988aa2460882b2d7f26eb25ae0648fa32d39f0573bf1918451",
+      "train_targets": [
+        "2024-04-04",
+        "2024-06-25"
+      ]
+    },
+    "public_test_week": {
+      "c2_config": "experiments/freshretail_test/config.json",
+      "c2_config_sha256": "05cdd5455e3d9bb57d5a81551d8dfeb1fef17777852a67d07f217cccae484dd4",
+      "dates": [
+        "2024-06-19",
+        "2024-06-25"
+      ],
+      "reproduction_reference": "experiments/results/freshretail-public-test/predictions.csv",
+      "reproduction_sha256": "3ea13196260efd7f58bb1c682a84f504d093e02f2e84c7011bdbf67e33ffd694",
+      "train_targets": [
+        "2024-04-04",
+        "2024-06-18"
+      ]
+    }
+  },
+  "data_origin": "real_public_dataset",
+  "dataset": {
+    "eval_sha256": "1b118840664280c6b88bffc84c80ee1f54c05d911e354b7599e5da10995e960e",
+    "id": "Dingdong-Inc/FreshRetailNet-50K",
+    "license": "CC BY 4.0",
+    "revision": "c374e85975c82816c495acfa904cc55ab14a47d3",
+    "train_sha256": "6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d",
+    "units": "sale_amount: дневные продажи после глобальной нормализации коэффициентом"
+  },
+  "decision": {
+    "beats_both": "MAE Hybrid строго ниже MAE Ridge и MAE C2 (6 знаков)",
+    "stable_and_worth_it": [
+      "95 % бутстреп-интервал разницы MAE (Hybrid − X) целиком ниже 0 для X = Ridge и X = C2",
+      "снижение MAE относительно лучшего из Ridge и C2 не меньше 1,0 %",
+      "Hybrid точнее лучшего из Ridge и C2 в каждой из двух недель",
+      "Hybrid точнее лучшего из Ridge и C2 не менее чем в 10 из 14 дней",
+      "средний недопрогноз при полном наличии не больше, чем у лучшего из Ridge и C2, более чем на 5 %"
+    ],
+    "threshold_note": "порог 1 % и допуск 5 % заданы до расчёта как минимальная практическая значимость; они не выведены из данных",
+    "verdict": "«выигрыш устойчив и оправдывает сложность» — если beats_both и выполнены все пункты; «гибрид точнее, но выигрыш не прошёл критерии» — если beats_both без всех пунктов; иначе «гибрид не обходит обоих»"
+  },
+  "features": [
+    "lag_1",
+    "lag_7",
+    "mean_7",
+    "zero_rate_7",
+    "weekday"
+  ],
+  "forecasting": "на дату D признаки всех кандидатов строятся из продаж до D-1 включительно; история пополняется после каждого завершившегося дня; модели внутри недели не переобучаются",
+  "four_week_mean_lags": [
+    7,
+    14,
+    21,
+    28
+  ],
+  "heldout_pairs": {
+    "count": 1000,
+    "disjoint_from": [
+      "experiments/results/freshretail-val-pass1/pairs.csv",
+      "experiments/transfer_margin/check_pairs.csv"
+    ],
+    "file": "experiments/forecast_hybrid/heldout_pairs.csv",
+    "first_rank": 2001,
+    "lock": "experiments/forecast_hybrid/heldout_pairs.lock.json",
+    "replacement": "запрещена; при отсутствии пары в eval или неполной истории — остановка до расчёта",
+    "rule": "все пары train ранжируются по sha256('20261204:store_id:product_id'); ранги 1–1000 — исходные, 1001–2000 — проверочные эксперимента со страховым запасом; отложенные — ранги 2001–3000",
+    "selection_reads": "только store_id и product_id"
+  },
+  "hybrid": {
+    "formula": "Hybrid = max(Ridge + R, 0), R — прогноз CatBoost остатка «факт − прогноз Ridge»",
+    "oof": {
+      "block_days": 7,
+      "blocks": 7,
+      "rule": "последние 49 целевых дней обучения недели делятся на 7 последовательных блоков по 7 дней; для каждого блока Ridge обучается заново только на целевых днях раньше начала блока (с 2024-04-04) и прогнозирует блок"
+    },
+    "residual_model": "CatBoost с параметрами C2 (глубина 4, lr 0.05, l2 5, RMSE, 303 дерева, без ранней остановки, seed 42), те же 5 признаков, обучение на строках 49 блоков исходных пар",
+    "residual_target": "факт − Ridge_oof, где Ridge_oof = max(сырой прогноз Ridge, 0), как у публикуемого прогноза Ridge",
+    "test_time": "Ridge для гибрида — тот же Ridge, что публикуется как кандидат (обучен на всех целевых днях недели)"
+  },
+  "name": "forecast-hybrid-pass1",
+  "postprocessing": "все прогнозы не меньше 0 и сохраняются с 6 знаками, без округления до целых; метрики считаются по сохранённым значениям",
+  "primary_metric": "MAE по всем прогнозам двух недель на отложенных парах (14 000 на кандидата), нормализованные единицы; меньше — лучше",
+  "protocol_fixed_at": "2026-12-04T14:53:00-05:00",
+  "question": "обходит ли Ridge + CatBoost на остатках и Ridge, и C2 по MAE, и достаточно ли устойчив выигрыш для дополнительной сложности",
+  "reproduction_rule": "до прогноза отложенных пар C2, переобученный на исходных парах, прогнозирует исходные пары той же недели; расхождение с сохранёнными прогнозами должно быть <= 1e-6, иначе остановка",
+  "result_label": "проверка переноса на новые пары: отложенные пары новые, но недели 19.06–02.07 уже использовались на других парах",
+  "ridge": {
+    "alpha": 1.0,
+    "encoding": "lag_1, lag_7, mean_7, zero_rate_7 стандартизуются средним и стандартным отклонением обучающих строк; weekday — 6 индикаторов (понедельник — базовый); свободный член без штрафа",
+    "solver": "точное решение нормальных уравнений (numpy), без подбора alpha",
+    "train_targets": "те же целевые дни, что у C2 для этой недели"
+  },
+  "secondary_metrics": [
+    "WAPE",
+    "смещение (прогноз − факт)",
+    "MAE по неделям и по дням; число дней, где Hybrid точнее Ridge и C2",
+    "по парам: сумма абсолютных ошибок за 14 дней — число пар лучше / равно / хуже",
+    "при полном наличии (stock_hour6_22_cnt == 0): доля прогнозов ниже факта и средний недопрогноз = среднее max(факт − прогноз, 0) по всем таким дням"
+  ],
+  "task": "в конце дня D-1 предсказать нормализованные продажи дня D",
+  "training_pairs": {
+    "count": 1000,
+    "file": "experiments/results/freshretail-val-pass1/pairs.csv",
+    "note": "исходные пары (ранги 1–1000); все модели обучаются только на них",
+    "sha256": "c024e7572de96a0206539a87535e94d344f9d47aec4b8fd0fc85c5c1f9ad032a"
+  }
+}

@@ -1,0 +1,672 @@
+{
+  "availability": {
+    "absent": {
+      "Blend": {
+        "actual_sum": 6325.3,
+        "bias": -0.013235,
+        "mae": 0.391717,
+        "over_share": 0.46522,
+        "pairs": 956,
+        "predictions": 5851,
+        "under_share": 0.53478,
+        "wape": 0.362344
+      },
+      "C2": {
+        "actual_sum": 6325.3,
+        "bias": -0.010949,
+        "mae": 0.381008,
+        "over_share": 0.47838,
+        "pairs": 956,
+        "predictions": 5851,
+        "under_share": 0.52162,
+        "wape": 0.352438
+      },
+      "FourWeekMean": {
+        "actual_sum": 6325.3,
+        "bias": -0.015522,
+        "mae": 0.441257,
+        "over_share": 0.442488,
+        "pairs": 956,
+        "predictions": 5851,
+        "under_share": 0.530508,
+        "wape": 0.40817
+      }
+    },
+    "absent_all_16_hours": {
+      "Blend": {
+        "actual_sum": 12.9,
+        "bias": 0.802843,
+        "mae": 0.805802,
+        "over_share": 0.994652,
+        "pairs": 191,
+        "predictions": 374,
+        "under_share": 0.005348,
+        "wape": 23.361999
+      },
+      "C2": {
+        "actual_sum": 12.9,
+        "bias": 0.778861,
+        "mae": 0.782453,
+        "over_share": 0.989305,
+        "pairs": 191,
+        "predictions": 374,
+        "under_share": 0.010695,
+        "wape": 22.685081
+      },
+      "FourWeekMean": {
+        "actual_sum": 12.9,
+        "bias": 0.826825,
+        "mae": 0.830434,
+        "over_share": 0.989305,
+        "pairs": 191,
+        "predictions": 374,
+        "under_share": 0.010695,
+        "wape": 24.076163
+      }
+    },
+    "full": {
+      "Blend": {
+        "actual_sum": 8257.31,
+        "bias": -0.005394,
+        "mae": 0.345796,
+        "over_share": 0.55516,
+        "pairs": 990,
+        "predictions": 8149,
+        "under_share": 0.44484,
+        "wape": 0.341261
+      },
+      "C2": {
+        "actual_sum": 8257.31,
+        "bias": -0.000902,
+        "mae": 0.335799,
+        "over_share": 0.565468,
+        "pairs": 990,
+        "predictions": 8149,
+        "under_share": 0.434532,
+        "wape": 0.331395
+      },
+      "FourWeekMean": {
+        "actual_sum": 8257.31,
+        "bias": -0.009887,
+        "mae": 0.394131,
+        "over_share": 0.526322,
+        "pairs": 990,
+        "predictions": 8149,
+        "under_share": 0.446558,
+        "wape": 0.388961
+      }
+    },
+    "full_all_24_hours": {
+      "Blend": {
+        "actual_sum": 6166.57,
+        "bias": -0.009675,
+        "mae": 0.350063,
+        "over_share": 0.545089,
+        "pairs": 953,
+        "predictions": 5966,
+        "under_share": 0.454911,
+        "wape": 0.338677
+      },
+      "C2": {
+        "actual_sum": 6166.57,
+        "bias": -0.004,
+        "mae": 0.336242,
+        "over_share": 0.553302,
+        "pairs": 953,
+        "predictions": 5966,
+        "under_share": 0.446698,
+        "wape": 0.325305
+      },
+      "FourWeekMean": {
+        "actual_sum": 6166.57,
+        "bias": -0.015349,
+        "mae": 0.403079,
+        "over_share": 0.521287,
+        "pairs": 953,
+        "predictions": 5966,
+        "under_share": 0.453235,
+        "wape": 0.389969
+      }
+    },
+    "full_with_sales": {
+      "Blend": {
+        "actual_sum": 8257.31,
+        "bias": -0.016072,
+        "mae": 0.34157,
+        "over_share": 0.546988,
+        "pairs": 989,
+        "predictions": 8002,
+        "under_share": 0.453012,
+        "wape": 0.331009
+      },
+      "C2": {
+        "actual_sum": 8257.31,
+        "bias": -0.011381,
+        "mae": 0.331505,
+        "over_share": 0.557486,
+        "pairs": 989,
+        "predictions": 8002,
+        "under_share": 0.442514,
+        "wape": 0.321255
+      },
+      "FourWeekMean": {
+        "actual_sum": 8257.31,
+        "bias": -0.020763,
+        "mae": 0.390677,
+        "over_share": 0.517621,
+        "pairs": 989,
+        "predictions": 8002,
+        "under_share": 0.454761,
+        "wape": 0.378597
+      }
+    }
+  },
+  "by_date": {
+    "2024-06-05": {
+      "Blend": {
+        "actual_sum": 923.35,
+        "bias": -0.014871,
+        "mae": 0.34176,
+        "over_share": 0.498,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.502,
+        "wape": 0.370131
+      },
+      "C2": {
+        "actual_sum": 923.35,
+        "bias": 0.00317,
+        "mae": 0.336249,
+        "over_share": 0.507,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.493,
+        "wape": 0.364162
+      },
+      "FourWeekMean": {
+        "actual_sum": 923.35,
+        "bias": -0.032913,
+        "mae": 0.376522,
+        "over_share": 0.456,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.518,
+        "wape": 0.407779
+      }
+    },
+    "2024-06-06": {
+      "Blend": {
+        "actual_sum": 845.33,
+        "bias": 0.06488,
+        "mae": 0.301088,
+        "over_share": 0.552,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.448,
+        "wape": 0.356177
+      },
+      "C2": {
+        "actual_sum": 845.33,
+        "bias": 0.086963,
+        "mae": 0.302459,
+        "over_share": 0.585,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.415,
+        "wape": 0.3578
+      },
+      "FourWeekMean": {
+        "actual_sum": 845.33,
+        "bias": 0.042797,
+        "mae": 0.332517,
+        "over_share": 0.519,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.452,
+        "wape": 0.393358
+      }
+    },
+    "2024-06-07": {
+      "Blend": {
+        "actual_sum": 922.96,
+        "bias": 0.028251,
+        "mae": 0.336094,
+        "over_share": 0.573,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.427,
+        "wape": 0.364148
+      },
+      "C2": {
+        "actual_sum": 922.96,
+        "bias": 0.029517,
+        "mae": 0.320227,
+        "over_share": 0.587,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.413,
+        "wape": 0.346956
+      },
+      "FourWeekMean": {
+        "actual_sum": 922.96,
+        "bias": 0.026985,
+        "mae": 0.380585,
+        "over_share": 0.553,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.426,
+        "wape": 0.412353
+      }
+    },
+    "2024-06-08": {
+      "Blend": {
+        "actual_sum": 1152.43,
+        "bias": 0.034273,
+        "mae": 0.409799,
+        "over_share": 0.529,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.471,
+        "wape": 0.355596
+      },
+      "C2": {
+        "actual_sum": 1152.43,
+        "bias": 0.023691,
+        "mae": 0.38812,
+        "over_share": 0.538,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.462,
+        "wape": 0.336784
+      },
+      "FourWeekMean": {
+        "actual_sum": 1152.43,
+        "bias": 0.044855,
+        "mae": 0.471335,
+        "over_share": 0.503,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.469,
+        "wape": 0.408992
+      }
+    },
+    "2024-06-09": {
+      "Blend": {
+        "actual_sum": 1097.58,
+        "bias": 0.165983,
+        "mae": 0.407502,
+        "over_share": 0.645,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.355,
+        "wape": 0.371273
+      },
+      "C2": {
+        "actual_sum": 1097.58,
+        "bias": 0.121686,
+        "mae": 0.373094,
+        "over_share": 0.628,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.372,
+        "wape": 0.339924
+      },
+      "FourWeekMean": {
+        "actual_sum": 1097.58,
+        "bias": 0.21028,
+        "mae": 0.48868,
+        "over_share": 0.63,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.35,
+        "wape": 0.445234
+      }
+    },
+    "2024-06-10": {
+      "Blend": {
+        "actual_sum": 1283.52,
+        "bias": -0.332534,
+        "mae": 0.492629,
+        "over_share": 0.287,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.713,
+        "wape": 0.383811
+      },
+      "C2": {
+        "actual_sum": 1283.52,
+        "bias": -0.362236,
+        "mae": 0.498221,
+        "over_share": 0.265,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.735,
+        "wape": 0.388168
+      },
+      "FourWeekMean": {
+        "actual_sum": 1283.52,
+        "bias": -0.302833,
+        "mae": 0.516773,
+        "over_share": 0.334,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.648,
+        "wape": 0.402621
+      }
+    },
+    "2024-06-11": {
+      "Blend": {
+        "actual_sum": 1034.12,
+        "bias": -0.032574,
+        "mae": 0.352428,
+        "over_share": 0.495,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.505,
+        "wape": 0.3408
+      },
+      "C2": {
+        "actual_sum": 1034.12,
+        "bias": -0.008685,
+        "mae": 0.351687,
+        "over_share": 0.529,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.471,
+        "wape": 0.340083
+      },
+      "FourWeekMean": {
+        "actual_sum": 1034.12,
+        "bias": -0.056463,
+        "mae": 0.391022,
+        "over_share": 0.457,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.519,
+        "wape": 0.378121
+      }
+    },
+    "2024-06-12": {
+      "Blend": {
+        "actual_sum": 917.52,
+        "bias": 0.007198,
+        "mae": 0.331636,
+        "over_share": 0.528,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.472,
+        "wape": 0.361449
+      },
+      "C2": {
+        "actual_sum": 917.52,
+        "bias": 0.030764,
+        "mae": 0.325131,
+        "over_share": 0.555,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.445,
+        "wape": 0.354358
+      },
+      "FourWeekMean": {
+        "actual_sum": 917.52,
+        "bias": -0.016368,
+        "mae": 0.372997,
+        "over_share": 0.482,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.485,
+        "wape": 0.406528
+      }
+    },
+    "2024-06-13": {
+      "Blend": {
+        "actual_sum": 908.84,
+        "bias": -0.005794,
+        "mae": 0.294143,
+        "over_share": 0.534,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.466,
+        "wape": 0.323646
+      },
+      "C2": {
+        "actual_sum": 908.84,
+        "bias": 0.018297,
+        "mae": 0.290931,
+        "over_share": 0.56,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.44,
+        "wape": 0.320113
+      },
+      "FourWeekMean": {
+        "actual_sum": 908.84,
+        "bias": -0.029885,
+        "mae": 0.342305,
+        "over_share": 0.482,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.48,
+        "wape": 0.376639
+      }
+    },
+    "2024-06-14": {
+      "Blend": {
+        "actual_sum": 939.35,
+        "bias": 0.024665,
+        "mae": 0.333861,
+        "over_share": 0.548,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.452,
+        "wape": 0.355417
+      },
+      "C2": {
+        "actual_sum": 939.35,
+        "bias": 0.042257,
+        "mae": 0.32809,
+        "over_share": 0.561,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.439,
+        "wape": 0.349273
+      },
+      "FourWeekMean": {
+        "actual_sum": 939.35,
+        "bias": 0.007073,
+        "mae": 0.376408,
+        "over_share": 0.508,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.465,
+        "wape": 0.400711
+      }
+    },
+    "2024-06-15": {
+      "Blend": {
+        "actual_sum": 1238.39,
+        "bias": -0.032748,
+        "mae": 0.400345,
+        "over_share": 0.453,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.547,
+        "wape": 0.323278
+      },
+      "C2": {
+        "actual_sum": 1238.39,
+        "bias": -0.042128,
+        "mae": 0.382349,
+        "over_share": 0.482,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.518,
+        "wape": 0.308747
+      },
+      "FourWeekMean": {
+        "actual_sum": 1238.39,
+        "bias": -0.023368,
+        "mae": 0.480697,
+        "over_share": 0.428,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.547,
+        "wape": 0.388163
+      }
+    },
+    "2024-06-16": {
+      "Blend": {
+        "actual_sum": 1269.39,
+        "bias": -0.027497,
+        "mae": 0.420362,
+        "over_share": 0.524,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.476,
+        "wape": 0.331153
+      },
+      "C2": {
+        "actual_sum": 1269.39,
+        "bias": -0.006501,
+        "mae": 0.397635,
+        "over_share": 0.547,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.453,
+        "wape": 0.313249
+      },
+      "FourWeekMean": {
+        "actual_sum": 1269.39,
+        "bias": -0.048493,
+        "mae": 0.491312,
+        "over_share": 0.469,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.501,
+        "wape": 0.387046
+      }
+    },
+    "2024-06-17": {
+      "Blend": {
+        "actual_sum": 997.03,
+        "bias": 0.054997,
+        "mae": 0.334381,
+        "over_share": 0.59,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.41,
+        "wape": 0.335377
+      },
+      "C2": {
+        "actual_sum": 997.03,
+        "bias": 0.041227,
+        "mae": 0.327192,
+        "over_share": 0.558,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.442,
+        "wape": 0.328167
+      },
+      "FourWeekMean": {
+        "actual_sum": 997.03,
+        "bias": 0.068767,
+        "mae": 0.379568,
+        "over_share": 0.586,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.386,
+        "wape": 0.380698
+      }
+    },
+    "2024-06-18": {
+      "Blend": {
+        "actual_sum": 1052.8,
+        "bias": -0.055628,
+        "mae": 0.353803,
+        "over_share": 0.49,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.51,
+        "wape": 0.336059
+      },
+      "C2": {
+        "actual_sum": 1052.8,
+        "bias": -0.049429,
+        "mae": 0.34432,
+        "over_share": 0.505,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.495,
+        "wape": 0.327051
+      },
+      "FourWeekMean": {
+        "actual_sum": 1052.8,
+        "bias": -0.061827,
+        "mae": 0.392842,
+        "over_share": 0.471,
+        "pairs": 1000,
+        "predictions": 1000,
+        "under_share": 0.497,
+        "wape": 0.373141
+      }
+    }
+  },
+  "overall": {
+    "Blend": {
+      "actual_sum": 14582.61,
+      "bias": -0.008671,
+      "mae": 0.364988,
+      "over_share": 0.517571,
+      "pairs": 1000,
+      "predictions": 14000,
+      "under_share": 0.482429,
+      "wape": 0.350406
+    },
+    "C2": {
+      "actual_sum": 14582.61,
+      "bias": -0.005101,
+      "mae": 0.354693,
+      "over_share": 0.529071,
+      "pairs": 1000,
+      "predictions": 14000,
+      "under_share": 0.470929,
+      "wape": 0.340522
+    },
+    "FourWeekMean": {
+      "actual_sum": 14582.61,
+      "bias": -0.012242,
+      "mae": 0.413826,
+      "over_share": 0.491286,
+      "pairs": 1000,
+      "predictions": 14000,
+      "under_share": 0.481643,
+      "wape": 0.397293
+    }
+  },
+  "selection": {
+    "blend_helped": false,
+    "blend_mae_minus_best_component": 0.010295,
+    "winner": "C2",
+    "winner_mae_reduction_percent_vs_four_week_mean": 14.289
+  },
+  "versus_four_week_mean": {
+    "Blend": {
+      "days": 14,
+      "days_better": 14,
+      "mae_change": -0.048838,
+      "mae_reduction_percent": 11.802,
+      "pairs_better": 817,
+      "pairs_equal": 0,
+      "pairs_worse": 183
+    },
+    "C2": {
+      "days": 14,
+      "days_better": 14,
+      "mae_change": -0.059133,
+      "mae_reduction_percent": 14.289,
+      "pairs_better": 699,
+      "pairs_equal": 0,
+      "pairs_worse": 301
+    }
+  }
+}

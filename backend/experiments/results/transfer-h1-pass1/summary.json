@@ -1,0 +1,1700 @@
+{
+  "official_eval": {
+    "input_rows": 7000,
+    "scenarios": {
+      "0.75": {
+        "all_days": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.21585714285714283,
+              "needed_for_sales": -280.530421,
+              "spare_left": 105.41565324999999,
+              "transfer": -385.94607425,
+              "transfer_error": -175.11476774999994,
+              "transferred_spare": -105.41565325
+            },
+            "spare_per_needed": 0.3757726269907819,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 11,
+              "excess_share": 0.0015714285714285715,
+              "excess_share_of_transfer_days": 0.5,
+              "needed_for_sales": 0.7502202499999993,
+              "needed_share_of_transfer": 0.60398347020277,
+              "pair_days": 7000,
+              "sales": 8226.587,
+              "shortage_anyway": 2675.4569137500002,
+              "spare": 664.48462075,
+              "spare_captured_share": 0.0007402733406302088,
+              "spare_left": 663.9927205,
+              "stock": 6215.614707,
+              "transfer": 1.242120499999999,
+              "transfer_days": 22,
+              "transfer_error": 664.74294075,
+              "transferred_spare": 0.4919002499999998,
+              "zero_stock_days": 9
+            },
+            "FourWeekMean": {
+              "excess_days": 1522,
+              "excess_share": 0.21742857142857142,
+              "excess_share_of_transfer_days": 0.7560854446100348,
+              "needed_for_sales": 281.28064125,
+              "needed_share_of_transfer": 0.7264700862887039,
+              "pair_days": 7000,
+              "sales": 8226.587,
+              "shortage_anyway": 2675.4569137500002,
+              "spare": 664.48462075,
+              "spare_captured_share": 0.1593830017923707,
+              "spare_left": 558.57706725,
+              "stock": 6215.614707,
+              "transfer": 387.18819475,
+              "transfer_days": 2013,
+              "transfer_error": 839.8577085,
+              "transferred_spare": 105.9075535,
+              "zero_stock_days": 9
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.0015714285714285715,
+            "excess_share_scaled_four_week": 0.00042857142857142855,
+            "multiplier": 47.172340000000034,
+            "needed_difference_c2_minus_scaled": 0.3223852500000002,
+            "needed_for_sales_c2": 0.7502202499999993,
+            "needed_for_sales_scaled_four_week": 0.4278349999999991,
+            "transfer": 1.242120499999999
+          }
+        },
+        "full": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.21133896260554885,
+              "needed_for_sales": -158.68225725,
+              "spare_left": 65.60694425000003,
+              "transfer": -224.28920150000002,
+              "transfer_error": -93.075313,
+              "transferred_spare": -65.60694425
+            },
+            "spare_per_needed": 0.413448518989983,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 5,
+              "excess_share": 0.0012062726176115801,
+              "excess_share_of_transfer_days": 0.5555555555555556,
+              "needed_for_sales": 0.3480244999999997,
+              "needed_share_of_transfer": 0.7906808464233297,
+              "pair_days": 4145,
+              "sales": 4925.257,
+              "shortage_anyway": 1559.6465475,
+              "spare": 297.70324775,
+              "spare_captured_share": 0.000309481003974032,
+              "spare_left": 297.61111425,
+              "stock": 3663.31370025,
+              "transfer": 0.44015799999999966,
+              "transfer_days": 9,
+              "transfer_error": 297.95913875,
+              "transferred_spare": 0.09213349999999998,
+              "zero_stock_days": 7
+            },
+            "FourWeekMean": {
+              "excess_days": 881,
+              "excess_share": 0.21254523522316043,
+              "excess_share_of_transfer_days": 0.7335553705245629,
+              "needed_for_sales": 159.03028175,
+              "needed_share_of_transfer": 0.7076524496123969,
+              "pair_days": 4145,
+              "sales": 4925.257,
+              "shortage_anyway": 1559.6465475,
+              "spare": 297.70324775,
+              "spare_captured_share": 0.22068646629334598,
+              "spare_left": 232.00417,
+              "stock": 3663.31370025,
+              "transfer": 224.72935950000002,
+              "transfer_days": 1201,
+              "transfer_error": 391.03445175,
+              "transferred_spare": 65.69907775,
+              "zero_stock_days": 7
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.0012062726176115801,
+            "excess_share_scaled_four_week": 0.0004825090470446321,
+            "multiplier": 11.53655000000001,
+            "needed_difference_c2_minus_scaled": 0.06945274999999967,
+            "needed_for_sales_c2": 0.3480244999999997,
+            "needed_for_sales_scaled_four_week": 0.27857175,
+            "transfer": 0.44015799999999966
+          }
+        },
+        "full_24h": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.20178335535006606,
+              "needed_for_sales": -118.50207875000001,
+              "spare_left": 46.674559250000016,
+              "transfer": -165.17663800000003,
+              "transfer_error": -71.8275195,
+              "transferred_spare": -46.67455925
+            },
+            "spare_per_needed": 0.3938712277652766,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 2,
+              "excess_share": 0.0006605019815059445,
+              "excess_share_of_transfer_days": 0.5,
+              "needed_for_sales": 0.08509499999999998,
+              "needed_share_of_transfer": 0.5822602055478768,
+              "pair_days": 3028,
+              "sales": 3764.257,
+              "shortage_anyway": 1198.95501125,
+              "spare": 216.09335275,
+              "spare_captured_share": 0.0002825214159670627,
+              "spare_left": 216.03230175000002,
+              "stock": 2781.3953415,
+              "transfer": 0.14614599999999994,
+              "transfer_days": 4,
+              "transfer_error": 216.11739675,
+              "transferred_spare": 0.061050999999999966,
+              "zero_stock_days": 6
+            },
+            "FourWeekMean": {
+              "excess_days": 613,
+              "excess_share": 0.202443857331572,
+              "excess_share_of_transfer_days": 0.7385542168674699,
+              "needed_for_sales": 118.58717375,
+              "needed_share_of_transfer": 0.7173069003604488,
+              "pair_days": 3028,
+              "sales": 3764.257,
+              "shortage_anyway": 1198.95501125,
+              "spare": 216.09335275,
+              "spare_captured_share": 0.21627509432957326,
+              "spare_left": 169.3577425,
+              "stock": 2781.3953415,
+              "transfer": 165.322784,
+              "transfer_days": 830,
+              "transfer_error": 287.94491625,
+              "transferred_spare": 46.73561025,
+              "zero_stock_days": 6
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.0006605019815059445,
+            "excess_share_scaled_four_week": 0.00033025099075297226,
+            "multiplier": 15.15416,
+            "needed_difference_c2_minus_scaled": 0.010094999999999965,
+            "needed_for_sales_c2": 0.08509499999999998,
+            "needed_for_sales_scaled_four_week": 0.07500000000000001,
+            "transfer": 0.14614599999999994
+          }
+        },
+        "full_by_date": {
+          "2024-06-26": {
+            "delta": {
+              "excess_share": -0.28862478777589134,
+              "needed_for_sales": -31.535513,
+              "spare_left": 12.807774000000002,
+              "transfer": -44.343287000000004,
+              "transfer_error": -18.727738999999993,
+              "transferred_spare": -12.807774
+            },
+            "pair_days": 589,
+            "spare_per_needed": 0.4061381211715186,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-27": {
+            "delta": {
+              "excess_share": -0.3066884176182708,
+              "needed_for_sales": -36.073257749999996,
+              "spare_left": 17.568667249999997,
+              "transfer": -53.641925,
+              "transfer_error": -18.504590499999992,
+              "transferred_spare": -17.56866725
+            },
+            "pair_days": 613,
+            "spare_per_needed": 0.487027464271646,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-28": {
+            "delta": {
+              "excess_share": -0.2445414847161572,
+              "needed_for_sales": -37.3904835,
+              "spare_left": 15.884640500000003,
+              "transfer": -53.275124000000005,
+              "transfer_error": -21.505843,
+              "transferred_spare": -15.884640500000001
+            },
+            "pair_days": 687,
+            "spare_per_needed": 0.42483110709172833,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-29": {
+            "delta": {
+              "excess_share": -0.10122699386503067,
+              "needed_for_sales": -9.118108,
+              "spare_left": 2.4545377500000036,
+              "transfer": -11.57264575,
+              "transfer_error": -6.663570249999999,
+              "transferred_spare": -2.45453775
+            },
+            "pair_days": 652,
+            "spare_per_needed": 0.26919375708206134,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-30": {
+            "delta": {
+              "excess_share": -0.1130952380952381,
+              "needed_for_sales": -8.042750750000002,
+              "spare_left": 2.0589282499999992,
+              "transfer": -10.101679,
+              "transfer_error": -5.983822500000004,
+              "transferred_spare": -2.05892825
+            },
+            "pair_days": 504,
+            "spare_per_needed": 0.2559980178423408,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-07-01": {
+            "delta": {
+              "excess_share": -0.193717277486911,
+              "needed_for_sales": -17.028929,
+              "spare_left": 7.386323250000004,
+              "transfer": -24.41525225,
+              "transfer_error": -9.642605749999994,
+              "transferred_spare": -7.386323250000001
+            },
+            "pair_days": 573,
+            "spare_per_needed": 0.4337514854868442,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-07-02": {
+            "delta": {
+              "excess_share": -0.22011385199240988,
+              "needed_for_sales": -19.49321525,
+              "spare_left": 7.446073250000001,
+              "transfer": -26.939288499999996,
+              "transfer_error": -12.047142000000001,
+              "transferred_spare": -7.44607325
+            },
+            "pair_days": 527,
+            "spare_per_needed": 0.38198281579022736,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          }
+        }
+      },
+      "1.0": {
+        "all_days": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.14900000000000002,
+              "needed_for_sales": -655.8037300000001,
+              "spare_left": 340.50231199999996,
+              "transfer": -996.306042,
+              "transfer_error": -315.301418,
+              "transferred_spare": -340.502312
+            },
+            "spare_per_needed": 0.5192137470764309,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 1824,
+              "excess_share": 0.26057142857142856,
+              "excess_share_of_transfer_days": 0.4746291959406714,
+              "needed_for_sales": 200.159467,
+              "needed_share_of_transfer": 0.43177002736770476,
+              "pair_days": 7000,
+              "sales": 8226.587,
+              "shortage_anyway": 1444.694156,
+              "spare": 1505.593432,
+              "spare_captured_share": 0.17496052413703678,
+              "spare_left": 1242.174016,
+              "stock": 8287.486276,
+              "transfer": 463.578883,
+              "transfer_days": 3843,
+              "transfer_error": 1442.333483,
+              "transferred_spare": 263.419416,
+              "zero_stock_days": 9
+            },
+            "FourWeekMean": {
+              "excess_days": 2867,
+              "excess_share": 0.4095714285714286,
+              "excess_share_of_transfer_days": 0.6562142366674296,
+              "needed_for_sales": 855.963197,
+              "needed_share_of_transfer": 0.5863223753748947,
+              "pair_days": 7000,
+              "sales": 8226.587,
+              "shortage_anyway": 1444.694156,
+              "spare": 1505.593432,
+              "spare_captured_share": 0.4011187317666248,
+              "spare_left": 901.671704,
+              "stock": 8287.486276,
+              "transfer": 1459.884925,
+              "transfer_days": 4369,
+              "transfer_error": 1757.634901,
+              "transferred_spare": 603.921728,
+              "zero_stock_days": 9
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.26057142857142856,
+            "excess_share_scaled_four_week": 0.15171428571428572,
+            "multiplier": 1.368472109907613,
+            "needed_difference_c2_minus_scaled": -35.90140623441775,
+            "needed_for_sales_c2": 200.159467,
+            "needed_for_sales_scaled_four_week": 236.06087323441776,
+            "transfer": 463.57888299999973
+          }
+        },
+        "full": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.15609167671893848,
+              "needed_for_sales": -387.669732,
+              "spare_left": 215.86200700000006,
+              "transfer": -603.531739,
+              "transfer_error": -171.8077249999999,
+              "transferred_spare": -215.86200699999998
+            },
+            "spare_per_needed": 0.5568193469383366,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 1023,
+              "excess_share": 0.24680337756332932,
+              "excess_share_of_transfer_days": 0.4403788204907447,
+              "needed_for_sales": 117.723472,
+              "needed_share_of_transfer": 0.4426288224319536,
+              "pair_days": 4145,
+              "sales": 4925.257,
+              "shortage_anyway": 826.702717,
+              "spare": 785.863984,
+              "spare_captured_share": 0.18863422553793993,
+              "spare_left": 637.62314,
+              "stock": 4884.418267,
+              "transfer": 265.964316,
+              "transfer_days": 2323,
+              "transfer_error": 755.346612,
+              "transferred_spare": 148.240844,
+              "zero_stock_days": 7
+            },
+            "FourWeekMean": {
+              "excess_days": 1670,
+              "excess_share": 0.4028950542822678,
+              "excess_share_of_transfer_days": 0.6378915202444614,
+              "needed_for_sales": 505.393204,
+              "needed_share_of_transfer": 0.5812484152098885,
+              "pair_days": 4145,
+              "sales": 4925.257,
+              "shortage_anyway": 826.702717,
+              "spare": 785.863984,
+              "spare_captured_share": 0.4633153553452578,
+              "spare_left": 421.761133,
+              "stock": 4884.418267,
+              "transfer": 869.496055,
+              "transfer_days": 2618,
+              "transfer_error": 927.1543369999999,
+              "transferred_spare": 364.102851,
+              "zero_stock_days": 7
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.24680337756332932,
+            "excess_share_scaled_four_week": 0.14209891435464414,
+            "multiplier": 1.371155560320694,
+            "needed_difference_c2_minus_scaled": -7.368323038859629,
+            "needed_for_sales_c2": 117.723472,
+            "needed_for_sales_scaled_four_week": 125.09179503885963,
+            "transfer": 265.9643159999999
+          }
+        },
+        "full_24h": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.1538969616908851,
+              "needed_for_sales": -302.550786,
+              "spare_left": 152.717762,
+              "transfer": -455.26854799999995,
+              "transfer_error": -149.8330239999999,
+              "transferred_spare": -152.71776200000002
+            },
+            "spare_per_needed": 0.5047673616025575,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 728,
+              "excess_share": 0.2404227212681638,
+              "excess_share_of_transfer_days": 0.4409448818897638,
+              "needed_for_sales": 84.938992,
+              "needed_share_of_transfer": 0.4334990017691756,
+              "pair_days": 3028,
+              "sales": 3764.257,
+              "shortage_anyway": 631.399718,
+              "spare": 575.66984,
+              "spare_captured_share": 0.19281739164935233,
+              "spare_left": 464.670683,
+              "stock": 3708.527122,
+              "transfer": 195.938149,
+              "transfer_days": 1651,
+              "transfer_error": 549.609675,
+              "transferred_spare": 110.999157,
+              "zero_stock_days": 6
+            },
+            "FourWeekMean": {
+              "excess_days": 1194,
+              "excess_share": 0.3943196829590489,
+              "excess_share_of_transfer_days": 0.64228079612695,
+              "needed_for_sales": 387.489778,
+              "needed_share_of_transfer": 0.5950334660025771,
+              "pair_days": 3028,
+              "sales": 3764.257,
+              "shortage_anyway": 631.399718,
+              "spare": 575.66984,
+              "spare_captured_share": 0.45810445619315404,
+              "spare_left": 311.952921,
+              "stock": 3708.527122,
+              "transfer": 651.206697,
+              "transfer_days": 1859,
+              "transfer_error": 699.442699,
+              "transferred_spare": 263.716919,
+              "zero_stock_days": 6
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.2404227212681638,
+            "excess_share_scaled_four_week": 0.13771466314398942,
+            "multiplier": 1.3704716693581764,
+            "needed_difference_c2_minus_scaled": -8.561358049956567,
+            "needed_for_sales_c2": 84.938992,
+            "needed_for_sales_scaled_four_week": 93.50035004995657,
+            "transfer": 195.93814899999995
+          }
+        },
+        "full_by_date": {
+          "2024-06-26": {
+            "delta": {
+              "excess_share": -0.06621392190152797,
+              "needed_for_sales": -69.20791700000001,
+              "spare_left": 30.789074,
+              "transfer": -99.99699099999998,
+              "transfer_error": -38.41884299999998,
+              "transferred_spare": -30.789074
+            },
+            "pair_days": 589,
+            "spare_per_needed": 0.444877917652109,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-27": {
+            "delta": {
+              "excess_share": -0.10603588907014683,
+              "needed_for_sales": -67.21362500000001,
+              "spare_left": 37.680846,
+              "transfer": -104.894471,
+              "transfer_error": -29.532779000000005,
+              "transferred_spare": -37.680846
+            },
+            "pair_days": 613,
+            "spare_per_needed": 0.5606132090033829,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-28": {
+            "delta": {
+              "excess_share": -0.08733624454148475,
+              "needed_for_sales": -72.642827,
+              "spare_left": 41.90378100000001,
+              "transfer": -114.54660799999999,
+              "transfer_error": -30.739046000000002,
+              "transferred_spare": -41.903780999999995
+            },
+            "pair_days": 687,
+            "spare_per_needed": 0.5768467821330797,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-29": {
+            "delta": {
+              "excess_share": -0.29754601226993865,
+              "needed_for_sales": -44.616122,
+              "spare_left": 27.54097200000001,
+              "transfer": -72.157094,
+              "transfer_error": -17.075149999999994,
+              "transferred_spare": -27.540972000000004
+            },
+            "pair_days": 652,
+            "spare_per_needed": 0.6172874460043839,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-30": {
+            "delta": {
+              "excess_share": -0.3313492063492064,
+              "needed_for_sales": -42.59264399999999,
+              "spare_left": 11.899775000000002,
+              "transfer": -54.492419,
+              "transfer_error": -30.692868999999988,
+              "transferred_spare": -11.899775
+            },
+            "pair_days": 504,
+            "spare_per_needed": 0.2793856845327565,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-07-01": {
+            "delta": {
+              "excess_share": -0.13438045375218152,
+              "needed_for_sales": -50.275133000000004,
+              "spare_left": 38.755033999999995,
+              "transfer": -89.030167,
+              "transfer_error": -11.520099000000002,
+              "transferred_spare": -38.755034
+            },
+            "pair_days": 573,
+            "spare_per_needed": 0.7708589055348695,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-07-02": {
+            "delta": {
+              "excess_share": -0.08538899430740038,
+              "needed_for_sales": -41.121464,
+              "spare_left": 27.292524999999998,
+              "transfer": -68.41398899999999,
+              "transfer_error": -13.828939000000005,
+              "transferred_spare": -27.292525
+            },
+            "pair_days": 527,
+            "spare_per_needed": 0.6637050908498783,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          }
+        }
+      },
+      "1.5": {
+        "all_days": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.07242857142857145,
+              "needed_for_sales": -707.3745549999999,
+              "spare_left": 272.8993290000001,
+              "transfer": -980.2738840000002,
+              "transfer_error": -434.47522599999957,
+              "transferred_spare": -272.8993290000003
+            },
+            "spare_per_needed": 0.38579183697100944,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 3178,
+              "excess_share": 0.454,
+              "excess_share_of_transfer_days": 0.4673529411764706,
+              "needed_for_sales": 975.8727125,
+              "needed_share_of_transfer": 0.23729967144870082,
+              "pair_days": 7000,
+              "sales": 8226.587,
+              "shortage_anyway": 384.549734,
+              "spare": 4589.192148,
+              "spare_captured_share": 0.683460986454211,
+              "spare_left": 1452.6583555,
+              "stock": 12431.229414,
+              "transfer": 4112.406505,
+              "transfer_days": 6800,
+              "transfer_error": 2428.5310680000002,
+              "transferred_spare": 3136.5337925,
+              "zero_stock_days": 9
+            },
+            "FourWeekMean": {
+              "excess_days": 3685,
+              "excess_share": 0.5264285714285715,
+              "excess_share_of_transfer_days": 0.5738087823108066,
+              "needed_for_sales": 1683.2472675,
+              "needed_share_of_transfer": 0.3305228561242035,
+              "pair_days": 7000,
+              "sales": 8226.587,
+              "shortage_anyway": 384.549734,
+              "spare": 4589.192148,
+              "spare_captured_share": 0.742926644068685,
+              "spare_left": 1179.7590265,
+              "stock": 12431.229414,
+              "transfer": 5092.680389,
+              "transfer_days": 6422,
+              "transfer_error": 2863.006294,
+              "transferred_spare": 3409.4331215,
+              "zero_stock_days": 9
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.454,
+            "excess_share_scaled_four_week": 0.41942857142857143,
+            "multiplier": 1.1476003750113792,
+            "needed_difference_c2_minus_scaled": -193.84672052977203,
+            "needed_for_sales_c2": 975.8727125,
+            "needed_for_sales_scaled_four_week": 1169.719433029772,
+            "transfer": 4112.406504999999
+          }
+        },
+        "full": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.08612786489746682,
+              "needed_for_sales": -417.2517335,
+              "spare_left": 179.69270599999993,
+              "transfer": -596.9444395,
+              "transfer_error": -237.55902750000018,
+              "transferred_spare": -179.69270600000004
+            },
+            "spare_per_needed": 0.4306577817968491,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 1750,
+              "excess_share": 0.4221954161640531,
+              "excess_share_of_transfer_days": 0.43220548283526794,
+              "needed_for_sales": 570.575191,
+              "needed_share_of_transfer": 0.23499445867848537,
+              "pair_days": 4145,
+              "sales": 4925.257,
+              "shortage_anyway": 216.359003,
+              "spare": 2617.7294035,
+              "spare_captured_share": 0.7095697500347079,
+              "spare_left": 760.267805,
+              "stock": 7326.6274005,
+              "transfer": 2428.0367895,
+              "transfer_days": 4049,
+              "transfer_error": 1330.8429959999999,
+              "transferred_spare": 1857.4615985,
+              "zero_stock_days": 7
+            },
+            "FourWeekMean": {
+              "excess_days": 2107,
+              "excess_share": 0.5083232810615199,
+              "excess_share_of_transfer_days": 0.550561797752809,
+              "needed_for_sales": 987.8269245,
+              "needed_share_of_transfer": 0.32655638158341777,
+              "pair_days": 4145,
+              "sales": 4925.257,
+              "shortage_anyway": 216.359003,
+              "spare": 2617.7294035,
+              "spare_captured_share": 0.7782142423797701,
+              "spare_left": 580.575099,
+              "stock": 7326.6274005,
+              "transfer": 3024.981229,
+              "transfer_days": 3827,
+              "transfer_error": 1568.4020235,
+              "transferred_spare": 2037.1543045,
+              "zero_stock_days": 7
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.4221954161640531,
+            "excess_share_scaled_four_week": 0.39975874547647766,
+            "multiplier": 1.1530163740241501,
+            "needed_difference_c2_minus_scaled": -94.38062539838927,
+            "needed_for_sales_c2": 570.575191,
+            "needed_for_sales_scaled_four_week": 664.9558163983893,
+            "transfer": 2428.0367894999995
+          }
+        },
+        "full_24h": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.07760898282694845,
+              "needed_for_sales": -337.35778400000004,
+              "spare_left": 119.13429500000001,
+              "transfer": -456.4920789999999,
+              "transfer_error": -218.22348899999997,
+              "transferred_spare": -119.13429500000007
+            },
+            "spare_per_needed": 0.3531393098076553,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 1292,
+              "excess_share": 0.42668428005284015,
+              "excess_share_of_transfer_days": 0.43737305348679756,
+              "needed_for_sales": 432.748068,
+              "needed_share_of_transfer": 0.2372186104425875,
+              "pair_days": 3028,
+              "sales": 3764.257,
+              "shortage_anyway": 153.221151,
+              "spare": 1951.754834,
+              "spare_captured_share": 0.7129534992098295,
+              "spare_left": 560.2443955,
+              "stock": 5562.790683,
+              "transfer": 1824.2585065,
+              "transfer_days": 2954,
+              "transfer_error": 992.9924635,
+              "transferred_spare": 1391.5104385,
+              "zero_stock_days": 6
+            },
+            "FourWeekMean": {
+              "excess_days": 1527,
+              "excess_share": 0.5042932628797886,
+              "excess_share_of_transfer_days": 0.5492805755395683,
+              "needed_for_sales": 770.105852,
+              "needed_share_of_transfer": 0.3376545672709639,
+              "pair_days": 3028,
+              "sales": 3764.257,
+              "shortage_anyway": 153.221151,
+              "spare": 1951.754834,
+              "spare_captured_share": 0.773993079040582,
+              "spare_left": 441.1101005,
+              "stock": 5562.790683,
+              "transfer": 2280.7505855,
+              "transfer_days": 2780,
+              "transfer_error": 1211.2159525,
+              "transferred_spare": 1510.6447335,
+              "zero_stock_days": 6
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.42668428005284015,
+            "excess_share_scaled_four_week": 0.3986129458388375,
+            "multiplier": 1.1536202638928106,
+            "needed_difference_c2_minus_scaled": -86.39629991128061,
+            "needed_for_sales_c2": 432.748068,
+            "needed_for_sales_scaled_four_week": 519.1443679112806,
+            "transfer": 1824.2585065
+          }
+        },
+        "full_by_date": {
+          "2024-06-26": {
+            "delta": {
+              "excess_share": -0.07300509337860783,
+              "needed_for_sales": -65.37400600000001,
+              "spare_left": 22.723897000000008,
+              "transfer": -88.09790300000003,
+              "transfer_error": -42.650108999999986,
+              "transferred_spare": -22.723896999999965
+            },
+            "pair_days": 589,
+            "spare_per_needed": 0.3475983558358036,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-27": {
+            "delta": {
+              "excess_share": -0.1076672104404568,
+              "needed_for_sales": -63.152845,
+              "spare_left": 25.31037599999999,
+              "transfer": -88.46322099999998,
+              "transfer_error": -37.84246900000002,
+              "transferred_spare": -25.31037600000002
+            },
+            "pair_days": 613,
+            "spare_per_needed": 0.4007796640040527,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-28": {
+            "delta": {
+              "excess_share": -0.08005822416302766,
+              "needed_for_sales": -66.908633,
+              "spare_left": 28.294897500000005,
+              "transfer": -95.20353050000006,
+              "transfer_error": -38.61373549999996,
+              "transferred_spare": -28.29489749999999
+            },
+            "pair_days": 687,
+            "spare_per_needed": 0.4228885904753127,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-29": {
+            "delta": {
+              "excess_share": -0.08282208588957057,
+              "needed_for_sales": -64.09793750000001,
+              "spare_left": 46.5975595,
+              "transfer": -110.69549699999999,
+              "transfer_error": -17.500378000000012,
+              "transferred_spare": -46.59755949999999
+            },
+            "pair_days": 652,
+            "spare_per_needed": 0.7269743975771448,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-30": {
+            "delta": {
+              "excess_share": -0.09325396825396831,
+              "needed_for_sales": -76.55548850000001,
+              "spare_left": 20.377642,
+              "transfer": -96.93313049999998,
+              "transfer_error": -56.177846500000015,
+              "transferred_spare": -20.377641999999994
+            },
+            "pair_days": 504,
+            "spare_per_needed": 0.2661813332952606,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-07-01": {
+            "delta": {
+              "excess_share": -0.08202443280977312,
+              "needed_for_sales": -45.69481600000001,
+              "spare_left": 24.194583500000007,
+              "transfer": -69.88939950000002,
+              "transfer_error": -21.50023250000001,
+              "transferred_spare": -24.194583499999965
+            },
+            "pair_days": 573,
+            "spare_per_needed": 0.5294820204550109,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-07-02": {
+            "delta": {
+              "excess_share": -0.08538899430740038,
+              "needed_for_sales": -35.4680075,
+              "spare_left": 12.193750500000007,
+              "transfer": -47.66175800000002,
+              "transfer_error": -23.274257000000006,
+              "transferred_spare": -12.193750499999965
+            },
+            "pair_days": 527,
+            "spare_per_needed": 0.34379575734554485,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          }
+        }
+      }
+    }
+  },
+  "public_test": {
+    "input_rows": 7000,
+    "scenarios": {
+      "0.75": {
+        "all_days": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.19785714285714287,
+              "needed_for_sales": -250.53554,
+              "spare_left": 74.29747674999999,
+              "transfer": -324.83301675,
+              "transfer_error": -176.23806324999998,
+              "transferred_spare": -74.29747675
+            },
+            "spare_per_needed": 0.2965546395134199,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 2,
+              "excess_share": 0.00028571428571428574,
+              "excess_share_of_transfer_days": 0.2,
+              "needed_for_sales": 0.2597039999999997,
+              "needed_share_of_transfer": 0.4771646165011529,
+              "pair_days": 7000,
+              "sales": 8288.349,
+              "shortage_anyway": 2950.12387075,
+              "spare": 521.55657925,
+              "spare_captured_share": 0.0005455994830114104,
+              "spare_left": 521.27201825,
+              "stock": 5859.7817085,
+              "transfer": 0.5442649999999994,
+              "transfer_days": 10,
+              "transfer_error": 521.53172225,
+              "transferred_spare": 0.28456099999999973,
+              "zero_stock_days": 5
+            },
+            "FourWeekMean": {
+              "excess_days": 1387,
+              "excess_share": 0.19814285714285715,
+              "excess_share_of_transfer_days": 0.7898633257403189,
+              "needed_for_sales": 250.795244,
+              "needed_share_of_transfer": 0.770782897475601,
+              "pair_days": 7000,
+              "sales": 8288.349,
+              "shortage_anyway": 2950.12387075,
+              "spare": 521.55657925,
+              "spare_captured_share": 0.14299893955368984,
+              "spare_left": 446.9745415,
+              "stock": 5859.7817085,
+              "transfer": 325.37728175,
+              "transfer_days": 1756,
+              "transfer_error": 697.7697855,
+              "transferred_spare": 74.58203775,
+              "zero_stock_days": 5
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.00028571428571428574,
+            "excess_share_scaled_four_week": 0.00028571428571428574,
+            "multiplier": 50.22937000000002,
+            "needed_difference_c2_minus_scaled": 0.1382757499999997,
+            "needed_for_sales_c2": 0.2597039999999997,
+            "needed_for_sales_scaled_four_week": 0.12142825,
+            "transfer": 0.5442649999999994
+          }
+        },
+        "full": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.20390565559218868,
+              "needed_for_sales": -150.26666925,
+              "spare_left": 37.782691,
+              "transfer": -188.04936025,
+              "transfer_error": -112.48397824999998,
+              "transferred_spare": -37.782691
+            },
+            "spare_per_needed": 0.251437602154744,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 0,
+              "excess_share": 0.0,
+              "excess_share_of_transfer_days": 0.0,
+              "needed_for_sales": 0.0,
+              "needed_share_of_transfer": 0.0,
+              "pair_days": 3943,
+              "sales": 4477.48,
+              "shortage_anyway": 1531.38272425,
+              "spare": 222.70929225,
+              "spare_captured_share": 0.00011620866708582474,
+              "spare_left": 222.6834115,
+              "stock": 3168.806568,
+              "transfer": 0.025880749999999897,
+              "transfer_days": 1,
+              "transfer_error": 222.6834115,
+              "transferred_spare": 0.025880749999999897,
+              "zero_stock_days": 3
+            },
+            "FourWeekMean": {
+              "excess_days": 804,
+              "excess_share": 0.20390565559218868,
+              "excess_share_of_transfer_days": 0.7701149425287356,
+              "needed_for_sales": 150.26666925,
+              "needed_share_of_transfer": 0.7989710312268057,
+              "pair_days": 3943,
+              "sales": 4477.48,
+              "shortage_anyway": 1531.38272425,
+              "spare": 222.70929225,
+              "spare_captured_share": 0.16976647614486773,
+              "spare_left": 184.9007205,
+              "stock": 3168.806568,
+              "transfer": 188.075241,
+              "transfer_days": 1044,
+              "transfer_error": 335.16738975,
+              "transferred_spare": 37.80857175,
+              "zero_stock_days": 3
+            }
+          },
+          "volume_matched": null
+        },
+        "full_24h": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.20590302178496134,
+              "needed_for_sales": -112.1598845,
+              "spare_left": 28.570358,
+              "transfer": -140.7302425,
+              "transfer_error": -83.5895265,
+              "transferred_spare": -28.570358
+            },
+            "spare_per_needed": 0.254728846479866,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 0,
+              "excess_share": 0.0,
+              "excess_share_of_transfer_days": null,
+              "needed_for_sales": 0.0,
+              "needed_share_of_transfer": null,
+              "pair_days": 2846,
+              "sales": 3318.65,
+              "shortage_anyway": 1121.8422545,
+              "spare": 168.492861,
+              "spare_captured_share": 0.0,
+              "spare_left": 168.492861,
+              "stock": 2365.3006065,
+              "transfer": 0.0,
+              "transfer_days": 0,
+              "transfer_error": 168.492861,
+              "transferred_spare": 0.0,
+              "zero_stock_days": 3
+            },
+            "FourWeekMean": {
+              "excess_days": 586,
+              "excess_share": 0.20590302178496134,
+              "excess_share_of_transfer_days": 0.776158940397351,
+              "needed_for_sales": 112.1598845,
+              "needed_share_of_transfer": 0.79698494444078,
+              "pair_days": 2846,
+              "sales": 3318.65,
+              "shortage_anyway": 1121.8422545,
+              "spare": 168.492861,
+              "spare_captured_share": 0.1695642048596943,
+              "spare_left": 139.922503,
+              "stock": 2365.3006065,
+              "transfer": 140.7302425,
+              "transfer_days": 755,
+              "transfer_error": 252.0823875,
+              "transferred_spare": 28.570358,
+              "zero_stock_days": 3
+            }
+          },
+          "volume_matched": null
+        },
+        "full_by_date": {
+          "2024-06-19": {
+            "delta": {
+              "excess_share": -0.2509578544061303,
+              "needed_for_sales": -23.447139000000004,
+              "spare_left": 6.035714500000001,
+              "transfer": -29.4828535,
+              "transfer_error": -17.411424500000003,
+              "transferred_spare": -6.035714499999999
+            },
+            "pair_days": 522,
+            "spare_per_needed": 0.25741795193008404,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-20": {
+            "delta": {
+              "excess_share": -0.3025210084033613,
+              "needed_for_sales": -37.16678325,
+              "spare_left": 8.915907749999999,
+              "transfer": -46.082691000000004,
+              "transfer_error": -28.2508755,
+              "transferred_spare": -8.915907749999999
+            },
+            "pair_days": 595,
+            "spare_per_needed": 0.23988914214145768,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-21": {
+            "delta": {
+              "excess_share": -0.2604501607717042,
+              "needed_for_sales": -27.70178325,
+              "spare_left": 5.453570250000002,
+              "transfer": -33.1553535,
+              "transfer_error": -22.248213,
+              "transferred_spare": -5.45357025
+            },
+            "pair_days": 622,
+            "spare_per_needed": 0.19686711865381448,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-22": {
+            "delta": {
+              "excess_share": -0.1,
+              "needed_for_sales": -10.92678475,
+              "spare_left": 0.7649985000000008,
+              "transfer": -11.69178325,
+              "transfer_error": -10.161786249999997,
+              "transferred_spare": -0.7649985000000001
+            },
+            "pair_days": 590,
+            "spare_per_needed": 0.07001130867888655,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-23": {
+            "delta": {
+              "excess_share": -0.13663366336633664,
+              "needed_for_sales": -13.497139,
+              "spare_left": 2.53928625,
+              "transfer": -16.03642525,
+              "transfer_error": -10.95785275,
+              "transferred_spare": -2.53928625
+            },
+            "pair_days": 505,
+            "spare_per_needed": 0.1881351484933214,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-24": {
+            "delta": {
+              "excess_share": -0.14109347442680775,
+              "needed_for_sales": -16.63607175,
+              "spare_left": 6.8385702499999965,
+              "transfer": -23.474642,
+              "transfer_error": -9.797501500000003,
+              "transferred_spare": -6.83857025
+            },
+            "pair_days": 567,
+            "spare_per_needed": 0.411068811962776,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-25": {
+            "delta": {
+              "excess_share": -0.22693726937269373,
+              "needed_for_sales": -20.89096825,
+              "spare_left": 7.234643500000001,
+              "transfer": -28.125611749999997,
+              "transfer_error": -13.656324750000003,
+              "transferred_spare": -7.234643499999999
+            },
+            "pair_days": 542,
+            "spare_per_needed": 0.3463048439604995,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          }
+        }
+      },
+      "1.0": {
+        "all_days": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.11471428571428571,
+              "needed_for_sales": -587.122229,
+              "spare_left": 240.07824600000004,
+              "transfer": -827.200475,
+              "transfer_error": -347.0439829999998,
+              "transferred_spare": -240.07824599999998
+            },
+            "spare_per_needed": 0.40890675593888987,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 2068,
+              "excess_share": 0.29542857142857143,
+              "excess_share_of_transfer_days": 0.5504391801969657,
+              "needed_for_sales": 240.708753,
+              "needed_share_of_transfer": 0.5316314464622318,
+              "pair_days": 7000,
+              "sales": 8288.349,
+              "shortage_anyway": 1657.437445,
+              "spare": 1182.130723,
+              "spare_captured_share": 0.17939215424654859,
+              "spare_left": 970.065746,
+              "stock": 7813.042278,
+              "transfer": 452.77373,
+              "transfer_days": 3757,
+              "transfer_error": 1210.774499,
+              "transferred_spare": 212.064977,
+              "zero_stock_days": 5
+            },
+            "FourWeekMean": {
+              "excess_days": 2871,
+              "excess_share": 0.41014285714285714,
+              "excess_share_of_transfer_days": 0.6941489361702128,
+              "needed_for_sales": 827.830982,
+              "needed_share_of_transfer": 0.6467559883364993,
+              "pair_days": 7000,
+              "sales": 8288.349,
+              "shortage_anyway": 1657.437445,
+              "spare": 1182.130723,
+              "spare_captured_share": 0.3824815768704118,
+              "spare_left": 729.9875,
+              "stock": 7813.042278,
+              "transfer": 1279.974205,
+              "transfer_days": 4136,
+              "transfer_error": 1557.818482,
+              "transferred_spare": 452.143223,
+              "zero_stock_days": 5
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.29542857142857143,
+            "excess_share_scaled_four_week": 0.1732857142857143,
+            "multiplier": 1.3191277661398526,
+            "needed_difference_c2_minus_scaled": -33.816731450184704,
+            "needed_for_sales_c2": 240.708753,
+            "needed_for_sales_scaled_four_week": 274.5254844501847,
+            "transfer": 452.7737299999999
+          }
+        },
+        "full": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.12325640375348718,
+              "needed_for_sales": -346.184568,
+              "spare_left": 128.29846500000002,
+              "transfer": -474.483033,
+              "transfer_error": -217.88610299999993,
+              "transferred_spare": -128.29846500000002
+            },
+            "spare_per_needed": 0.37060711787707423,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 1097,
+              "excess_share": 0.2782145574435709,
+              "excess_share_of_transfer_days": 0.5085767269355587,
+              "needed_for_sales": 130.045993,
+              "needed_share_of_transfer": 0.5146732278173348,
+              "pair_days": 3943,
+              "sales": 4477.48,
+              "shortage_anyway": 843.8131520000001,
+              "spare": 591.408576,
+              "spare_captured_share": 0.2073538142267318,
+              "spare_left": 468.777752,
+              "stock": 4225.075424,
+              "transfer": 252.676817,
+              "transfer_days": 2157,
+              "transfer_error": 598.823745,
+              "transferred_spare": 122.630824,
+              "zero_stock_days": 3
+            },
+            "FourWeekMean": {
+              "excess_days": 1583,
+              "excess_share": 0.40147096119705805,
+              "excess_share_of_transfer_days": 0.6713316369804919,
+              "needed_for_sales": 476.230561,
+              "needed_share_of_transfer": 0.6549186688456465,
+              "pair_days": 3943,
+              "sales": 4477.48,
+              "shortage_anyway": 843.8131520000001,
+              "spare": 591.408576,
+              "spare_captured_share": 0.42429092032645804,
+              "spare_left": 340.479287,
+              "stock": 4225.075424,
+              "transfer": 727.15985,
+              "transfer_days": 2358,
+              "transfer_error": 816.709848,
+              "transferred_spare": 250.929289,
+              "zero_stock_days": 3
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.2782145574435709,
+            "excess_share_scaled_four_week": 0.17042860765914278,
+            "multiplier": 1.3308795135240443,
+            "needed_difference_c2_minus_scaled": -22.32326135057758,
+            "needed_for_sales_c2": 130.045993,
+            "needed_for_sales_scaled_four_week": 152.3692543505776,
+            "transfer": 252.676817
+          }
+        },
+        "full_24h": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.12860154602951507,
+              "needed_for_sales": -264.038255,
+              "spare_left": 93.81175600000003,
+              "transfer": -357.85001099999994,
+              "transfer_error": -170.226499,
+              "transferred_spare": -93.811756
+            },
+            "spare_per_needed": 0.35529607632045596,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 775,
+              "excess_share": 0.27231201686577655,
+              "excess_share_of_transfer_days": 0.5042290175666884,
+              "needed_for_sales": 95.399808,
+              "needed_share_of_transfer": 0.5036364179931155,
+              "pair_days": 2846,
+              "sales": 3318.65,
+              "shortage_anyway": 608.701577,
+              "spare": 443.78571900000003,
+              "spare_captured_share": 0.21186389956816074,
+              "spare_left": 349.763546,
+              "stock": 3153.734142,
+              "transfer": 189.42198100000002,
+              "transfer_days": 1537,
+              "transfer_error": 445.163354,
+              "transferred_spare": 94.02217300000001,
+              "zero_stock_days": 3
+            },
+            "FourWeekMean": {
+              "excess_days": 1141,
+              "excess_share": 0.4009135628952916,
+              "excess_share_of_transfer_days": 0.6816009557945042,
+              "needed_for_sales": 359.438063,
+              "needed_share_of_transfer": 0.6567813961873642,
+              "pair_days": 2846,
+              "sales": 3318.65,
+              "shortage_anyway": 608.701577,
+              "spare": 443.78571900000003,
+              "spare_captured_share": 0.42325365814666965,
+              "spare_left": 255.95179,
+              "stock": 3153.734142,
+              "transfer": 547.271992,
+              "transfer_days": 1674,
+              "transfer_error": 615.389853,
+              "transferred_spare": 187.833929,
+              "zero_stock_days": 3
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.27231201686577655,
+            "excess_share_scaled_four_week": 0.17252283907238228,
+            "multiplier": 1.3303519932773948,
+            "needed_difference_c2_minus_scaled": -17.84592922815257,
+            "needed_for_sales_c2": 95.399808,
+            "needed_for_sales_scaled_four_week": 113.24573722815256,
+            "transfer": 189.421981
+          }
+        },
+        "full_by_date": {
+          "2024-06-19": {
+            "delta": {
+              "excess_share": 0.02490421455938696,
+              "needed_for_sales": -41.274252,
+              "spare_left": 13.195521999999997,
+              "transfer": -54.469773999999994,
+              "transfer_error": -28.078730000000007,
+              "transferred_spare": -13.195521999999993
+            },
+            "pair_days": 522,
+            "spare_per_needed": 0.31970348002914734,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-20": {
+            "delta": {
+              "excess_share": -0.07226890756302523,
+              "needed_for_sales": -63.947309,
+              "spare_left": 20.077130999999994,
+              "transfer": -84.02444000000001,
+              "transfer_error": -43.87017800000001,
+              "transferred_spare": -20.077131
+            },
+            "pair_days": 595,
+            "spare_per_needed": 0.313963657172814,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-21": {
+            "delta": {
+              "excess_share": -0.07877813504823156,
+              "needed_for_sales": -66.16756099999999,
+              "spare_left": 20.183459999999997,
+              "transfer": -86.351021,
+              "transfer_error": -45.98410099999998,
+              "transferred_spare": -20.183459999999997
+            },
+            "pair_days": 622,
+            "spare_per_needed": 0.305035574758453,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-22": {
+            "delta": {
+              "excess_share": -0.2966101694915254,
+              "needed_for_sales": -44.183239,
+              "spare_left": 8.881036000000002,
+              "transfer": -53.064274999999995,
+              "transfer_error": -35.302203,
+              "transferred_spare": -8.881036000000002
+            },
+            "pair_days": 590,
+            "spare_per_needed": 0.20100463888580014,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-23": {
+            "delta": {
+              "excess_share": -0.31683168316831684,
+              "needed_for_sales": -45.287965,
+              "spare_left": 14.703213000000005,
+              "transfer": -59.991178,
+              "transfer_error": -30.584751999999995,
+              "transferred_spare": -14.703213000000002
+            },
+            "pair_days": 505,
+            "spare_per_needed": 0.32466049203138186,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-24": {
+            "delta": {
+              "excess_share": -0.08465608465608465,
+              "needed_for_sales": -37.982262000000006,
+              "spare_left": 32.21764399999999,
+              "transfer": -70.199906,
+              "transfer_error": -5.764618000000013,
+              "transferred_spare": -32.21764400000001
+            },
+            "pair_days": 567,
+            "spare_per_needed": 0.848228681061702,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-25": {
+            "delta": {
+              "excess_share": -0.044280442804428055,
+              "needed_for_sales": -47.34198000000001,
+              "spare_left": 19.04045899999999,
+              "transfer": -66.382439,
+              "transfer_error": -28.301521000000022,
+              "transferred_spare": -19.040458999999995
+            },
+            "pair_days": 542,
+            "spare_per_needed": 0.402189747872818,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          }
+        }
+      },
+      "1.5": {
+        "all_days": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.0377142857142857,
+              "needed_for_sales": -580.775842,
+              "spare_left": 179.6823834999999,
+              "transfer": -760.4582255000005,
+              "transfer_error": -401.0934585,
+              "transferred_spare": -179.68238350000001
+            },
+            "spare_per_needed": 0.3093833636076068,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 3646,
+              "excess_share": 0.5208571428571429,
+              "excess_share_of_transfer_days": 0.5356250918172469,
+              "needed_for_sales": 1184.9207835,
+              "needed_share_of_transfer": 0.3038133907544638,
+              "pair_days": 7000,
+              "sales": 8288.349,
+              "shortage_anyway": 437.2273775,
+              "spare": 3868.4417945,
+              "spare_captured_share": 0.7018947664820552,
+              "spare_left": 1153.2027444999999,
+              "stock": 11719.563417,
+              "transfer": 3900.1598335,
+              "transfer_days": 6807,
+              "transfer_error": 2338.123528,
+              "transferred_spare": 2715.23905,
+              "zero_stock_days": 5
+            },
+            "FourWeekMean": {
+              "excess_days": 3910,
+              "excess_share": 0.5585714285714286,
+              "excess_share_of_transfer_days": 0.6088445966988477,
+              "needed_for_sales": 1765.6966255,
+              "needed_share_of_transfer": 0.3788546075107589,
+              "pair_days": 7000,
+              "sales": 8288.349,
+              "shortage_anyway": 437.2273775,
+              "spare": 3868.4417945,
+              "spare_captured_share": 0.7483430247330816,
+              "spare_left": 973.520361,
+              "stock": 11719.563417,
+              "transfer": 4660.618059,
+              "transfer_days": 6422,
+              "transfer_error": 2739.2169865,
+              "transferred_spare": 2894.9214335,
+              "zero_stock_days": 5
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.5208571428571429,
+            "excess_share_scaled_four_week": 0.479,
+            "multiplier": 1.1196012440587102,
+            "needed_difference_c2_minus_scaled": -141.72938374117098,
+            "needed_for_sales_c2": 1184.9207835,
+            "needed_for_sales_scaled_four_week": 1326.650167241171,
+            "transfer": 3900.159833499999
+          }
+        },
+        "full": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.05376616789246774,
+              "needed_for_sales": -335.607313,
+              "spare_left": 85.87268899999992,
+              "transfer": -421.4800019999998,
+              "transfer_error": -249.73462400000017,
+              "transferred_spare": -85.87268899999981
+            },
+            "spare_per_needed": 0.25587252027490776,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 1911,
+              "excess_share": 0.48465635303068727,
+              "excess_share_of_transfer_days": 0.4970091027308192,
+              "needed_for_sales": 630.231391,
+              "needed_share_of_transfer": 0.29510870714934967,
+              "pair_days": 3943,
+              "sales": 4477.48,
+              "shortage_anyway": 209.3216585,
+              "spare": 2069.4547945,
+              "spare_captured_share": 0.7274182779932187,
+              "spare_left": 564.0955514999999,
+              "stock": 6337.613136,
+              "transfer": 2135.590634,
+              "transfer_days": 3845,
+              "transfer_error": 1194.3269424999999,
+              "transferred_spare": 1505.359243,
+              "zero_stock_days": 3
+            },
+            "FourWeekMean": {
+              "excess_days": 2123,
+              "excess_share": 0.538422520923155,
+              "excess_share_of_transfer_days": 0.5824417009602195,
+              "needed_for_sales": 965.838704,
+              "needed_share_of_transfer": 0.37771295419154,
+              "pair_days": 3943,
+              "sales": 4477.48,
+              "shortage_anyway": 209.3216585,
+              "spare": 2069.4547945,
+              "spare_captured_share": 0.7689135980302758,
+              "spare_left": 478.2228625,
+              "stock": 6337.613136,
+              "transfer": 2557.070636,
+              "transfer_days": 3645,
+              "transfer_error": 1444.0615665,
+              "transferred_spare": 1591.231932,
+              "zero_stock_days": 3
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.48465635303068727,
+            "excess_share_scaled_four_week": 0.4575196550849607,
+            "multiplier": 1.1240981773940106,
+            "needed_difference_c2_minus_scaled": -89.91952486981063,
+            "needed_for_sales_c2": 630.231391,
+            "needed_for_sales_scaled_four_week": 720.1509158698107,
+            "transfer": 2135.5906339999997
+          }
+        },
+        "full_24h": {
+          "comparison": {
+            "delta": {
+              "excess_share": -0.05938158819395639,
+              "needed_for_sales": -263.711059,
+              "spare_left": 61.8292055,
+              "transfer": -325.54026450000015,
+              "transfer_error": -201.88185349999992,
+              "transferred_spare": -61.82920550000017
+            },
+            "spare_per_needed": 0.2344581442069905,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "methods": {
+            "C2": {
+              "excess_days": 1377,
+              "excess_share": 0.48383696416022487,
+              "excess_share_of_transfer_days": 0.4976508854354897,
+              "needed_for_sales": 454.658003,
+              "needed_share_of_transfer": 0.2863465840395083,
+              "pair_days": 2846,
+              "sales": 3318.65,
+              "shortage_anyway": 145.143799,
+              "spare": 1557.095012,
+              "spare_captured_share": 0.7277212702290771,
+              "spare_left": 423.963852,
+              "stock": 4730.601213,
+              "transfer": 1587.789163,
+              "transfer_days": 2767,
+              "transfer_error": 878.621855,
+              "transferred_spare": 1133.13116,
+              "zero_stock_days": 3
+            },
+            "FourWeekMean": {
+              "excess_days": 1546,
+              "excess_share": 0.5432185523541813,
+              "excess_share_of_transfer_days": 0.5885039969547011,
+              "needed_for_sales": 718.369062,
+              "needed_share_of_transfer": 0.3754549800337506,
+              "pair_days": 2846,
+              "sales": 3318.65,
+              "shortage_anyway": 145.143799,
+              "spare": 1557.095012,
+              "spare_captured_share": 0.767429319528255,
+              "spare_left": 362.1346465,
+              "stock": 4730.601213,
+              "transfer": 1913.3294275,
+              "transfer_days": 2627,
+              "transfer_error": 1080.5037085,
+              "transferred_spare": 1194.9603655,
+              "zero_stock_days": 3
+            }
+          },
+          "volume_matched": {
+            "excess_share_c2": 0.48383696416022487,
+            "excess_share_scaled_four_week": 0.45748418833450455,
+            "multiplier": 1.128834376970511,
+            "needed_difference_c2_minus_scaled": -75.69900020929538,
+            "needed_for_sales_c2": 454.658003,
+            "needed_for_sales_scaled_four_week": 530.3570032092954,
+            "transfer": 1587.789163
+          }
+        },
+        "full_by_date": {
+          "2024-06-19": {
+            "delta": {
+              "excess_share": -0.009578544061302652,
+              "needed_for_sales": -31.235372499999997,
+              "spare_left": 4.498238999999998,
+              "transfer": -35.733611499999995,
+              "transfer_error": -26.73713349999997,
+              "transferred_spare": -4.498238999999984
+            },
+            "pair_days": 522,
+            "spare_per_needed": 0.1440110566954175,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-20": {
+            "delta": {
+              "excess_share": -0.07226890756302523,
+              "needed_for_sales": -57.0375775,
+              "spare_left": 8.711541499999996,
+              "transfer": -65.74911900000001,
+              "transfer_error": -48.326036000000016,
+              "transferred_spare": -8.71154150000001
+            },
+            "pair_days": 595,
+            "spare_per_needed": 0.1527333712586235,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-21": {
+            "delta": {
+              "excess_share": -0.05787781350482313,
+              "needed_for_sales": -60.8098105,
+              "spare_left": 5.963668499999997,
+              "transfer": -66.77347900000001,
+              "transfer_error": -54.846142000000015,
+              "transferred_spare": -5.963668499999983
+            },
+            "pair_days": 622,
+            "spare_per_needed": 0.09807082855487576,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-22": {
+            "delta": {
+              "excess_share": -0.03220338983050852,
+              "needed_for_sales": -54.20525649999999,
+              "spare_left": 7.358751500000004,
+              "transfer": -61.56400799999997,
+              "transfer_error": -46.84650499999998,
+              "transferred_spare": -7.358751499999997
+            },
+            "pair_days": 590,
+            "spare_per_needed": 0.1357571566883001,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-23": {
+            "delta": {
+              "excess_share": -0.09900990099009904,
+              "needed_for_sales": -64.40498800000002,
+              "spare_left": 37.978162000000005,
+              "transfer": -102.38315,
+              "transfer_error": -26.426826000000005,
+              "transferred_spare": -37.978162
+            },
+            "pair_days": 505,
+            "spare_per_needed": 0.5896773398979592,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-24": {
+            "delta": {
+              "excess_share": -0.03527336860670194,
+              "needed_for_sales": -28.297328500000006,
+              "spare_left": 13.342745500000007,
+              "transfer": -41.64007400000003,
+              "transfer_error": -14.954582999999985,
+              "transferred_spare": -13.342745499999978
+            },
+            "pair_days": 567,
+            "spare_per_needed": 0.4715196171256935,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          },
+          "2024-06-25": {
+            "delta": {
+              "excess_share": -0.0719557195571956,
+              "needed_for_sales": -39.6169795,
+              "spare_left": 8.019580999999988,
+              "transfer": -47.63656050000003,
+              "transfer_error": -31.597398499999997,
+              "transferred_spare": -8.019580999999988
+            },
+            "pair_days": 542,
+            "spare_per_needed": 0.20242787565366988,
+            "verdict": "компромисс: C2 меньше забирает нужного и меньше передаёт свободного"
+          }
+        }
+      }
+    }
+  }
+}

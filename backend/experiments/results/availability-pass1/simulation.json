@@ -1,0 +1,3410 @@
+{
+  "fixed_period×0.75": {
+    "comparisons": {
+      "C2+avail_vs_C2": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 1.082348591950344,
+          "low": -1.9548525445243066,
+          "replicates": 2000
+        },
+        "needed_difference": -0.3728688675048879,
+        "needed_relative_percent": -2.4547694376945066,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 0.1613121310277686,
+          "low": -0.8007375679209804
+        },
+        "share_difference_pp": -0.29288897934725555,
+        "spare_difference": -1.586835800439161,
+        "spare_per_unit_needed_reduced": 4.2557476333643205
+      },
+      "C2+avail_vs_MLP": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 4.127401442742164,
+          "low": -0.42601941785865094,
+          "replicates": 2000
+        },
+        "needed_difference": 1.8451905656812766,
+        "needed_relative_percent": 14.224949919393811,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 2.1231534154762683,
+          "low": 0.7770398603139922
+        },
+        "share_difference_pp": 1.4531798342951596,
+        "spare_difference": 7.873146305043548,
+        "spare_per_unit_needed_reduced": null
+      },
+      "MLP+avail_vs_C2": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": -0.81209941193123,
+          "low": -6.189252987231589,
+          "replicates": 2000
+        },
+        "needed_difference": -3.203815602556185,
+        "needed_relative_percent": -21.09221045401608,
+        "risk_reduced": true,
+        "share_ci95_pp": {
+          "high": -0.7861249656725254,
+          "low": -2.583758524406125
+        },
+        "share_difference_pp": -1.657892221014634,
+        "spare_difference": -8.982252372345116,
+        "spare_per_unit_needed_reduced": 2.8036109085612066
+      },
+      "MLP+avail_vs_C2+avail": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": -1.0416608359489605,
+          "low": -4.822701678663201,
+          "replicates": 2000
+        },
+        "needed_difference": -2.830946735051297,
+        "needed_relative_percent": -19.106460571044728,
+        "risk_reduced": true,
+        "share_ci95_pp": {
+          "high": -0.5847458010132168,
+          "low": -2.1149274322993374
+        },
+        "share_difference_pp": -1.3650032416673785,
+        "spare_difference": -7.395416571905955,
+        "spare_per_unit_needed_reduced": 2.6123474809115224
+      },
+      "MLP+avail_vs_MLP": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 1.2749939134244421,
+          "low": -3.4189373884495455,
+          "replicates": 2000
+        },
+        "needed_difference": -0.9857561693700205,
+        "needed_relative_percent": -7.599395099250756,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 0.7603314424040476,
+          "low": -0.5197431843209249
+        },
+        "share_difference_pp": 0.0881765926277811,
+        "spare_difference": 0.47772973313759337,
+        "spare_per_unit_needed_reduced": -0.48463276009005557
+      },
+      "MLP_vs_C2": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 0.06194616089753328,
+          "low": -4.799384266932442,
+          "replicates": 2000
+        },
+        "needed_difference": -2.2180594331861645,
+        "needed_relative_percent": -14.602518424266195,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": -1.0516116304734984,
+          "low": -2.480524991889523
+        },
+        "share_difference_pp": -1.7460688136424152,
+        "spare_difference": -9.459982105482709,
+        "spare_per_unit_needed_reduced": 4.264981345379811
+      }
+    },
+    "seeds": {
+      "2024": {
+        "C2+avail_vs_C2": {
+          "needed_difference": -2.289448958433926,
+          "share_difference_pp": -0.5784938880731033
+        },
+        "MLP+avail_vs_MLP": {
+          "needed_difference": 1.1313740773177159,
+          "share_difference_pp": -0.4366491774416975
+        }
+      },
+      "7": {
+        "C2+avail_vs_C2": {
+          "needed_difference": -0.8598073576686733,
+          "share_difference_pp": -0.3985785668844499
+        },
+        "MLP+avail_vs_MLP": {
+          "needed_difference": 0.944210194136657,
+          "share_difference_pp": -0.5922349678734312
+        }
+      }
+    },
+    "tables": {
+      "absent|both|C2+avail|R1": {
+        "captured_share": 0.1355153390977693,
+        "needed_for_sales": 47.14524628399999,
+        "pair_days": 5942,
+        "spare": 722.9648482122477,
+        "transfer": 145.11807284525014,
+        "transfer_day_share": 0.11948838774823292,
+        "transferred_spare": 97.97282656125006
+      },
+      "absent|both|C2+avail|R2": {
+        "captured_share": 0.08877617282426926,
+        "needed_for_sales": 18.85030872643714,
+        "pair_days": 5942,
+        "spare": 722.9648482122477,
+        "transfer": 83.03236103719921,
+        "transfer_day_share": 0.05637832379670145,
+        "transferred_spare": 64.1820523107621
+      },
+      "absent|both|C2|R1": {
+        "captured_share": 0.1298675013687332,
+        "needed_for_sales": 51.75420885499999,
+        "pair_days": 5942,
+        "spare": 722.9648482122477,
+        "transfer": 145.64384726975018,
+        "transfer_day_share": 0.11157859306630764,
+        "transferred_spare": 93.88963841475008
+      },
+      "absent|both|C2|R2": {
+        "captured_share": 0.08721744936916377,
+        "needed_for_sales": 22.87270547400738,
+        "pair_days": 5942,
+        "spare": 722.9648482122477,
+        "transfer": 85.92785551864424,
+        "transfer_day_share": 0.05402221474251094,
+        "transferred_spare": 63.05515004463688
+      },
+      "absent|both|MLP+avail|R1": {
+        "captured_share": 0.13215406778491195,
+        "needed_for_sales": 44.77831456800001,
+        "pair_days": 5942,
+        "spare": 722.9648482122477,
+        "transfer": 140.32106012475006,
+        "transfer_day_share": 0.11746886570178391,
+        "transferred_spare": 95.54274555674996
+      },
+      "absent|both|MLP+avail|R2": {
+        "captured_share": 0.07634187071423432,
+        "needed_for_sales": 14.086135682790129,
+        "pair_days": 5942,
+        "spare": 722.9648482122477,
+        "transfer": 69.2786246559456,
+        "transfer_day_share": 0.0429148434870414,
+        "transferred_spare": 55.19248897315545
+      },
+      "absent|both|MLP|R1": {
+        "captured_share": 0.12418182362877854,
+        "needed_for_sales": 42.31919321075,
+        "pair_days": 5942,
+        "spare": 722.9648482122477,
+        "transfer": 132.09828648125014,
+        "transfer_day_share": 0.1151127566475934,
+        "transferred_spare": 89.7790932705
+      },
+      "absent|both|MLP|R2": {
+        "captured_share": 0.07398782901519256,
+        "needed_for_sales": 15.090014271973292,
+        "pair_days": 5942,
+        "spare": 722.9648482122477,
+        "transfer": 68.5806138454957,
+        "transfer_day_share": 0.04493436553349041,
+        "transferred_spare": 53.490599573522424
+      },
+      "absent|official_eval_week|C2+avail|R1": {
+        "captured_share": 0.16265788282139834,
+        "needed_for_sales": 28.693405781749977,
+        "pair_days": 2898,
+        "spare": 408.4887678527499,
+        "transfer": 95.137323917,
+        "transfer_day_share": 0.13285024154589373,
+        "transferred_spare": 66.44391813524999
+      },
+      "absent|official_eval_week|C2+avail|R2": {
+        "captured_share": 0.11090148558564607,
+        "needed_for_sales": 13.443672524589314,
+        "pair_days": 2898,
+        "spare": 408.4887678527499,
+        "transfer": 58.74568372450939,
+        "transfer_day_share": 0.0686680469289165,
+        "transferred_spare": 45.30201119992007
+      },
+      "absent|official_eval_week|C2|R1": {
+        "captured_share": 0.1567536494830428,
+        "needed_for_sales": 32.60425920924999,
+        "pair_days": 2898,
+        "spare": 408.4887678527499,
+        "transfer": 96.63636434300003,
+        "transfer_day_share": 0.12698412698412698,
+        "transferred_spare": 64.03210513375
+      },
+      "absent|official_eval_week|C2|R2": {
+        "captured_share": 0.10987978089578943,
+        "needed_for_sales": 16.581545751428973,
+        "pair_days": 2898,
+        "spare": 408.4887678527499,
+        "transfer": 61.466202061480146,
+        "transfer_day_share": 0.06797791580400277,
+        "transferred_spare": 44.88465631005115
+      },
+      "absent|official_eval_week|MLP+avail|R1": {
+        "captured_share": 0.15766702937525195,
+        "needed_for_sales": 25.487821494750005,
+        "pair_days": 2898,
+        "spare": 408.4887678527499,
+        "transfer": 89.89303205525005,
+        "transfer_day_share": 0.1280193236714976,
+        "transferred_spare": 64.4052105605
+      },
+      "absent|official_eval_week|MLP+avail|R2": {
+        "captured_share": 0.09771948267299266,
+        "needed_for_sales": 9.081237355051293,
+        "pair_days": 2898,
+        "spare": 408.4887678527499,
+        "transfer": 48.9985484273502,
+        "transfer_day_share": 0.05141476880607315,
+        "transferred_spare": 39.917311072298915
+      },
+      "absent|official_eval_week|MLP|R1": {
+        "captured_share": 0.14719391993643344,
+        "needed_for_sales": 23.5633381375,
+        "pair_days": 2898,
+        "spare": 408.4887678527499,
+        "transfer": 83.69040112774998,
+        "transfer_day_share": 0.12318840579710146,
+        "transferred_spare": 60.12706299025002
+      },
+      "absent|official_eval_week|MLP|R2": {
+        "captured_share": 0.09260921600643088,
+        "needed_for_sales": 8.996567424511742,
+        "pair_days": 2898,
+        "spare": 408.4887678527499,
+        "transfer": 46.82639196278786,
+        "transfer_day_share": 0.054865424430641824,
+        "transferred_spare": 37.829824538276114
+      },
+      "absent|public_test_week|C2+avail|R1": {
+        "captured_share": 0.10025852646712308,
+        "needed_for_sales": 18.451840502249997,
+        "pair_days": 3044,
+        "spare": 314.47608035949935,
+        "transfer": 49.98074892825001,
+        "transfer_day_share": 0.10676741130091984,
+        "transferred_spare": 31.52890842599999
+      },
+      "absent|public_test_week|C2+avail|R2": {
+        "captured_share": 0.06003649336146317,
+        "needed_for_sales": 5.406636201847829,
+        "pair_days": 3044,
+        "spare": 314.47608035949935,
+        "transfer": 24.286677312689864,
+        "transfer_day_share": 0.04467805519053877,
+        "transferred_spare": 18.88004111084204
+      },
+      "absent|public_test_week|C2|R1": {
+        "captured_share": 0.09494373386639707,
+        "needed_for_sales": 19.14994964575,
+        "pair_days": 3044,
+        "spare": 314.47608035949935,
+        "transfer": 49.00748292675,
+        "transfer_day_share": 0.0969119579500657,
+        "transferred_spare": 29.857533281000002
+      },
+      "absent|public_test_week|C2|R2": {
+        "captured_share": 0.057780209273194244,
+        "needed_for_sales": 6.291159722578402,
+        "pair_days": 3044,
+        "spare": 314.47608035949935,
+        "transfer": 24.461653457164118,
+        "transfer_day_share": 0.040735873850197106,
+        "transferred_spare": 18.170493734585722
+      },
+      "absent|public_test_week|MLP+avail|R1": {
+        "captured_share": 0.09901400119415926,
+        "needed_for_sales": 19.290493073249994,
+        "pair_days": 3044,
+        "spare": 314.47608035949935,
+        "transfer": 50.428028069499995,
+        "transfer_day_share": 0.10742444152431012,
+        "transferred_spare": 31.137534996249993
+      },
+      "absent|public_test_week|MLP+avail|R2": {
+        "captured_share": 0.04857341735942019,
+        "needed_for_sales": 5.00489832773883,
+        "pair_days": 3044,
+        "spare": 314.47608035949935,
+        "transfer": 20.280076228595348,
+        "transfer_day_share": 0.03482260183968462,
+        "transferred_spare": 15.275177900856525
+      },
+      "absent|public_test_week|MLP|R1": {
+        "captured_share": 0.09429025650012143,
+        "needed_for_sales": 18.755855073250018,
+        "pair_days": 3044,
+        "spare": 314.47608035949935,
+        "transfer": 48.40788535349997,
+        "transfer_day_share": 0.10742444152431012,
+        "transferred_spare": 29.652030280249992
+      },
+      "absent|public_test_week|MLP|R2": {
+        "captured_share": 0.04979957463646643,
+        "needed_for_sales": 6.093446847461553,
+        "pair_days": 3044,
+        "spare": 314.47608035949935,
+        "transfer": 21.75422188270784,
+        "transfer_day_share": 0.035479632063074903,
+        "transferred_spare": 15.660775035246301
+      },
+      "full|both|C2+avail|R1": {
+        "captured_share": 0.23376642152087054,
+        "needed_for_sales": 41.81930913899999,
+        "pair_days": 8058,
+        "spare": 541.7874731837505,
+        "transfer": 168.4710279700001,
+        "transfer_day_share": 0.10610573343261355,
+        "transferred_spare": 126.65171883099997
+      },
+      "full|both|C2+avail|R2": {
+        "captured_share": 0.15839853959227007,
+        "needed_for_sales": 14.816698909381012,
+        "pair_days": 8058,
+        "spare": 541.7874731837505,
+        "transfer": 100.63504343107324,
+        "transfer_day_share": 0.047282204020848845,
+        "transferred_spare": 85.81834452169227
+      },
+      "full|both|C2|R1": {
+        "captured_share": 0.22704224269832993,
+        "needed_for_sales": 40.99261692525,
+        "pair_days": 8058,
+        "spare": 541.7874731837505,
+        "transfer": 164.00125990274998,
+        "transfer_day_share": 0.10213452469595433,
+        "transferred_spare": 123.0086429775
+      },
+      "full|both|C2|R2": {
+        "captured_share": 0.16132742938574257,
+        "needed_for_sales": 15.189567776885902,
+        "pair_days": 8058,
+        "spare": 541.7874731837505,
+        "transfer": 102.59474809901734,
+        "transfer_day_share": 0.04815090593199305,
+        "transferred_spare": 87.40518032213141
+      },
+      "full|both|MLP+avail|R1": {
+        "captured_share": 0.23207649583493792,
+        "needed_for_sales": 43.68045114050002,
+        "pair_days": 8058,
+        "spare": 541.7874731837505,
+        "transfer": 169.41658940425,
+        "transfer_day_share": 0.10809133780094317,
+        "transferred_spare": 125.73613826375022
+      },
+      "full|both|MLP+avail|R2": {
+        "captured_share": 0.14474850717559626,
+        "needed_for_sales": 11.985752174329713,
+        "pair_days": 8058,
+        "spare": 541.7874731837505,
+        "transfer": 90.40868012411597,
+        "transfer_day_share": 0.04033258873169521,
+        "transferred_spare": 78.42292794978628
+      },
+      "full|both|MLP|R1": {
+        "captured_share": 0.22161321931584865,
+        "needed_for_sales": 39.1538922795,
+        "pair_days": 8058,
+        "spare": 541.7874731837505,
+        "transfer": 159.22115839675007,
+        "transfer_day_share": 0.10312732688011914,
+        "transferred_spare": 120.06726611724997
+      },
+      "full|both|MLP|R2": {
+        "captured_share": 0.1438667412493185,
+        "needed_for_sales": 12.97150834369973,
+        "pair_days": 8058,
+        "spare": 541.7874731837505,
+        "transfer": 90.91670656034836,
+        "transfer_day_share": 0.04070488955075701,
+        "transferred_spare": 77.94519821664872
+      },
+      "full|official_eval_week|C2+avail|R1": {
+        "captured_share": 0.2577633402256109,
+        "needed_for_sales": 22.672600858000006,
+        "pair_days": 4102,
+        "spare": 285.6909106995003,
+        "transfer": 96.31324427199989,
+        "transfer_day_share": 0.1128717698683569,
+        "transferred_spare": 73.64064341399992
+      },
+      "full|official_eval_week|C2+avail|R2": {
+        "captured_share": 0.1813437342092203,
+        "needed_for_sales": 8.819561068349785,
+        "pair_days": 4102,
+        "spare": 285.6909106995003,
+        "transfer": 60.62781764423009,
+        "transfer_day_share": 0.05704534373476353,
+        "transferred_spare": 51.80825657588027
+      },
+      "full|official_eval_week|C2|R1": {
+        "captured_share": 0.2558361830633409,
+        "needed_for_sales": 22.66819199925001,
+        "pair_days": 4102,
+        "spare": 285.6909106995003,
+        "transfer": 95.75826412849989,
+        "transfer_day_share": 0.11189663578742078,
+        "transferred_spare": 73.09007212924993
+      },
+      "full|official_eval_week|C2|R2": {
+        "captured_share": 0.1886920235241736,
+        "needed_for_sales": 9.398550286790906,
+        "pair_days": 4102,
+        "spare": 285.6909106995003,
+        "transfer": 63.306146329143616,
+        "transfer_day_share": 0.05826426133593369,
+        "transferred_spare": 53.907596042352694
+      },
+      "full|official_eval_week|MLP+avail|R1": {
+        "captured_share": 0.24993882809543275,
+        "needed_for_sales": 24.86082342825,
+        "pair_days": 4102,
+        "spare": 285.6909106995003,
+        "transfer": 96.26607484600004,
+        "transfer_day_share": 0.11482203803022915,
+        "transferred_spare": 71.40525141775004
+      },
+      "full|official_eval_week|MLP+avail|R2": {
+        "captured_share": 0.16183607105906983,
+        "needed_for_sales": 7.117582662705623,
+        "pair_days": 4102,
+        "spare": 285.6909106995003,
+        "transfer": 53.35267718760036,
+        "transfer_day_share": 0.047537786445636276,
+        "transferred_spare": 46.235094524894706
+      },
+      "full|official_eval_week|MLP|R1": {
+        "captured_share": 0.24425396498840038,
+        "needed_for_sales": 23.41749156950001,
+        "pair_days": 4102,
+        "spare": 285.6909106995003,
+        "transfer": 93.19862926899992,
+        "transfer_day_share": 0.10580204778156997,
+        "transferred_spare": 69.78113769949996
+      },
+      "full|official_eval_week|MLP|R2": {
+        "captured_share": 0.166146088194796,
+        "needed_for_sales": 8.64192436120689,
+        "pair_days": 4102,
+        "spare": 285.6909106995003,
+        "transfer": 56.10835160673765,
+        "transfer_day_share": 0.04778156996587031,
+        "transferred_spare": 47.46642724553077
+      },
+      "full|public_test_week|C2+avail|R1": {
+        "captured_share": 0.20699643487116362,
+        "needed_for_sales": 19.146708281,
+        "pair_days": 3956,
+        "spare": 256.0965624842503,
+        "transfer": 72.15778369800003,
+        "transfer_day_share": 0.09908998988877654,
+        "transferred_spare": 53.011075417
+      },
+      "full|public_test_week|C2+avail|R2": {
+        "captured_share": 0.13280181356555112,
+        "needed_for_sales": 5.99713784103123,
+        "pair_days": 3956,
+        "spare": 256.0965624842503,
+        "transfer": 40.00722578684312,
+        "transfer_day_share": 0.0371587462082912,
+        "transferred_spare": 34.01008794581192
+      },
+      "full|public_test_week|C2|R1": {
+        "captured_share": 0.19492089375982913,
+        "needed_for_sales": 18.324424925999995,
+        "pair_days": 3956,
+        "spare": 256.0965624842503,
+        "transfer": 68.24299577424999,
+        "transfer_day_share": 0.09201213346814964,
+        "transferred_spare": 49.91857084824999
+      },
+      "full|public_test_week|C2|R2": {
+        "captured_share": 0.13080060097190388,
+        "needed_for_sales": 5.791017490094998,
+        "pair_days": 3956,
+        "spare": 256.0965624842503,
+        "transfer": 39.28860176987367,
+        "transfer_day_share": 0.03766430738119313,
+        "transferred_spare": 33.49758427977867
+      },
+      "full|public_test_week|MLP+avail|R1": {
+        "captured_share": 0.21215000435369505,
+        "needed_for_sales": 18.81962771225001,
+        "pair_days": 3956,
+        "spare": 256.0965624842503,
+        "transfer": 73.1505145582501,
+        "transfer_day_share": 0.10111223458038422,
+        "transferred_spare": 54.330886846000034
+      },
+      "full|public_test_week|MLP+avail|R2": {
+        "captured_share": 0.12568631578907302,
+        "needed_for_sales": 4.868169511624092,
+        "pair_days": 3956,
+        "spare": 256.0965624842503,
+        "transfer": 37.05600293651566,
+        "transfer_day_share": 0.03286147623862487,
+        "transferred_spare": 32.18783342489155
+      },
+      "full|public_test_week|MLP|R1": {
+        "captured_share": 0.19635612415079784,
+        "needed_for_sales": 15.736400709999995,
+        "pair_days": 3956,
+        "spare": 256.0965624842503,
+        "transfer": 66.02252912775,
+        "transfer_day_share": 0.10035389282103134,
+        "transferred_spare": 50.28612841775001
+      },
+      "full|public_test_week|MLP|R2": {
+        "captured_share": 0.1190128078075719,
+        "needed_for_sales": 4.329583982492842,
+        "pair_days": 3956,
+        "spare": 256.0965624842503,
+        "transfer": 34.80835495361074,
+        "transfer_day_share": 0.033367037411526794,
+        "transferred_spare": 30.478770971117907
+      }
+    }
+  },
+  "fixed_period×1": {
+    "comparisons": {
+      "C2+avail_vs_C2": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 3.702890295109453,
+          "low": -14.838318533010401,
+          "replicates": 2000
+        },
+        "needed_difference": -6.862200513044854,
+        "needed_relative_percent": -7.0758127364187295,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 0.03204585426832402,
+          "low": -0.7238680206862693
+        },
+        "share_difference_pp": -0.3199001965026149,
+        "spare_difference": -3.902463068323584,
+        "spare_per_unit_needed_reduced": 0.5686897462271919
+      },
+      "C2+avail_vs_MLP": {
+        "comparable": false,
+        "needed_ci95": {
+          "high": 48.46149232617123,
+          "low": 9.02575710972981,
+          "replicates": 2000
+        },
+        "needed_difference": 24.2130575000797,
+        "needed_relative_percent": 36.7388678029423,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 3.1441585043101767,
+          "low": 1.8590466595616775
+        },
+        "share_difference_pp": 2.504713135876588,
+        "spare_difference": 30.555000016773903,
+        "spare_per_unit_needed_reduced": null
+      },
+      "MLP+avail_vs_C2": {
+        "comparable": false,
+        "needed_ci95": {
+          "high": -27.661465226548522,
+          "low": -56.822547188545045,
+          "replicates": 2000
+        },
+        "needed_difference": -40.17849710791469,
+        "needed_relative_percent": -41.4292064223288,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": -2.636199529949629,
+          "low": -4.165903208776416
+        },
+        "share_difference_pp": -3.3486444913697038,
+        "spare_difference": -40.8501201292907,
+        "spare_per_unit_needed_reduced": 1.0167159816747777
+      },
+      "MLP+avail_vs_C2+avail": {
+        "comparable": false,
+        "needed_ci95": {
+          "high": -18.757382847314386,
+          "low": -57.023924537411894,
+          "replicates": 2000
+        },
+        "needed_difference": -33.31629659486983,
+        "needed_relative_percent": -36.969270001217225,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": -2.4094245003139494,
+          "low": -3.707923627117924
+        },
+        "share_difference_pp": -3.028744294867089,
+        "spare_difference": -36.94765706096712,
+        "spare_per_unit_needed_reduced": 1.1089965223402547
+      },
+      "MLP+avail_vs_MLP": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": -3.8793820332387328,
+          "low": -14.205474118298303,
+          "replicates": 2000
+        },
+        "needed_difference": -9.103239094790133,
+        "needed_relative_percent": -13.812493431734923,
+        "risk_reduced": true,
+        "share_ci95_pp": {
+          "high": -0.0017740872178871588,
+          "low": -1.0522836281602417
+        },
+        "share_difference_pp": -0.5240311589905011,
+        "spare_difference": -6.392657044193214,
+        "spare_per_unit_needed_reduced": 0.7022398266845249
+      },
+      "MLP_vs_C2": {
+        "comparable": false,
+        "needed_ci95": {
+          "high": -20.086182479418902,
+          "low": -47.24382886233783,
+          "replicates": 2000
+        },
+        "needed_difference": -31.075258013124554,
+        "needed_relative_percent": -32.04259421140113,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": -2.2476693799495058,
+          "low": -3.4615829724981158
+        },
+        "share_difference_pp": -2.8246133323792026,
+        "spare_difference": -34.45746308509749,
+        "spare_per_unit_needed_reduced": 1.10883916299406
+      }
+    },
+    "seeds": {
+      "2024": {
+        "C2+avail_vs_C2": {
+          "needed_difference": -11.734320700989201,
+          "share_difference_pp": -0.2239623306356575
+        },
+        "MLP+avail_vs_MLP": {
+          "needed_difference": 5.448158389692452,
+          "share_difference_pp": 1.522945670604925
+        }
+      },
+      "7": {
+        "C2+avail_vs_C2": {
+          "needed_difference": -11.259358393755434,
+          "share_difference_pp": -0.20785108814693476
+        },
+        "MLP+avail_vs_MLP": {
+          "needed_difference": -12.196366416832753,
+          "share_difference_pp": -1.9238699628735008
+        }
+      }
+    },
+    "tables": {
+      "absent|both|C2+avail|R1": {
+        "captured_share": 0.2823879644097282,
+        "needed_for_sales": 222.912366008,
+        "pair_days": 5942,
+        "spare": 1324.5279285710017,
+        "transfer": 596.943111560999,
+        "transfer_day_share": 0.4033995287781892,
+        "transferred_spare": 374.030745552999
+      },
+      "absent|both|C2+avail|R2": {
+        "captured_share": 0.17405378087547976,
+        "needed_for_sales": 75.7378185875874,
+        "pair_days": 5942,
+        "spare": 1324.5279285710017,
+        "transfer": 306.2769124305373,
+        "transfer_day_share": 0.20784247728037697,
+        "transferred_spare": 230.53909384295022
+      },
+      "absent|both|C2|R1": {
+        "captured_share": 0.27567415213504626,
+        "needed_for_sales": 226.70594286700012,
+        "pair_days": 5942,
+        "spare": 1324.5279285710017,
+        "transfer": 591.8440565549994,
+        "transfer_day_share": 0.3902726354762706,
+        "transferred_spare": 365.13811368800003
+      },
+      "absent|both|C2|R2": {
+        "captured_share": 0.17651554311894158,
+        "needed_for_sales": 90.57235819559249,
+        "pair_days": 5942,
+        "spare": 1324.5279285710017,
+        "transfer": 324.3721248835097,
+        "transfer_day_share": 0.21188152137327498,
+        "transferred_spare": 233.799766687917
+      },
+      "absent|both|MLP+avail|R1": {
+        "captured_share": 0.2732909970834153,
+        "needed_for_sales": 195.68797057899985,
+        "pair_days": 5942,
+        "spare": 1324.5279285710017,
+        "transfer": 557.6695288430006,
+        "transfer_day_share": 0.3909458094917536,
+        "transferred_spare": 361.9815582639998
+      },
+      "absent|both|MLP+avail|R2": {
+        "captured_share": 0.14417180845469021,
+        "needed_for_sales": 52.792772895353785,
+        "pair_days": 5942,
+        "spare": 1324.5279285710017,
+        "transfer": 243.75235970617987,
+        "transfer_day_share": 0.15954224166947156,
+        "transferred_spare": 190.95958681082604
+      },
+      "absent|both|MLP|R1": {
+        "captured_share": 0.26914107143486327,
+        "needed_for_sales": 197.49885944000013,
+        "pair_days": 5942,
+        "spare": 1324.5279285710017,
+        "transfer": 553.9837252809988,
+        "transfer_day_share": 0.39330191854594415,
+        "transferred_spare": 356.4848658409994
+      },
+      "absent|both|MLP|R2": {
+        "captured_share": 0.151214080103587,
+        "needed_for_sales": 61.2379595132352,
+        "pair_days": 5942,
+        "spare": 1324.5279285710017,
+        "transfer": 261.5252318036089,
+        "transfer_day_share": 0.18360821272298888,
+        "transferred_spare": 200.2872722903736
+      },
+      "absent|official_eval_week|C2+avail|R1": {
+        "captured_share": 0.2995665077025339,
+        "needed_for_sales": 94.18103656999997,
+        "pair_days": 2898,
+        "spare": 729.7806785699988,
+        "transfer": 312.7988858380006,
+        "transfer_day_share": 0.39061421670117324,
+        "transferred_spare": 218.617849268
+      },
+      "absent|official_eval_week|C2+avail|R2": {
+        "captured_share": 0.19897721257947593,
+        "needed_for_sales": 35.28233047731481,
+        "pair_days": 2898,
+        "spare": 729.7806785699988,
+        "transfer": 180.49205569353163,
+        "transfer_day_share": 0.21601104209799862,
+        "transferred_spare": 145.20972521621684
+      },
+      "absent|official_eval_week|C2|R1": {
+        "captured_share": 0.29274762791422415,
+        "needed_for_sales": 97.80290199999995,
+        "pair_days": 2898,
+        "spare": 729.7806785699988,
+        "transfer": 311.44446454900014,
+        "transfer_day_share": 0.373015873015873,
+        "transferred_spare": 213.641562549
+      },
+      "absent|official_eval_week|C2|R2": {
+        "captured_share": 0.2021388183392674,
+        "needed_for_sales": 45.311468156705914,
+        "pair_days": 2898,
+        "spare": 729.7806785699988,
+        "transfer": 192.8284721696742,
+        "transfer_day_share": 0.2122153209109731,
+        "transferred_spare": 147.51700401296827
+      },
+      "absent|official_eval_week|MLP+avail|R1": {
+        "captured_share": 0.302685773033675,
+        "needed_for_sales": 95.98948771499998,
+        "pair_days": 2898,
+        "spare": 729.7806785699988,
+        "transfer": 316.8837165530003,
+        "transfer_day_share": 0.3895790200138026,
+        "transferred_spare": 220.89422883799998
+      },
+      "absent|official_eval_week|MLP+avail|R2": {
+        "captured_share": 0.16859502130833084,
+        "needed_for_sales": 27.768222201866514,
+        "pair_days": 2898,
+        "spare": 729.7806785699988,
+        "transfer": 150.80561125578362,
+        "transfer_day_share": 0.16804692891649414,
+        "transferred_spare": 123.0373890539171
+      },
+      "absent|official_eval_week|MLP|R1": {
+        "captured_share": 0.29500001285023114,
+        "needed_for_sales": 90.79921499800002,
+        "pair_days": 2898,
+        "spare": 729.7806785699988,
+        "transfer": 306.0845245539998,
+        "transfer_day_share": 0.36783988957902003,
+        "transferred_spare": 215.28530955600004
+      },
+      "absent|official_eval_week|MLP|R2": {
+        "captured_share": 0.17390884887732375,
+        "needed_for_sales": 30.70539049824755,
+        "pair_days": 2898,
+        "spare": 729.7806785699988,
+        "transfer": 157.6207082412682,
+        "transfer_day_share": 0.18012422360248448,
+        "transferred_spare": 126.91531774302071
+      },
+      "absent|public_test_week|C2+avail|R1": {
+        "captured_share": 0.261309146506753,
+        "needed_for_sales": 128.7313294380001,
+        "pair_days": 3044,
+        "spare": 594.747250001,
+        "transfer": 284.1442257229999,
+        "transfer_day_share": 0.4155716162943495,
+        "transferred_spare": 155.4128962849998
+      },
+      "absent|public_test_week|C2+avail|R2": {
+        "captured_share": 0.1434716488837735,
+        "needed_for_sales": 40.45548811027258,
+        "pair_days": 3044,
+        "spare": 594.747250001,
+        "transfer": 125.78485673700578,
+        "transfer_day_share": 0.20006570302233903,
+        "transferred_spare": 85.32936862673334
+      },
+      "absent|public_test_week|C2|R1": {
+        "captured_share": 0.25472425662959414,
+        "needed_for_sales": 128.90304086699993,
+        "pair_days": 3044,
+        "spare": 594.747250001,
+        "transfer": 280.3995920059995,
+        "transfer_day_share": 0.4067017082785808,
+        "transferred_spare": 151.4965511390001
+      },
+      "absent|public_test_week|C2|R2": {
+        "captured_share": 0.14507467277033048,
+        "needed_for_sales": 45.26089003888656,
+        "pair_days": 3044,
+        "spare": 594.747250001,
+        "transfer": 131.54365271383557,
+        "transfer_day_share": 0.21156373193166886,
+        "transferred_spare": 86.28276267494901
+      },
+      "absent|public_test_week|MLP+avail|R1": {
+        "captured_share": 0.23722233171445994,
+        "needed_for_sales": 99.69848286400006,
+        "pair_days": 3044,
+        "spare": 594.747250001,
+        "transfer": 240.7858122899999,
+        "transfer_day_share": 0.39224704336399474,
+        "transferred_spare": 141.08732942600005
+      },
+      "absent|public_test_week|MLP+avail|R2": {
+        "captured_share": 0.11420346669412054,
+        "needed_for_sales": 25.024550693487257,
+        "pair_days": 3044,
+        "spare": 594.747250001,
+        "transfer": 92.94674845039631,
+        "transfer_day_share": 0.1514454664914586,
+        "transferred_spare": 67.92219775690899
+      },
+      "absent|public_test_week|MLP|R1": {
+        "captured_share": 0.237411028440674,
+        "needed_for_sales": 106.69964444200001,
+        "pair_days": 3044,
+        "spare": 594.747250001,
+        "transfer": 247.89920072699977,
+        "transfer_day_share": 0.4175427069645204,
+        "transferred_spare": 141.19955628500006
+      },
+      "absent|public_test_week|MLP|R2": {
+        "captured_share": 0.12336661421676084,
+        "needed_for_sales": 30.532569014987683,
+        "pair_days": 3044,
+        "spare": 594.747250001,
+        "transfer": 103.90452356234067,
+        "transfer_day_share": 0.18692509855453351,
+        "transferred_spare": 73.37195454735279
+      },
+      "full|both|C2+avail|R1": {
+        "captured_share": 0.377693442870794,
+        "needed_for_sales": 327.48759840600025,
+        "pair_days": 8058,
+        "spare": 1219.9001785519974,
+        "transfer": 788.2358968020023,
+        "transfer_day_share": 0.4049391908662199,
+        "transferred_spare": 460.7482983960002
+      },
+      "full|both|C2+avail|R2": {
+        "captured_share": 0.2265395446835324,
+        "needed_for_sales": 90.11889224151003,
+        "pair_days": 8058,
+        "spare": 1219.9001785519974,
+        "transfer": 366.47452325003934,
+        "transfer_day_share": 0.1955820302804666,
+        "transferred_spare": 276.3556310085294
+      },
+      "full|both|C2|R1": {
+        "captured_share": 0.36446218965779836,
+        "needed_for_sales": 310.8317485510002,
+        "pair_days": 8058,
+        "spare": 1219.9001785519974,
+        "transfer": 755.4392387900008,
+        "transfer_day_share": 0.39513526929759246,
+        "transferred_spare": 444.6074902390002
+      },
+      "full|both|C2|R2": {
+        "captured_share": 0.2297385466485584,
+        "needed_for_sales": 96.98109275455496,
+        "pair_days": 8058,
+        "spare": 1219.9001785519974,
+        "transfer": 377.23918683140784,
+        "transfer_day_share": 0.20551005212211468,
+        "transferred_spare": 280.2580940768528
+      },
+      "full|both|MLP+avail|R1": {
+        "captured_share": 0.3767325176437874,
+        "needed_for_sales": 256.6496852640002,
+        "pair_days": 8058,
+        "spare": 1219.9001785519974,
+        "transfer": 716.2257508040005,
+        "transfer_day_share": 0.39265326383718047,
+        "transferred_spare": 459.5760655399998
+      },
+      "full|both|MLP+avail|R2": {
+        "captured_share": 0.19625210173486107,
+        "needed_for_sales": 56.8025956466401,
+        "pair_days": 8058,
+        "spare": 1219.9001785519974,
+        "transfer": 296.2105695942016,
+        "transfer_day_share": 0.15822784810126583,
+        "transferred_spare": 239.4079739475618
+      },
+      "full|both|MLP|R1": {
+        "captured_share": 0.36391359688376174,
+        "needed_for_sales": 246.65049527400012,
+        "pair_days": 8058,
+        "spare": 1219.9001785519974,
+        "transfer": 690.5887570900002,
+        "transfer_day_share": 0.3958798709357161,
+        "transferred_spare": 443.9382618160006
+      },
+      "full|both|MLP|R2": {
+        "captured_share": 0.20149241332476578,
+        "needed_for_sales": 65.90583474143031,
+        "pair_days": 8058,
+        "spare": 1219.9001785519974,
+        "transfer": 311.7064657331854,
+        "transfer_day_share": 0.17783569123852072,
+        "transferred_spare": 245.80063099175464
+      },
+      "full|official_eval_week|C2+avail|R1": {
+        "captured_share": 0.39034864800202185,
+        "needed_for_sales": 143.54071756300004,
+        "pair_days": 4102,
+        "spare": 637.711499994002,
+        "transfer": 392.47053940099954,
+        "transfer_day_share": 0.38298391028766454,
+        "transferred_spare": 248.92982183800004
+      },
+      "full|official_eval_week|C2+avail|R2": {
+        "captured_share": 0.2408125178589841,
+        "needed_for_sales": 38.4290254223058,
+        "pair_days": 4102,
+        "spare": 637.711499994002,
+        "transfer": 191.99793740349108,
+        "transfer_day_share": 0.1962457337883959,
+        "transferred_spare": 153.56891198118515
+      },
+      "full|official_eval_week|C2|R1": {
+        "captured_share": 0.3787915271690602,
+        "needed_for_sales": 136.75231913400003,
+        "pair_days": 4102,
+        "spare": 637.711499994002,
+        "transfer": 378.31203211000053,
+        "transfer_day_share": 0.37225743539736716,
+        "transferred_spare": 241.55971297600016
+      },
+      "full|official_eval_week|C2|R2": {
+        "captured_share": 0.24773976227347222,
+        "needed_for_sales": 44.65407078441353,
+        "pair_days": 4102,
+        "spare": 637.711499994002,
+        "transfer": 202.64056619198715,
+        "transfer_day_share": 0.20575329107752316,
+        "transferred_spare": 157.98649540757344
+      },
+      "full|official_eval_week|MLP+avail|R1": {
+        "captured_share": 0.3978366538354511,
+        "needed_for_sales": 128.7301322750001,
+        "pair_days": 4102,
+        "spare": 637.711499994002,
+        "transfer": 382.4351415449998,
+        "transfer_day_share": 0.3917601170160897,
+        "transferred_spare": 253.70500927000003
+      },
+      "full|official_eval_week|MLP+avail|R2": {
+        "captured_share": 0.21153382423916262,
+        "needed_for_sales": 31.425522468936343,
+        "pair_days": 4102,
+        "spare": 637.711499994002,
+        "transfer": 166.32307482396047,
+        "transfer_day_share": 0.16626036079960996,
+        "transferred_spare": 134.89755235502398
+      },
+      "full|official_eval_week|MLP|R1": {
+        "captured_share": 0.3758477273504623,
+        "needed_for_sales": 120.89039485099988,
+        "pair_days": 4102,
+        "spare": 637.711499994002,
+        "transfer": 360.57281282900027,
+        "transfer_day_share": 0.3651877133105802,
+        "transferred_spare": 239.682417978
+      },
+      "full|official_eval_week|MLP|R2": {
+        "captured_share": 0.21748581816058676,
+        "needed_for_sales": 36.47499530333958,
+        "pair_days": 4102,
+        "spare": 637.711499994002,
+        "transfer": 175.16820262995003,
+        "transfer_day_share": 0.16918576304241834,
+        "transferred_spare": 138.69320732661055
+      },
+      "full|public_test_week|C2+avail|R1": {
+        "captured_share": 0.3638313219739091,
+        "needed_for_sales": 183.94688084300023,
+        "pair_days": 3956,
+        "spare": 582.1886785579998,
+        "transfer": 395.76535740100036,
+        "transfer_day_share": 0.4277047522750253,
+        "transferred_spare": 211.8184765580003
+      },
+      "full|public_test_week|C2+avail|R2": {
+        "captured_share": 0.21090537062910455,
+        "needed_for_sales": 51.68986681920417,
+        "pair_days": 3956,
+        "spare": 582.1886785579998,
+        "transfer": 174.4765858465478,
+        "transfer_day_share": 0.1948938321536906,
+        "transferred_spare": 122.78671902734355
+      },
+      "full|public_test_week|C2|R1": {
+        "captured_share": 0.34876627585050435,
+        "needed_for_sales": 174.07942941700023,
+        "pair_days": 3956,
+        "spare": 582.1886785579998,
+        "transfer": 377.1272066800001,
+        "transfer_day_share": 0.41885743174924167,
+        "transferred_spare": 203.04777726299994
+      },
+      "full|public_test_week|C2|R2": {
+        "captured_share": 0.21002057094639595,
+        "needed_for_sales": 52.32702197014139,
+        "pair_days": 3956,
+        "spare": 582.1886785579998,
+        "transfer": 174.59862063942023,
+        "transfer_day_share": 0.20525783619817997,
+        "transferred_spare": 122.2715986692789
+      },
+      "full|public_test_week|MLP+avail|R1": {
+        "captured_share": 0.3536156985737234,
+        "needed_for_sales": 127.91955298900012,
+        "pair_days": 3956,
+        "spare": 582.1886785579998,
+        "transfer": 333.7906092589997,
+        "transfer_day_share": 0.3935793731041456,
+        "transferred_spare": 205.87105626999997
+      },
+      "full|public_test_week|MLP+avail|R2": {
+        "captured_share": 0.17951297481667858,
+        "needed_for_sales": 25.377073177703814,
+        "pair_days": 3956,
+        "spare": 582.1886785579998,
+        "transfer": 129.8874947702414,
+        "transfer_day_share": 0.14989888776541963,
+        "transferred_spare": 104.5104215925376
+      },
+      "full|public_test_week|MLP|R1": {
+        "captured_share": 0.35084131890697934,
+        "needed_for_sales": 125.76010042300001,
+        "pair_days": 3956,
+        "spare": 582.1886785579998,
+        "transfer": 330.0159442609997,
+        "transfer_day_share": 0.4277047522750253,
+        "transferred_spare": 204.2558438380001
+      },
+      "full|public_test_week|MLP|R2": {
+        "captured_share": 0.18397373155801375,
+        "needed_for_sales": 29.430839438090683,
+        "pair_days": 3956,
+        "spare": 582.1886785579998,
+        "transfer": 136.53826310323473,
+        "transfer_day_share": 0.18680485338725986,
+        "transferred_spare": 107.1074236651442
+      }
+    }
+  },
+  "fixed_period×1.5": {
+    "comparisons": {
+      "C2+avail_vs_C2": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": -10.999070175367585,
+          "low": -55.360184889306176,
+          "replicates": 2000
+        },
+        "needed_difference": -35.79373907665638,
+        "needed_relative_percent": -5.648510868939822,
+        "risk_reduced": true,
+        "share_ci95_pp": {
+          "high": -0.10262224866207632,
+          "low": -0.9881160337448689
+        },
+        "share_difference_pp": -0.5521478558583537,
+        "spare_difference": -22.163528573671556,
+        "spare_per_unit_needed_reduced": 0.6192012666295027
+      },
+      "C2+avail_vs_MLP": {
+        "comparable": false,
+        "needed_ci95": {
+          "high": 359.6230558025372,
+          "low": 79.25876198327315,
+          "replicates": 2000
+        },
+        "needed_difference": 179.26662642876823,
+        "needed_relative_percent": 42.82280986996915,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 9.693465529244541,
+          "low": 3.9132798162876727
+        },
+        "share_difference_pp": 6.3444568047582255,
+        "spare_difference": 254.67010001892686,
+        "spare_per_unit_needed_reduced": null
+      },
+      "MLP+avail_vs_C2": {
+        "comparable": false,
+        "needed_ci95": {
+          "high": -134.43358109706293,
+          "low": -387.65523226573623,
+          "replicates": 2000
+        },
+        "needed_difference": -225.74967872482165,
+        "needed_relative_percent": -35.624931812961755,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": -4.007425586260494,
+          "low": -10.028755738221527
+        },
+        "share_difference_pp": -6.532031996191972,
+        "spare_difference": -262.19947475242293,
+        "spare_per_unit_needed_reduced": 1.1614611202704386
+      },
+      "MLP+avail_vs_C2+avail": {
+        "comparable": false,
+        "needed_ci95": {
+          "high": -90.44292539540768,
+          "low": -367.8479726013648,
+          "replicates": 2000
+        },
+        "needed_difference": -189.95593964816527,
+        "needed_relative_percent": -31.771009890880244,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": -3.363381797619256,
+          "low": -9.599560482221332
+        },
+        "share_difference_pp": -5.979884140333619,
+        "spare_difference": -240.03594617875137,
+        "spare_per_unit_needed_reduced": 1.2636401189841384
+      },
+      "MLP+avail_vs_MLP": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 2.9702003683474643,
+          "low": -23.792353984649182,
+          "replicates": 2000
+        },
+        "needed_difference": -10.689313219397036,
+        "needed_relative_percent": -2.5534391802518415,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 0.901860408439082,
+          "low": -0.20715402092035926
+        },
+        "share_difference_pp": 0.3645726644246061,
+        "spare_difference": 14.634153840175486,
+        "spare_per_unit_needed_reduced": -1.3690452828737458
+      },
+      "MLP_vs_C2": {
+        "comparable": false,
+        "needed_ci95": {
+          "high": -123.51030541632117,
+          "low": -377.0500965389817,
+          "replicates": 2000
+        },
+        "needed_difference": -215.0603655054246,
+        "needed_relative_percent": -33.93808088710686,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": -4.641220829664529,
+          "low": -10.11097095800738
+        },
+        "share_difference_pp": -6.896604660616578,
+        "spare_difference": -276.8336285925984,
+        "spare_per_unit_needed_reduced": 1.2872368552987308
+      }
+    },
+    "seeds": {
+      "2024": {
+        "C2+avail_vs_C2": {
+          "needed_difference": -38.65538739412102,
+          "share_difference_pp": -0.5905848071221742
+        },
+        "MLP+avail_vs_MLP": {
+          "needed_difference": 36.962432874083106,
+          "share_difference_pp": 2.4252961960676944
+        }
+      },
+      "7": {
+        "C2+avail_vs_C2": {
+          "needed_difference": -26.975644819668332,
+          "share_difference_pp": -0.38439428534368103
+        },
+        "MLP+avail_vs_MLP": {
+          "needed_difference": -28.213249653609125,
+          "share_difference_pp": -1.2519899401986612
+        }
+      }
+    },
+    "tables": {
+      "absent|both|C2+avail|R1": {
+        "captured_share": 0.6279515218436581,
+        "needed_for_sales": 823.8463224589982,
+        "pair_days": 5942,
+        "spare": 3442.0950357385054,
+        "transfer": 2985.3151384815014,
+        "transfer_day_share": 0.8554358801750253,
+        "transferred_spare": 2161.468816022495
+      },
+      "absent|both|C2+avail|R2": {
+        "captured_share": 0.46772580265023217,
+        "needed_for_sales": 380.5638358743535,
+        "pair_days": 5942,
+        "spare": 3442.0950357385054,
+        "transfer": 1990.5204992635229,
+        "transfer_day_share": 0.709188825311343,
+        "transferred_spare": 1609.956663389172
+      },
+      "absent|both|C2|R1": {
+        "captured_share": 0.6234203918675637,
+        "needed_for_sales": 838.8306426084996,
+        "pair_days": 5942,
+        "spare": 3442.0950357385054,
+        "transfer": 2984.7028786340097,
+        "transfer_day_share": 0.8564456411982497,
+        "transferred_spare": 2145.8722360254947
+      },
+      "absent|both|C2|R2": {
+        "captured_share": 0.4788194059596644,
+        "needed_for_sales": 432.00855377222945,
+        "pair_days": 5942,
+        "spare": 3442.0950357385054,
+        "transfer": 2080.150454041252,
+        "transfer_day_share": 0.7270279367216426,
+        "transferred_spare": 1648.1419002690209
+      },
+      "absent|both|MLP+avail|R1": {
+        "captured_share": 0.614647179962326,
+        "needed_for_sales": 736.7552643215002,
+        "pair_days": 5942,
+        "spare": 3442.0950357385054,
+        "transfer": 2852.429271200503,
+        "transfer_day_share": 0.845506563446651,
+        "transferred_spare": 2115.674006878994
+      },
+      "absent|both|MLP+avail|R2": {
+        "captured_share": 0.42261051708377045,
+        "needed_for_sales": 296.2786594752967,
+        "pair_days": 5942,
+        "spare": 3442.0950357385054,
+        "transfer": 1750.944222380222,
+        "transfer_day_share": 0.6649276337933355,
+        "transferred_spare": 1454.6655629049292
+      },
+      "absent|both|MLP|R1": {
+        "captured_share": 0.6170278074750548,
+        "needed_for_sales": 765.2189584710004,
+        "pair_days": 5942,
+        "spare": 3442.0950357385054,
+        "transfer": 2889.0873114935007,
+        "transfer_day_share": 0.8547627061595422,
+        "transferred_spare": 2123.8683530225003
+      },
+      "absent|both|MLP|R2": {
+        "captured_share": 0.42719127692230086,
+        "needed_for_sales": 317.7358616163498,
+        "pair_days": 5942,
+        "spare": 3442.0950357385054,
+        "transfer": 1788.1688352213937,
+        "transfer_day_share": 0.6795691686300909,
+        "transferred_spare": 1470.432973605045
+      },
+      "absent|official_eval_week|C2+avail|R1": {
+        "captured_share": 0.6168251762560962,
+        "needed_for_sales": 324.5767837354999,
+        "pair_days": 2898,
+        "spare": 1787.254178571001,
+        "transfer": 1427.0001574470007,
+        "transfer_day_share": 0.8309178743961353,
+        "transferred_spare": 1102.423373711502
+      },
+      "absent|official_eval_week|C2+avail|R2": {
+        "captured_share": 0.45950046138577394,
+        "needed_for_sales": 148.71336045772242,
+        "pair_days": 2898,
+        "spare": 1787.254178571001,
+        "transfer": 969.9574801247485,
+        "transfer_day_share": 0.6828847481021394,
+        "transferred_spare": 821.2441196670273
+      },
+      "absent|official_eval_week|C2|R1": {
+        "captured_share": 0.6091092840638463,
+        "needed_for_sales": 331.07551559800066,
+        "pair_days": 2898,
+        "spare": 1787.254178571001,
+        "transfer": 1419.7086287474972,
+        "transfer_day_share": 0.8302277432712215,
+        "transferred_spare": 1088.6331131495
+      },
+      "absent|official_eval_week|C2|R2": {
+        "captured_share": 0.46718937804529026,
+        "needed_for_sales": 170.46579612537082,
+        "pair_days": 2898,
+        "spare": 1787.254178571001,
+        "transfer": 1005.4519642208019,
+        "transfer_day_share": 0.6980676328502415,
+        "transferred_spare": 834.986168095432
+      },
+      "absent|official_eval_week|MLP+avail|R1": {
+        "captured_share": 0.6255648914923414,
+        "needed_for_sales": 331.08074402249963,
+        "pair_days": 2898,
+        "spare": 1787.254178571001,
+        "transfer": 1449.1242103094978,
+        "transfer_day_share": 0.8343685300207039,
+        "transferred_spare": 1118.043466287002
+      },
+      "absent|official_eval_week|MLP+avail|R2": {
+        "captured_share": 0.44715453804699085,
+        "needed_for_sales": 132.80213618497862,
+        "pair_days": 2898,
+        "spare": 1787.254178571001,
+        "transfer": 931.9809527764492,
+        "transfer_day_share": 0.6542443064182195,
+        "transferred_spare": 799.17881659147
+      },
+      "absent|official_eval_week|MLP|R1": {
+        "captured_share": 0.6213801607158376,
+        "needed_for_sales": 325.7721104605,
+        "pair_days": 2898,
+        "spare": 1787.254178571001,
+        "transfer": 1436.3363991810013,
+        "transfer_day_share": 0.8302277432712215,
+        "transferred_spare": 1110.5642887205008
+      },
+      "absent|official_eval_week|MLP|R2": {
+        "captured_share": 0.4439234891628014,
+        "needed_for_sales": 132.0272193945359,
+        "pair_days": 2898,
+        "spare": 1787.254178571001,
+        "transfer": 925.4313303665698,
+        "transfer_day_share": 0.6518288474810214,
+        "transferred_spare": 793.4041109720353
+      },
+      "absent|public_test_week|C2+avail|R1": {
+        "captured_share": 0.6399681502447957,
+        "needed_for_sales": 499.269538723499,
+        "pair_days": 3044,
+        "spare": 1654.8408571675006,
+        "transfer": 1558.3149810344999,
+        "transfer_day_share": 0.878777923784494,
+        "transferred_spare": 1059.0454423109975
+      },
+      "absent|public_test_week|C2+avail|R2": {
+        "captured_share": 0.47660930071072793,
+        "needed_for_sales": 231.85047541663167,
+        "pair_days": 3044,
+        "spare": 1654.8408571675006,
+        "transfer": 1020.5630191387762,
+        "transfer_day_share": 0.7342312746386334,
+        "transferred_spare": 788.7125437221441
+      },
+      "absent|public_test_week|C2|R1": {
+        "captured_share": 0.6388766136011516,
+        "needed_for_sales": 507.7551270104999,
+        "pair_days": 3044,
+        "spare": 1654.8408571675006,
+        "transfer": 1564.9942498864993,
+        "transfer_day_share": 0.8814060446780552,
+        "transferred_spare": 1057.2391228759998
+      },
+      "absent|public_test_week|C2|R2": {
+        "captured_share": 0.491380019203431,
+        "needed_for_sales": 261.5427576468596,
+        "pair_days": 3044,
+        "spare": 1654.8408571675006,
+        "transfer": 1074.6984898204485,
+        "transfer_day_share": 0.7545992115637319,
+        "transferred_spare": 813.1557321735887
+      },
+      "absent|public_test_week|MLP+avail|R1": {
+        "captured_share": 0.6028558796279583,
+        "needed_for_sales": 405.6745202989998,
+        "pair_days": 3044,
+        "spare": 1654.8408571675006,
+        "transfer": 1403.3050608910005,
+        "transfer_day_share": 0.8561103810775296,
+        "transferred_spare": 997.630540591998
+      },
+      "absent|public_test_week|MLP+avail|R2": {
+        "captured_share": 0.39610258803702614,
+        "needed_for_sales": 163.476523290318,
+        "pair_days": 3044,
+        "spare": 1654.8408571675006,
+        "transfer": 818.963269603775,
+        "transfer_day_share": 0.6750985545335085,
+        "transferred_spare": 655.4867463134577
+      },
+      "absent|public_test_week|MLP|R1": {
+        "captured_share": 0.6123271974541498,
+        "needed_for_sales": 439.4468480105001,
+        "pair_days": 3044,
+        "spare": 1654.8408571675006,
+        "transfer": 1452.750912312499,
+        "transfer_day_share": 0.8781208935611038,
+        "transferred_spare": 1013.3040643019986
+      },
+      "absent|public_test_week|MLP|R2": {
+        "captured_share": 0.4091202242805649,
+        "needed_for_sales": 185.70864222181356,
+        "pair_days": 3044,
+        "spare": 1654.8408571675006,
+        "transfer": 862.7375048548234,
+        "transfer_day_share": 0.7059789750328516,
+        "transferred_spare": 677.0288626330101
+      },
+      "full|both|C2+avail|R1": {
+        "captured_share": 0.7175634829770605,
+        "needed_for_sales": 1269.7258102615026,
+        "pair_days": 8058,
+        "spare": 4014.0568035380047,
+        "transfer": 4150.066391076,
+        "transfer_day_share": 0.8565400843881856,
+        "transferred_spare": 2880.340580814497
+      },
+      "full|both|C2+avail|R2": {
+        "captured_share": 0.5423483540174208,
+        "needed_for_sales": 597.8907825107923,
+        "pair_days": 8058,
+        "spare": 4014.0568035380047,
+        "transfer": 2774.907882842052,
+        "transfer_day_share": 0.7087366592206503,
+        "transferred_spare": 2177.017100331266
+      },
+      "full|both|C2|R1": {
+        "captured_share": 0.7079609261845082,
+        "needed_for_sales": 1236.0851816905026,
+        "pair_days": 8058,
+        "spare": 4014.0568035380047,
+        "transfer": 4077.880554080493,
+        "transfer_day_share": 0.8590220898485976,
+        "transferred_spare": 2841.7953723899923
+      },
+      "full|both|C2|R2": {
+        "captured_share": 0.547869832576005,
+        "needed_for_sales": 633.6845215874486,
+        "pair_days": 8058,
+        "spare": 4014.0568035380047,
+        "transfer": 2832.8651504923864,
+        "transfer_day_share": 0.7300819061801936,
+        "transferred_spare": 2199.1806289049405
+      },
+      "full|both|MLP+avail|R1": {
+        "captured_share": 0.7076608567258674,
+        "needed_for_sales": 1059.093303694999,
+        "pair_days": 8058,
+        "spare": 4014.0568035380047,
+        "transfer": 3899.6841802330146,
+        "transfer_day_share": 0.8515760734673616,
+        "transferred_spare": 2840.5908765380013
+      },
+      "full|both|MLP+avail|R2": {
+        "captured_share": 0.4825495126140867,
+        "needed_for_sales": 407.93484286262685,
+        "pair_days": 8058,
+        "spare": 4014.0568035380047,
+        "transfer": 2344.915997015142,
+        "transfer_day_share": 0.6696450732191611,
+        "transferred_spare": 1936.9811541525228
+      },
+      "full|both|MLP|R1": {
+        "captured_share": 0.7030152986497903,
+        "needed_for_sales": 1056.2402236965002,
+        "pair_days": 8058,
+        "spare": 4014.0568035380047,
+        "transfer": 3878.183566232988,
+        "transfer_day_share": 0.8546785802928767,
+        "transferred_spare": 2821.9433425364928
+      },
+      "full|both|MLP|R2": {
+        "captured_share": 0.47890378596983857,
+        "needed_for_sales": 418.62415608202525,
+        "pair_days": 8058,
+        "spare": 4014.0568035380047,
+        "transfer": 2340.971156394359,
+        "transfer_day_share": 0.6836684040704889,
+        "transferred_spare": 1922.3470003123389
+      },
+      "full|official_eval_week|C2+avail|R1": {
+        "captured_share": 0.7073642877087409,
+        "needed_for_sales": 582.7235679819994,
+        "pair_days": 4102,
+        "spare": 2039.4682142810043,
+        "transfer": 2025.3705486815006,
+        "transfer_day_share": 0.825938566552901,
+        "transferred_spare": 1442.6469806995003
+      },
+      "full|official_eval_week|C2+avail|R2": {
+        "captured_share": 0.5327298696976072,
+        "needed_for_sales": 258.58187345739105,
+        "pair_days": 4102,
+        "spare": 2039.4682142810043,
+        "transfer": 1345.0675095037243,
+        "transfer_day_share": 0.6684544124817162,
+        "transferred_spare": 1086.485636046331
+      },
+      "full|official_eval_week|C2|R1": {
+        "captured_share": 0.697970245603136,
+        "needed_for_sales": 565.1706286965004,
+        "pair_days": 4102,
+        "spare": 2039.4682142810043,
+        "transfer": 1988.6587591180028,
+        "transfer_day_share": 0.8278888347147733,
+        "transferred_spare": 1423.4881304215019
+      },
+      "full|official_eval_week|C2|R2": {
+        "captured_share": 0.5373933648593585,
+        "needed_for_sales": 274.6169793885912,
+        "pair_days": 4102,
+        "spare": 2039.4682142810043,
+        "transfer": 1370.613665584767,
+        "transfer_day_share": 0.6908824963432472,
+        "transferred_spare": 1095.9966861961761
+      },
+      "full|official_eval_week|MLP+avail|R1": {
+        "captured_share": 0.710617068277003,
+        "needed_for_sales": 510.4313018399994,
+        "pair_days": 4102,
+        "spare": 2039.4682142810043,
+        "transfer": 1959.7122251164956,
+        "transfer_day_share": 0.8303266699171136,
+        "transferred_spare": 1449.2809232765019
+      },
+      "full|official_eval_week|MLP+avail|R2": {
+        "captured_share": 0.4834995107083974,
+        "needed_for_sales": 198.01280076235562,
+        "pair_days": 4102,
+        "spare": 2039.4682142810043,
+        "transfer": 1184.0946844725531,
+        "transfer_day_share": 0.6462701121404193,
+        "transferred_spare": 986.0818837101946
+      },
+      "full|official_eval_week|MLP|R1": {
+        "captured_share": 0.6967206121449391,
+        "needed_for_sales": 503.2589555590004,
+        "pair_days": 4102,
+        "spare": 2039.4682142810043,
+        "transfer": 1924.1984982629979,
+        "transfer_day_share": 0.8242320819112628,
+        "transferred_spare": 1420.9395427040072
+      },
+      "full|official_eval_week|MLP|R2": {
+        "captured_share": 0.4711226879753331,
+        "needed_for_sales": 200.1589565367261,
+        "pair_days": 4102,
+        "spare": 2039.4682142810043,
+        "transfer": 1160.9987036890436,
+        "transfer_day_share": 0.6401755241345685,
+        "transferred_spare": 960.8397471523193
+      },
+      "full|public_test_week|C2+avail|R1": {
+        "captured_share": 0.7280977961368522,
+        "needed_for_sales": 687.0022422795007,
+        "pair_days": 3956,
+        "spare": 1974.588589257004,
+        "transfer": 2124.695842394496,
+        "transfer_day_share": 0.8882709807886754,
+        "transferred_spare": 1437.6936001150007
+      },
+      "full|public_test_week|C2+avail|R2": {
+        "captured_share": 0.5522828756420973,
+        "needed_for_sales": 339.3089090534023,
+        "pair_days": 3956,
+        "spare": 1974.588589257004,
+        "transfer": 1429.8403733383313,
+        "transfer_day_share": 0.7505055611729019,
+        "transferred_spare": 1090.5314642849303
+      },
+      "full|public_test_week|C2|R1": {
+        "captured_share": 0.718279873430331,
+        "needed_for_sales": 670.9145529940001,
+        "pair_days": 3956,
+        "spare": 1974.588589257004,
+        "transfer": 2089.2217949625033,
+        "transfer_day_share": 0.8913043478260869,
+        "transferred_spare": 1418.3072419684966
+      },
+      "full|public_test_week|C2|R2": {
+        "captured_share": 0.5586905286046779,
+        "needed_for_sales": 359.067542198858,
+        "pair_days": 3956,
+        "spare": 1974.588589257004,
+        "transfer": 1462.2514849076204,
+        "transfer_day_share": 0.7707280080889788,
+        "transferred_spare": 1103.183942708761
+      },
+      "full|public_test_week|MLP+avail|R1": {
+        "captured_share": 0.7046075120818046,
+        "needed_for_sales": 548.6620018550008,
+        "pair_days": 3956,
+        "spare": 1974.588589257004,
+        "transfer": 1939.971955116504,
+        "transfer_day_share": 0.8736097067745198,
+        "transferred_spare": 1391.309953261498
+      },
+      "full|public_test_week|MLP+avail|R2": {
+        "captured_share": 0.4815683001592374,
+        "needed_for_sales": 209.92204210027163,
+        "pair_days": 3956,
+        "spare": 1974.588589257004,
+        "transfer": 1160.8213125425923,
+        "transfer_day_share": 0.6938827098078868,
+        "transferred_spare": 950.8992704423221
+      },
+      "full|public_test_week|MLP|R1": {
+        "captured_share": 0.7095168114790272,
+        "needed_for_sales": 552.9812681374987,
+        "pair_days": 3956,
+        "spare": 1974.588589257004,
+        "transfer": 1953.9850679699978,
+        "transfer_day_share": 0.8862487360970678,
+        "transferred_spare": 1401.0037998325001
+      },
+      "full|public_test_week|MLP|R2": {
+        "captured_share": 0.48694054973842066,
+        "needed_for_sales": 218.46519954529916,
+        "pair_days": 3956,
+        "spare": 1974.588589257004,
+        "transfer": 1179.9724527053181,
+        "transfer_day_share": 0.7287664307381193,
+        "transferred_spare": 961.5072531600181
+      }
+    }
+  },
+  "rolling_7d×0.75": {
+    "comparisons": {
+      "C2+avail_vs_C2": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 0.019213150373832644,
+          "low": -2.6195698003389376,
+          "replicates": 2000
+        },
+        "needed_difference": -0.9221497390960007,
+        "needed_relative_percent": -74.20239613408695,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 0.0,
+          "low": -4.861226687592335e-16
+        },
+        "share_difference_pp": -1.9974364297136318e-16,
+        "spare_difference": -9.71445146547012e-16,
+        "spare_per_unit_needed_reduced": 1.0534570529720438e-15
+      },
+      "C2+avail_vs_MLP": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 0.9521920289147148,
+          "low": -0.3764598743555416,
+          "replicates": 2000
+        },
+        "needed_difference": 0.19191071818639105,
+        "needed_relative_percent": 149.12773571531412,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 0.0,
+          "low": -1.7384061225583943e-16
+        },
+        "share_difference_pp": -6.277657350528557e-17,
+        "spare_difference": -3.0531133177191805e-16,
+        "spare_per_unit_needed_reduced": null
+      },
+      "MLP+avail_vs_C2": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 0.12208832913060969,
+          "low": -3.5525486788798197,
+          "replicates": 2000
+        },
+        "needed_difference": -1.1786304357054769,
+        "needed_relative_percent": -94.84056523363017,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 0.053512596055177525,
+          "low": -3.160312302245414e-16
+        },
+        "share_difference_pp": 0.016889799294907998,
+        "spare_difference": 0.08214285724999934,
+        "spare_per_unit_needed_reduced": -0.06969348046814369
+      },
+      "MLP+avail_vs_C2+avail": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 0.1669161770117498,
+          "low": -0.9490784354709046,
+          "replicates": 2000
+        },
+        "needed_difference": -0.25648069660947614,
+        "needed_relative_percent": -80.00033339070256,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 0.053512596055177844,
+          "low": 7.332477617008131e-19
+        },
+        "share_difference_pp": 0.016889799294908196,
+        "spare_difference": 0.08214285725000031,
+        "spare_per_unit_needed_reduced": -0.3202691599636173
+      },
+      "MLP+avail_vs_MLP": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 0.18301573394177229,
+          "low": -0.3829528560986478,
+          "replicates": 2000
+        },
+        "needed_difference": -0.06456997842308507,
+        "needed_relative_percent": -50.17528342564557,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 0.053512596055177726,
+          "low": 0.0
+        },
+        "share_difference_pp": 0.016889799294908137,
+        "spare_difference": 0.08214285725,
+        "spare_per_unit_needed_reduced": -1.27215246552773
+      },
+      "MLP_vs_C2": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 0.2573776330283053,
+          "low": -3.470870188361328,
+          "replicates": 2000
+        },
+        "needed_difference": -1.1140604572823918,
+        "needed_relative_percent": -89.64482866918007,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 0.0,
+          "low": -3.737678717644673e-16
+        },
+        "share_difference_pp": -1.3696706946607759e-16,
+        "spare_difference": -6.661338147750939e-16,
+        "spare_per_unit_needed_reduced": 5.979332723109501e-16
+      }
+    },
+    "seeds": {
+      "2024": {
+        "C2+avail_vs_C2": {
+          "needed_difference": -0.8884289751032985,
+          "share_difference_pp": -1.1699270516894138e-16
+        },
+        "MLP+avail_vs_MLP": {
+          "needed_difference": 0.594406350663525,
+          "share_difference_pp": 0.04144469293716667
+        }
+      },
+      "7": {
+        "C2+avail_vs_C2": {
+          "needed_difference": -0.2959593432380494,
+          "share_difference_pp": -9.13113796440518e-17
+        },
+        "MLP+avail_vs_MLP": {
+          "needed_difference": 0.0,
+          "share_difference_pp": 0.021237360063469
+        }
+      }
+    },
+    "tables": {
+      "absent|both|C2+avail|R1": {
+        "captured_share": 0.002880946788930902,
+        "needed_for_sales": 12.167845285499997,
+        "pair_days": 5942,
+        "spare": 707.8353571419995,
+        "transfer": 14.207081284749997,
+        "transfer_day_share": 0.011780545270952542,
+        "transferred_spare": 2.0392359992500015
+      },
+      "absent|both|C2+avail|R2": {
+        "captured_share": -1.0979334521738275e-18,
+        "needed_for_sales": 1.7920874574412933,
+        "pair_days": 5942,
+        "spare": 707.8353571419995,
+        "transfer": 1.7920874574412924,
+        "transfer_day_share": 0.0003365870077415012,
+        "transferred_spare": -7.771561172376096e-16
+      },
+      "absent|both|C2|R1": {
+        "captured_share": 0.002216231881710449,
+        "needed_for_sales": 10.090327856500002,
+        "pair_days": 5942,
+        "spare": 707.8353571419995,
+        "transfer": 11.659055142,
+        "transfer_day_share": 0.004712218108381017,
+        "transferred_spare": 1.568727285500001
+      },
+      "absent|both|C2|R2": {
+        "captured_share": -7.8423818012416255e-19,
+        "needed_for_sales": 5.423126028538082,
+        "pair_days": 5942,
+        "spare": 707.8353571419995,
+        "transfer": 5.423126028538081,
+        "transfer_day_share": 0.0003365870077415012,
+        "transferred_spare": -5.551115123125783e-16
+      },
+      "absent|both|MLP+avail|R1": {
+        "captured_share": 0.004608497837930969,
+        "needed_for_sales": 1.9753151397500006,
+        "pair_days": 5942,
+        "spare": 707.8353571419995,
+        "transfer": 5.237372852750002,
+        "transfer_day_share": 0.01682935038707506,
+        "transferred_spare": 3.2620577129999995
+      },
+      "absent|both|MLP+avail|R2": {
+        "captured_share": 9.42725528124996e-05,
+        "needed_for_sales": 0.01890322028061242,
+        "pair_days": 5942,
+        "spare": 707.8353571419995,
+        "transfer": 0.08563266636933609,
+        "transfer_day_share": 0.0005048805116122518,
+        "transferred_spare": 0.06672944608872367
+      },
+      "absent|both|MLP|R1": {
+        "captured_share": 0.0009993494251348803,
+        "needed_for_sales": 0.49060014275000097,
+        "pair_days": 5942,
+        "spare": 707.8353571419995,
+        "transfer": 1.197975000000001,
+        "transfer_day_share": 0.004207337596768765,
+        "transferred_spare": 0.7073748572499998
+      },
+      "absent|both|MLP|R2": {
+        "captured_share": 7.380520166425909e-05,
+        "needed_for_sales": 0.0,
+        "pair_days": 5942,
+        "spare": 707.8353571419995,
+        "transfer": 0.052241931278958126,
+        "transfer_day_share": 0.0001682935038707506,
+        "transferred_spare": 0.052241931278958126
+      },
+      "absent|official_eval_week|C2+avail|R1": {
+        "captured_share": 0.001353365679020427,
+        "needed_for_sales": 4.35566342825,
+        "pair_days": 2898,
+        "spare": 398.3914285755006,
+        "transfer": 4.894832714499999,
+        "transfer_day_share": 0.014492753623188406,
+        "transferred_spare": 0.5391692862500003
+      },
+      "absent|official_eval_week|C2+avail|R2": {
+        "captured_share": -2.229411468203321e-18,
+        "needed_for_sales": 1.7585893040331744,
+        "pair_days": 2898,
+        "spare": 398.3914285755006,
+        "transfer": 1.7585893040331735,
+        "transfer_day_share": 0.0003450655624568668,
+        "transferred_spare": -8.881784197001252e-16
+      },
+      "absent|official_eval_week|C2|R1": {
+        "captured_share": 0.0005083535939117703,
+        "needed_for_sales": 6.137576999249998,
+        "pair_days": 2898,
+        "spare": 398.3914285755006,
+        "transfer": 6.34010071375,
+        "transfer_day_share": 0.006211180124223602,
+        "transferred_spare": 0.20252371450000006
+      },
+      "absent|official_eval_week|C2|R2": {
+        "captured_share": -2.229411468203321e-18,
+        "needed_for_sales": 4.575908129276199,
+        "pair_days": 2898,
+        "spare": 398.3914285755006,
+        "transfer": 4.575908129276198,
+        "transfer_day_share": 0.0003450655624568668,
+        "transferred_spare": -8.881784197001252e-16
+      },
+      "absent|official_eval_week|MLP+avail|R1": {
+        "captured_share": 0.004637324382469435,
+        "needed_for_sales": 1.2500055702500001,
+        "pair_days": 2898,
+        "spare": 398.3914285755006,
+        "transfer": 3.09747585575,
+        "transfer_day_share": 0.017598343685300208,
+        "transferred_spare": 1.8474702854999994
+      },
+      "absent|official_eval_week|MLP+avail|R2": {
+        "captured_share": 0.00016749719321854719,
+        "needed_for_sales": 0.0,
+        "pair_days": 2898,
+        "spare": 398.3914285755006,
+        "transfer": 0.06672944608872367,
+        "transfer_day_share": 0.0006901311249137336,
+        "transferred_spare": 0.06672944608872367
+      },
+      "absent|official_eval_week|MLP|R1": {
+        "captured_share": 0.0006715943392825624,
+        "needed_for_sales": 0.312577427500001,
+        "pair_days": 2898,
+        "spare": 398.3914285755006,
+        "transfer": 0.5801348557500005,
+        "transfer_day_share": 0.005521048999309869,
+        "transferred_spare": 0.26755742824999945
+      },
+      "absent|official_eval_week|MLP|R2": {
+        "captured_share": 0.00013113216683841773,
+        "needed_for_sales": 0.0,
+        "pair_days": 2898,
+        "spare": 398.3914285755006,
+        "transfer": 0.052241931278958126,
+        "transfer_day_share": 0.0003450655624568668,
+        "transferred_spare": 0.052241931278958126
+      },
+      "absent|public_test_week|C2+avail|R1": {
+        "captured_share": 0.004847620439506005,
+        "needed_for_sales": 7.812181857250001,
+        "pair_days": 3044,
+        "spare": 309.4439285664999,
+        "transfer": 9.31224857025,
+        "transfer_day_share": 0.009198423127463863,
+        "transferred_spare": 1.500066713000001
+      },
+      "absent|public_test_week|C2+avail|R2": {
+        "captured_share": 3.5878003157737452e-19,
+        "needed_for_sales": 0.0334981534081189,
+        "pair_days": 3044,
+        "spare": 309.4439285664999,
+        "transfer": 0.033498153408119014,
+        "transfer_day_share": 0.000328515111695138,
+        "transferred_spare": 1.1102230246251565e-16
+      },
+      "absent|public_test_week|C2|R1": {
+        "captured_share": 0.004415027877033955,
+        "needed_for_sales": 3.9527508572500016,
+        "pair_days": 3044,
+        "spare": 309.4439285664999,
+        "transfer": 5.318954428250002,
+        "transfer_day_share": 0.0032851511169513796,
+        "transferred_spare": 1.366203571000001
+      },
+      "absent|public_test_week|C2|R2": {
+        "captured_share": 1.0763400947321236e-18,
+        "needed_for_sales": 0.8472178992618833,
+        "pair_days": 3044,
+        "spare": 309.4439285664999,
+        "transfer": 0.8472178992618836,
+        "transfer_day_share": 0.000328515111695138,
+        "transferred_spare": 3.3306690738754696e-16
+      },
+      "absent|public_test_week|MLP+avail|R1": {
+        "captured_share": 0.004571385304126282,
+        "needed_for_sales": 0.7253095695000004,
+        "pair_days": 3044,
+        "spare": 309.4439285664999,
+        "transfer": 2.139896997000002,
+        "transfer_day_share": 0.016097240473061762,
+        "transferred_spare": 1.4145874275000005
+      },
+      "absent|public_test_week|MLP+avail|R2": {
+        "captured_share": -4.4847503947171816e-20,
+        "needed_for_sales": 0.01890322028061242,
+        "pair_days": 3044,
+        "spare": 309.4439285664999,
+        "transfer": 0.018903220280612407,
+        "transfer_day_share": 0.000328515111695138,
+        "transferred_spare": -1.3877787807814457e-17
+      },
+      "absent|public_test_week|MLP|R1": {
+        "captured_share": 0.0014213154255035998,
+        "needed_for_sales": 0.17802271524999996,
+        "pair_days": 3044,
+        "spare": 309.4439285664999,
+        "transfer": 0.6178401442500002,
+        "transfer_day_share": 0.002956636005256242,
+        "transferred_spare": 0.4398174290000003
+      },
+      "absent|public_test_week|MLP|R2": {
+        "captured_share": 0.0,
+        "needed_for_sales": 0.0,
+        "pair_days": 3044,
+        "spare": 309.4439285664999,
+        "transfer": 0.0,
+        "transfer_day_share": 0.0,
+        "transferred_spare": 0.0
+      },
+      "full|both|C2+avail|R1": {
+        "captured_share": 0.0007411863733980493,
+        "needed_for_sales": 14.017725428999992,
+        "pair_days": 8058,
+        "spare": 486.34596430499937,
+        "transfer": 14.378198430499996,
+        "transfer_day_share": 0.007321916108215438,
+        "transferred_spare": 0.3604730014999996
+      },
+      "full|both|C2+avail|R2": {
+        "captured_share": -6.277657350528561e-19,
+        "needed_for_sales": 0.3205995347005437,
+        "pair_days": 8058,
+        "spare": 486.34596430499937,
+        "transfer": 0.32059953470054336,
+        "transfer_day_share": 0.0002482005460412013,
+        "transferred_spare": -3.0531133177191805e-16
+      },
+      "full|both|C2|R1": {
+        "captured_share": 0.00011184660199192475,
+        "needed_for_sales": 7.9945440007499995,
+        "pair_days": 8058,
+        "spare": 486.34596430499937,
+        "transfer": 8.048940144249999,
+        "transfer_day_share": 0.0022338049143708115,
+        "transferred_spare": 0.054396143500000105
+      },
+      "full|both|C2|R2": {
+        "captured_share": 1.3696706946607769e-18,
+        "needed_for_sales": 1.2427492737965444,
+        "pair_days": 8058,
+        "spare": 486.34596430499937,
+        "transfer": 1.242749273796545,
+        "transfer_day_share": 0.0002482005460412013,
+        "transferred_spare": 6.661338147750939e-16
+      },
+      "full|both|MLP+avail|R1": {
+        "captured_share": 0.0026527996985514137,
+        "needed_for_sales": 2.999144143500001,
+        "pair_days": 8058,
+        "spare": 486.34596430499937,
+        "transfer": 4.289322571000001,
+        "transfer_day_share": 0.012782328121121867,
+        "transferred_spare": 1.290178427499999
+      },
+      "full|both|MLP+avail|R2": {
+        "captured_share": 0.00016889799294908146,
+        "needed_for_sales": 0.06411883809106758,
+        "pair_days": 8058,
+        "spare": 486.34596430499937,
+        "transfer": 0.1462616953410676,
+        "transfer_day_share": 0.0002482005460412013,
+        "transferred_spare": 0.08214285725
+      },
+      "full|both|MLP|R1": {
+        "captured_share": 0.0006770292202805386,
+        "needed_for_sales": 0.8928801420000003,
+        "pair_days": 8058,
+        "spare": 486.34596430499937,
+        "transfer": 1.2221505710000007,
+        "transfer_day_share": 0.002482005460412013,
+        "transferred_spare": 0.32927042900000036
+      },
+      "full|both|MLP|R2": {
+        "captured_share": 0.0,
+        "needed_for_sales": 0.12868881651415265,
+        "pair_days": 8058,
+        "spare": 486.34596430499937,
+        "transfer": 0.12868881651415265,
+        "transfer_day_share": 0.00012410027302060066,
+        "transferred_spare": 0.0
+      },
+      "full|official_eval_week|C2+avail|R1": {
+        "captured_share": 0.0009042928200053158,
+        "needed_for_sales": 2.241932143499999,
+        "pair_days": 4102,
+        "spare": 264.76964286699985,
+        "transfer": 2.4813614304999985,
+        "transfer_day_share": 0.005363237445148708,
+        "transferred_spare": 0.23942928699999966
+      },
+      "full|official_eval_week|C2+avail|R2": {
+        "captured_share": 0.0,
+        "needed_for_sales": 0.0,
+        "pair_days": 4102,
+        "spare": 264.76964286699985,
+        "transfer": 0.0,
+        "transfer_day_share": 0.0,
+        "transferred_spare": 0.0
+      },
+      "full|official_eval_week|C2|R1": {
+        "captured_share": 0.0002054470554516123,
+        "needed_for_sales": 0.8238932855000008,
+        "pair_days": 4102,
+        "spare": 264.76964286699985,
+        "transfer": 0.8782894290000011,
+        "transfer_day_share": 0.0024378352023403218,
+        "transferred_spare": 0.054396143500000105
+      },
+      "full|official_eval_week|C2|R2": {
+        "captured_share": 0.0,
+        "needed_for_sales": 0.0,
+        "pair_days": 4102,
+        "spare": 264.76964286699985,
+        "transfer": 0.0,
+        "transfer_day_share": 0.0,
+        "transferred_spare": 0.0
+      },
+      "full|official_eval_week|MLP+avail|R1": {
+        "captured_share": 0.0006980817532501046,
+        "needed_for_sales": 1.1858880015000004,
+        "pair_days": 4102,
+        "spare": 264.76964286699985,
+        "transfer": 1.3707188579999996,
+        "transfer_day_share": 0.008288639687957094,
+        "transferred_spare": 0.1848308564999993
+      },
+      "full|official_eval_week|MLP+avail|R2": {
+        "captured_share": 1.3103643281705073e-20,
+        "needed_for_sales": 0.003113593443810153,
+        "pair_days": 4102,
+        "spare": 264.76964286699985,
+        "transfer": 0.0031135934438101566,
+        "transfer_day_share": 0.00024378352023403217,
+        "transferred_spare": 3.469446951953614e-18
+      },
+      "full|official_eval_week|MLP|R1": {
+        "captured_share": 0.00047206857873349745,
+        "needed_for_sales": 0.6978298565,
+        "pair_days": 4102,
+        "spare": 264.76964286699985,
+        "transfer": 0.8228192855000003,
+        "transfer_day_share": 0.0036567528035104826,
+        "transferred_spare": 0.12498942900000032
+      },
+      "full|official_eval_week|MLP|R2": {
+        "captured_share": 0.0,
+        "needed_for_sales": 0.12868881651415265,
+        "pair_days": 4102,
+        "spare": 264.76964286699985,
+        "transfer": 0.12868881651415265,
+        "transfer_day_share": 0.00024378352023403217,
+        "transferred_spare": 0.0
+      },
+      "full|public_test_week|C2+avail|R1": {
+        "captured_share": 0.000546284520450755,
+        "needed_for_sales": 11.775793285499997,
+        "pair_days": 3956,
+        "spare": 221.57632143799958,
+        "transfer": 11.896837,
+        "transfer_day_share": 0.00935288169868554,
+        "transferred_spare": 0.12104371449999995
+      },
+      "full|public_test_week|C2+avail|R2": {
+        "captured_share": -1.3779059503763303e-18,
+        "needed_for_sales": 0.3205995347005437,
+        "pair_days": 3956,
+        "spare": 221.57632143799958,
+        "transfer": 0.32059953470054336,
+        "transfer_day_share": 0.0005055611729019212,
+        "transferred_spare": -3.0531133177191805e-16
+      },
+      "full|public_test_week|C2|R1": {
+        "captured_share": 0.0,
+        "needed_for_sales": 7.170650715249998,
+        "pair_days": 3956,
+        "spare": 221.57632143799958,
+        "transfer": 7.170650715249998,
+        "transfer_day_share": 0.0020222446916076846,
+        "transferred_spare": 0.0
+      },
+      "full|public_test_week|C2|R2": {
+        "captured_share": 3.0063402553665386e-18,
+        "needed_for_sales": 1.2427492737965444,
+        "pair_days": 3956,
+        "spare": 221.57632143799958,
+        "transfer": 1.242749273796545,
+        "transfer_day_share": 0.0005055611729019212,
+        "transferred_spare": 6.661338147750939e-16
+      },
+      "full|public_test_week|MLP+avail|R1": {
+        "captured_share": 0.004988563596626423,
+        "needed_for_sales": 1.8132561419999997,
+        "pair_days": 3956,
+        "spare": 221.57632143799958,
+        "transfer": 2.918603713,
+        "transfer_day_share": 0.01744186046511628,
+        "transferred_spare": 1.1053475709999996
+      },
+      "full|public_test_week|MLP+avail|R2": {
+        "captured_share": 0.00037072037624284157,
+        "needed_for_sales": 0.06100524464725743,
+        "pair_days": 3956,
+        "spare": 221.57632143799958,
+        "transfer": 0.14314810189725743,
+        "transfer_day_share": 0.0002527805864509606,
+        "transferred_spare": 0.08214285725
+      },
+      "full|public_test_week|MLP|R1": {
+        "captured_share": 0.0009219441801102424,
+        "needed_for_sales": 0.19505028550000036,
+        "pair_days": 3956,
+        "spare": 221.57632143799958,
+        "transfer": 0.3993312855000004,
+        "transfer_day_share": 0.0012639029322548028,
+        "transferred_spare": 0.20428100000000005
+      },
+      "full|public_test_week|MLP|R2": {
+        "captured_share": 0.0,
+        "needed_for_sales": 0.0,
+        "pair_days": 3956,
+        "spare": 221.57632143799958,
+        "transfer": 0.0,
+        "transfer_day_share": 0.0,
+        "transferred_spare": 0.0
+      }
+    }
+  },
+  "rolling_7d×1": {
+    "comparisons": {
+      "C2+avail_vs_C2": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 11.635940787412329,
+          "low": -9.610642013974797,
+          "replicates": 2000
+        },
+        "needed_difference": -1.1839939529460395,
+        "needed_relative_percent": -1.7890841139549958,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 0.2142976081510337,
+          "low": -0.290735505306429
+        },
+        "share_difference_pp": -0.028449365427575188,
+        "spare_difference": -0.3836724095693427,
+        "spare_per_unit_needed_reduced": 0.3240492982372762
+      },
+      "C2+avail_vs_MLP": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 146.44134291777135,
+          "low": 6.522935044680932,
+          "replicates": 2000
+        },
+        "needed_difference": 55.281574883317305,
+        "needed_relative_percent": 569.1382754655816,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 1.8511046528679125,
+          "low": 0.5088139589883823
+        },
+        "share_difference_pp": 1.1374329653344708,
+        "spare_difference": 15.339591585775318,
+        "spare_per_unit_needed_reduced": null
+      },
+      "MLP+avail_vs_C2": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": -15.63414158489131,
+          "low": -143.6323216946907,
+          "replicates": 2000
+        },
+        "needed_difference": -60.6416304987595,
+        "needed_relative_percent": -91.63305057403781,
+        "risk_reduced": true,
+        "share_ci95_pp": {
+          "high": -0.8523418886252453,
+          "low": -2.216662378767907
+        },
+        "share_difference_pp": -1.4907982844254373,
+        "spare_difference": -20.105129283936428,
+        "spare_per_unit_needed_reduced": 0.33154005125814856
+      },
+      "MLP+avail_vs_C2+avail": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": -10.632989820046006,
+          "low": -150.14120915844882,
+          "replicates": 2000
+        },
+        "needed_difference": -59.45763654581346,
+        "needed_relative_percent": -91.48063191298365,
+        "risk_reduced": true,
+        "share_ci95_pp": {
+          "high": -0.8359783288021597,
+          "low": -2.1630093583909336
+        },
+        "share_difference_pp": -1.4623489189978622,
+        "spare_difference": -19.721456874367085,
+        "spare_per_unit_needed_reduced": 0.3316892163914261
+      },
+      "MLP+avail_vs_MLP": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": -1.682264665069295,
+          "low": -6.874779402573312,
+          "replicates": 2000
+        },
+        "needed_difference": -4.176061662496156,
+        "needed_relative_percent": -42.993647301973695,
+        "risk_reduced": true,
+        "share_ci95_pp": {
+          "high": -0.12346212099976318,
+          "low": -0.5112434851318075
+        },
+        "share_difference_pp": -0.32491595366339143,
+        "spare_difference": -4.381865288591769,
+        "spare_per_unit_needed_reduced": 1.0492817498227738
+      },
+      "MLP_vs_C2": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": -11.733909266562263,
+          "low": -139.5384437719721,
+          "replicates": 2000
+        },
+        "needed_difference": -56.465568836263344,
+        "needed_relative_percent": -85.3227771468146,
+        "risk_reduced": true,
+        "share_ci95_pp": {
+          "high": -0.5192485730299377,
+          "low": -1.9134554203690382
+        },
+        "share_difference_pp": -1.1658823307620458,
+        "spare_difference": -15.723263995344661,
+        "spare_per_unit_needed_reduced": 0.27845755067018574
+      }
+    },
+    "seeds": {
+      "2024": {
+        "C2+avail_vs_C2": {
+          "needed_difference": -7.8737730663562004,
+          "share_difference_pp": -0.34142735370550037
+        },
+        "MLP+avail_vs_MLP": {
+          "needed_difference": -12.237390230307792,
+          "share_difference_pp": -0.9420069071766096
+        }
+      },
+      "7": {
+        "C2+avail_vs_C2": {
+          "needed_difference": 2.7212162406526232,
+          "share_difference_pp": 0.11274622116676375
+        },
+        "MLP+avail_vs_MLP": {
+          "needed_difference": -6.262947712452661,
+          "share_difference_pp": -1.11250112163369
+        }
+      }
+    },
+    "tables": {
+      "absent|both|C2+avail|R1": {
+        "captured_share": 0.1682966992022608,
+        "needed_for_sales": 220.34632156699988,
+        "pair_days": 5942,
+        "spare": 1390.9522857109953,
+        "transfer": 454.4389999999991,
+        "transfer_day_share": 0.5011780545270953,
+        "transferred_spare": 234.09267843300051
+      },
+      "absent|both|C2+avail|R2": {
+        "captured_share": 0.02331618576273756,
+        "needed_for_sales": 24.193983206328387,
+        "pair_days": 5942,
+        "spare": 1390.9522857109953,
+        "transfer": 56.62568508707038,
+        "transfer_day_share": 0.08212722988892629,
+        "transferred_spare": 32.431701880741976
+      },
+      "absent|both|C2|R1": {
+        "captured_share": 0.15500983816622363,
+        "needed_for_sales": 223.15831528600026,
+        "pair_days": 5942,
+        "spare": 1390.9522857109953,
+        "transfer": 438.7696039910002,
+        "transfer_day_share": 0.5050488051161225,
+        "transferred_spare": 215.61128870500025
+      },
+      "absent|both|C2|R2": {
+        "captured_share": 0.022685280154957667,
+        "needed_for_sales": 31.881079714567743,
+        "pair_days": 5942,
+        "spare": 1390.9522857109953,
+        "transfer": 63.43522199810045,
+        "transfer_day_share": 0.0848199259508583,
+        "transferred_spare": 31.55414228353265
+      },
+      "absent|both|MLP+avail|R1": {
+        "captured_share": 0.15701839808643123,
+        "needed_for_sales": 166.49041642300023,
+        "pair_days": 5942,
+        "spare": 1390.9522857109953,
+        "transfer": 384.89551613999953,
+        "transfer_day_share": 0.4693705822955234,
+        "transferred_spare": 218.4050997170005
+      },
+      "absent|both|MLP+avail|R2": {
+        "captured_share": 0.008274058395182415,
+        "needed_for_sales": 3.4998094404015494,
+        "pair_days": 5942,
+        "spare": 1390.9522857109953,
+        "transfer": 15.008629877286783,
+        "transfer_day_share": 0.03382699427802087,
+        "transferred_spare": 11.50882043688523
+      },
+      "absent|both|MLP|R1": {
+        "captured_share": 0.1405643505622192,
+        "needed_for_sales": 164.66282713899992,
+        "pair_days": 5942,
+        "spare": 1390.9522857109953,
+        "transfer": 360.18113184299995,
+        "transfer_day_share": 0.508751262201279,
+        "transferred_spare": 195.51830470400043
+      },
+      "absent|both|MLP|R2": {
+        "captured_share": 0.009079071479561118,
+        "needed_for_sales": 8.876079182936119,
+        "pair_days": 5942,
+        "spare": 1390.9522857109953,
+        "transfer": 21.504634409565174,
+        "transfer_day_share": 0.05402221474251094,
+        "transferred_spare": 12.628555226629045
+      },
+      "absent|official_eval_week|C2+avail|R1": {
+        "captured_share": 0.17154355155208548,
+        "needed_for_sales": 85.665657419,
+        "pair_days": 2898,
+        "spare": 771.3895714279989,
+        "transfer": 217.99256413199998,
+        "transfer_day_share": 0.515527950310559,
+        "transferred_spare": 132.32690671300006
+      },
+      "absent|official_eval_week|C2+avail|R2": {
+        "captured_share": 0.020698322779140743,
+        "needed_for_sales": 6.512179998345948,
+        "pair_days": 2898,
+        "spare": 771.3895714279989,
+        "transfer": 22.47865033622569,
+        "transfer_day_share": 0.08385093167701864,
+        "transferred_spare": 15.966470337879764
+      },
+      "absent|official_eval_week|C2|R1": {
+        "captured_share": 0.15335291209085475,
+        "needed_for_sales": 90.16249656599986,
+        "pair_days": 2898,
+        "spare": 771.3895714279989,
+        "transfer": 208.45733370100027,
+        "transfer_day_share": 0.5096618357487923,
+        "transferred_spare": 118.29483713500004
+      },
+      "absent|official_eval_week|C2|R2": {
+        "captured_share": 0.019795526313279466,
+        "needed_for_sales": 12.62638884171228,
+        "pair_days": 2898,
+        "spare": 771.3895714279989,
+        "transfer": 27.896451400704585,
+        "transfer_day_share": 0.0914423740510697,
+        "transferred_spare": 15.270062558992324
+      },
+      "absent|official_eval_week|MLP+avail|R1": {
+        "captured_share": 0.18118479971575002,
+        "needed_for_sales": 86.89786699899996,
+        "pair_days": 2898,
+        "spare": 771.3895714279989,
+        "transfer": 226.66193200100048,
+        "transfer_day_share": 0.49309868875086266,
+        "transferred_spare": 139.76406500200022
+      },
+      "absent|official_eval_week|MLP+avail|R2": {
+        "captured_share": 0.009413868512305714,
+        "needed_for_sales": 1.565434407211419,
+        "pair_days": 2898,
+        "spare": 771.3895714279989,
+        "transfer": 8.827194404398456,
+        "transfer_day_share": 0.037267080745341616,
+        "transferred_spare": 7.261759997187039
+      },
+      "absent|official_eval_week|MLP|R1": {
+        "captured_share": 0.16361819513369014,
+        "needed_for_sales": 82.71321028200003,
+        "pair_days": 2898,
+        "spare": 771.3895714279989,
+        "transfer": 208.9265797040002,
+        "transfer_day_share": 0.5034506556245687,
+        "transferred_spare": 126.21336942199994
+      },
+      "absent|official_eval_week|MLP|R2": {
+        "captured_share": 0.010004230789819822,
+        "needed_for_sales": 5.162302269786264,
+        "pair_days": 2898,
+        "spare": 771.3895714279989,
+        "transfer": 12.879461571212163,
+        "transfer_day_share": 0.042443064182194616,
+        "transferred_spare": 7.7171593014259035
+      },
+      "absent|public_test_week|C2+avail|R1": {
+        "captured_share": 0.16425418988902563,
+        "needed_for_sales": 134.68066414799998,
+        "pair_days": 3044,
+        "spare": 619.5627142830003,
+        "transfer": 236.44643586799987,
+        "transfer_day_share": 0.48751642575558474,
+        "transferred_spare": 101.76577172000006
+      },
+      "absent|public_test_week|C2+avail|R2": {
+        "captured_share": 0.026575568805680815,
+        "needed_for_sales": 17.681803207982433,
+        "pair_days": 3044,
+        "spare": 619.5627142830003,
+        "transfer": 34.14703475084468,
+        "transfer_day_share": 0.0804862023653088,
+        "transferred_spare": 16.465231542862238
+      },
+      "absent|public_test_week|C2|R1": {
+        "captured_share": 0.15707280203687063,
+        "needed_for_sales": 132.9958187200001,
+        "pair_days": 3044,
+        "spare": 619.5627142830003,
+        "transfer": 230.31227029000044,
+        "transfer_day_share": 0.5006570302233903,
+        "transferred_spare": 97.31645156999996
+      },
+      "absent|public_test_week|C2|R2": {
+        "captured_share": 0.026283182233432765,
+        "needed_for_sales": 19.25469087285548,
+        "pair_days": 3044,
+        "spare": 619.5627142830003,
+        "transfer": 35.53877059739582,
+        "transfer_day_share": 0.07851511169513797,
+        "transferred_spare": 16.284079724540334
+      },
+      "absent|public_test_week|MLP+avail|R1": {
+        "captured_share": 0.1269299021746471,
+        "needed_for_sales": 79.592549424,
+        "pair_days": 3044,
+        "spare": 619.5627142830003,
+        "transfer": 158.2335841390001,
+        "transfer_day_share": 0.4467805519053876,
+        "transferred_spare": 78.64103471500007
+      },
+      "absent|public_test_week|MLP+avail|R2": {
+        "captured_share": 0.00685493226398102,
+        "needed_for_sales": 1.9343750331901317,
+        "pair_days": 3044,
+        "spare": 619.5627142830003,
+        "transfer": 6.181435472888325,
+        "transfer_day_share": 0.03055190538764783,
+        "transferred_spare": 4.247060439698194
+      },
+      "absent|public_test_week|MLP|R1": {
+        "captured_share": 0.11186104922760624,
+        "needed_for_sales": 81.94961685700002,
+        "pair_days": 3044,
+        "spare": 619.5627142830003,
+        "transfer": 151.25455213900003,
+        "transfer_day_share": 0.5137976346911958,
+        "transferred_spare": 69.30493528200005
+      },
+      "absent|public_test_week|MLP|R2": {
+        "captured_share": 0.007927197379666306,
+        "needed_for_sales": 3.7137769131498555,
+        "pair_days": 3044,
+        "spare": 619.5627142830003,
+        "transfer": 8.625172838352999,
+        "transfer_day_share": 0.06504599211563732,
+        "transferred_spare": 4.911395925203144
+      },
+      "full|both|C2+avail|R1": {
+        "captured_share": 0.24894541247189308,
+        "needed_for_sales": 446.76869273099936,
+        "pair_days": 8058,
+        "spare": 1348.6150000289942,
+        "transfer": 782.5002101790009,
+        "transfer_day_share": 0.5374782824522214,
+        "transferred_spare": 335.7315174480001
+      },
+      "full|both|C2+avail|R2": {
+        "captured_share": 0.022802013622718886,
+        "needed_for_sales": 64.99478119299565,
+        "pair_days": 8058,
+        "spare": 1348.6150000289942,
+        "transfer": 95.74591879545991,
+        "transfer_day_share": 0.0775626706378754,
+        "transferred_spare": 30.75113760246416
+      },
+      "full|both|C2|R1": {
+        "captured_share": 0.22244166920844793,
+        "needed_for_sales": 400.8895711600004,
+        "pair_days": 8058,
+        "spare": 1348.6150000289942,
+        "transfer": 700.8777428859994,
+        "transfer_day_share": 0.5476545048399106,
+        "transferred_spare": 299.98817172600053
+      },
+      "full|both|C2|R2": {
+        "captured_share": 0.023086507276994645,
+        "needed_for_sales": 66.17877514594161,
+        "pair_days": 8058,
+        "spare": 1348.6150000289942,
+        "transfer": 97.3135851579752,
+        "transfer_day_share": 0.08339538346984364,
+        "transferred_spare": 31.13481001203351
+      },
+      "full|both|MLP+avail|R1": {
+        "captured_share": 0.24161640699532083,
+        "needed_for_sales": 279.4101312960001,
+        "pair_days": 8058,
+        "spare": 1348.6150000289942,
+        "transfer": 605.2576420230005,
+        "transfer_day_share": 0.5060809133780094,
+        "transferred_spare": 325.8475107270001
+      },
+      "full|both|MLP+avail|R2": {
+        "captured_share": 0.008178524432740208,
+        "needed_for_sales": 5.537144647182178,
+        "pair_days": 8058,
+        "spare": 1348.6150000289942,
+        "transfer": 16.56682537527924,
+        "transfer_day_share": 0.036857781087118395,
+        "transferred_spare": 11.029680728097066
+      },
+      "full|both|MLP|R1": {
+        "captured_share": 0.20756422616015896,
+        "needed_for_sales": 238.32771502100033,
+        "pair_days": 8058,
+        "spare": 1348.6150000289942,
+        "transfer": 518.2519438899999,
+        "transfer_day_share": 0.5471581037478283,
+        "transferred_spare": 279.92422886900096
+      },
+      "full|both|MLP|R2": {
+        "captured_share": 0.011427683969374125,
+        "needed_for_sales": 9.713206309678327,
+        "pair_days": 8058,
+        "spare": 1348.6150000289942,
+        "transfer": 25.124752326367183,
+        "transfer_day_share": 0.05162571357656987,
+        "transferred_spare": 15.411546016688824
+      },
+      "full|official_eval_week|C2+avail|R1": {
+        "captured_share": 0.26175362674081065,
+        "needed_for_sales": 218.18033043199983,
+        "pair_days": 4102,
+        "spare": 751.2097143039996,
+        "transfer": 414.8121975939992,
+        "transfer_day_share": 0.5409556313993175,
+        "transferred_spare": 196.6318671620001
+      },
+      "full|official_eval_week|C2+avail|R2": {
+        "captured_share": 0.025610934624207892,
+        "needed_for_sales": 25.967901396862217,
+        "pair_days": 4102,
+        "spare": 751.2097143039996,
+        "transfer": 45.2070842789718,
+        "transfer_day_share": 0.07337883959044368,
+        "transferred_spare": 19.23918288210962
+      },
+      "full|official_eval_week|C2|R1": {
+        "captured_share": 0.23243336159566813,
+        "needed_for_sales": 192.26300142999978,
+        "pair_days": 4102,
+        "spare": 751.2097143039996,
+        "transfer": 366.8692005890009,
+        "transfer_day_share": 0.5455875182837641,
+        "transferred_spare": 174.60619915900008
+      },
+      "full|official_eval_week|C2|R2": {
+        "captured_share": 0.024487184091178147,
+        "needed_for_sales": 28.076692701004035,
+        "pair_days": 4102,
+        "spare": 751.2097143039996,
+        "transfer": 46.47170326624741,
+        "transfer_day_share": 0.08093612871769869,
+        "transferred_spare": 18.39501056524338
+      },
+      "full|official_eval_week|MLP+avail|R1": {
+        "captured_share": 0.27853808563413374,
+        "needed_for_sales": 149.76282243200015,
+        "pair_days": 4102,
+        "spare": 751.2097143039996,
+        "transfer": 359.0033381639997,
+        "transfer_day_share": 0.5294978059483179,
+        "transferred_spare": 209.24051573200057
+      },
+      "full|official_eval_week|MLP+avail|R2": {
+        "captured_share": 0.007020287382128058,
+        "needed_for_sales": 2.4088627775602958,
+        "pair_days": 4102,
+        "spare": 751.2097143039996,
+        "transfer": 7.682570856220686,
+        "transfer_day_share": 0.03217942467089225,
+        "transferred_spare": 5.273708078660392
+      },
+      "full|official_eval_week|MLP|R1": {
+        "captured_share": 0.23232157600051248,
+        "needed_for_sales": 128.99375828799992,
+        "pair_days": 4102,
+        "spare": 751.2097143039996,
+        "transfer": 303.5159830220002,
+        "transfer_day_share": 0.5353486104339347,
+        "transferred_spare": 174.5222247339999
+      },
+      "full|official_eval_week|MLP|R2": {
+        "captured_share": 0.012249785902202125,
+        "needed_for_sales": 6.38098409960457,
+        "pair_days": 4102,
+        "spare": 751.2097143039996,
+        "transfer": 15.583142267482987,
+        "transfer_day_share": 0.03461725987323257,
+        "transferred_spare": 9.20215816787842
+      },
+      "full|public_test_week|C2+avail|R1": {
+        "captured_share": 0.2328396711743048,
+        "needed_for_sales": 228.5883622989999,
+        "pair_days": 3956,
+        "spare": 597.4052857249981,
+        "transfer": 367.6880125850001,
+        "transfer_day_share": 0.5338725985844287,
+        "transferred_spare": 139.09965028600016
+      },
+      "full|public_test_week|C2+avail|R2": {
+        "captured_share": 0.01926992444732706,
+        "needed_for_sales": 39.0268797961334,
+        "pair_days": 3956,
+        "spare": 597.4052857249981,
+        "transfer": 50.53883451648799,
+        "transfer_day_share": 0.08190091001011122,
+        "transferred_spare": 11.511954720354549
+      },
+      "full|public_test_week|C2|R1": {
+        "captured_share": 0.20987757484408467,
+        "needed_for_sales": 208.6265697300006,
+        "pair_days": 3956,
+        "spare": 597.4052857249981,
+        "transfer": 334.00854229700025,
+        "transfer_day_share": 0.5497977755308392,
+        "transferred_spare": 125.38197256700008
+      },
+      "full|public_test_week|C2|R2": {
+        "captured_share": 0.02132522050140447,
+        "needed_for_sales": 38.102082444937615,
+        "pair_days": 3956,
+        "spare": 597.4052857249981,
+        "transfer": 50.84188189172774,
+        "transfer_day_share": 0.0859453993933266,
+        "transferred_spare": 12.739799446790123
+      },
+      "full|public_test_week|MLP+avail|R1": {
+        "captured_share": 0.19518909152852298,
+        "needed_for_sales": 129.647308864,
+        "pair_days": 3956,
+        "spare": 597.4052857249981,
+        "transfer": 246.25430385900003,
+        "transfer_day_share": 0.48179979777553084,
+        "transferred_spare": 116.60699499500006
+      },
+      "full|public_test_week|MLP+avail|R2": {
+        "captured_share": 0.009634954338328878,
+        "needed_for_sales": 3.1282818696218797,
+        "pair_days": 3956,
+        "spare": 597.4052857249981,
+        "transfer": 8.884254519058551,
+        "transfer_day_share": 0.041708796764408494,
+        "transferred_spare": 5.755972649436673
+      },
+      "full|public_test_week|MLP|R1": {
+        "captured_share": 0.17643299557868233,
+        "needed_for_sales": 109.33395673300008,
+        "pair_days": 3956,
+        "spare": 597.4052857249981,
+        "transfer": 214.7359608680002,
+        "transfer_day_share": 0.5594034378159757,
+        "transferred_spare": 105.40200413500004
+      },
+      "full|public_test_week|MLP|R2": {
+        "captured_share": 0.010393928539274351,
+        "needed_for_sales": 3.332222210073758,
+        "pair_days": 3956,
+        "spare": 597.4052857249981,
+        "transfer": 9.54161005888417,
+        "transfer_day_share": 0.0692618806875632,
+        "transferred_spare": 6.2093878488104055
+      }
+    }
+  },
+  "rolling_7d×1.5": {
+    "comparisons": {
+      "C2+avail_vs_C2": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": -23.776673959293916,
+          "low": -70.87080093337286,
+          "replicates": 2000
+        },
+        "needed_difference": -49.8994257773503,
+        "needed_relative_percent": -6.958618343550798,
+        "risk_reduced": true,
+        "share_ci95_pp": {
+          "high": -0.23963609420317986,
+          "low": -1.0489279845494115
+        },
+        "share_difference_pp": -0.6416085263557414,
+        "spare_difference": -32.39558075983632,
+        "spare_per_unit_needed_reduced": 0.6492175061168921
+      },
+      "C2+avail_vs_MLP": {
+        "comparable": false,
+        "needed_ci95": {
+          "high": 368.2656642859176,
+          "low": 84.52275845941692,
+          "replicates": 2000
+        },
+        "needed_difference": 186.7500106072066,
+        "needed_relative_percent": 38.87072693991659,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 9.16221213956074,
+          "low": 4.613201747831909
+        },
+        "share_difference_pp": 6.647744403243461,
+        "spare_difference": 335.6525542283998,
+        "spare_per_unit_needed_reduced": null
+      },
+      "MLP+avail_vs_C2": {
+        "comparable": false,
+        "needed_ci95": {
+          "high": -155.6126778570349,
+          "low": -413.44150376367014,
+          "replicates": 2000
+        },
+        "needed_difference": -248.3246576704193,
+        "needed_relative_percent": -34.6295872367674,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": -4.587688453500861,
+          "low": -9.618168481249409
+        },
+        "share_difference_pp": -6.776845857250113,
+        "spare_difference": -342.17104082526566,
+        "spare_per_unit_needed_reduced": 1.3779181013888717
+      },
+      "MLP+avail_vs_C2+avail": {
+        "comparable": false,
+        "needed_ci95": {
+          "high": -97.16515343627059,
+          "low": -380.20421123103125,
+          "replicates": 2000
+        },
+        "needed_difference": -198.425231893069,
+        "needed_relative_percent": -29.740496540980352,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": -3.7865810341005455,
+          "low": -9.060235586128814
+        },
+        "share_difference_pp": -6.1352373308943715,
+        "spare_difference": -309.77546006542934,
+        "spare_per_unit_needed_reduced": 1.5611697016051205
+      },
+      "MLP+avail_vs_MLP": {
+        "comparable": true,
+        "needed_ci95": {
+          "high": 4.723404860908922,
+          "low": -27.98225471855535,
+          "replicates": 2000
+        },
+        "needed_difference": -11.675221285862392,
+        "needed_relative_percent": -2.4301168020835764,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": 1.1068253805128052,
+          "low": -0.12459124608298205
+        },
+        "share_difference_pp": 0.5125070723490888,
+        "spare_difference": 25.87709416297048,
+        "spare_per_unit_needed_reduced": -2.216411452030056
+      },
+      "MLP_vs_C2": {
+        "comparable": false,
+        "needed_ci95": {
+          "high": -145.57078920697884,
+          "low": -399.32520057179994,
+          "replicates": 2000
+        },
+        "needed_difference": -236.6494363845569,
+        "needed_relative_percent": -33.00144407200791,
+        "risk_reduced": false,
+        "share_ci95_pp": {
+          "high": -5.416559354716037,
+          "low": -9.690137123531649
+        },
+        "share_difference_pp": -7.289352929599202,
+        "spare_difference": -368.04813498823614,
+        "spare_per_unit_needed_reduced": 1.5552461928967178
+      }
+    },
+    "seeds": {
+      "2024": {
+        "C2+avail_vs_C2": {
+          "needed_difference": -53.715712587283065,
+          "share_difference_pp": -0.7582914393566842
+        },
+        "MLP+avail_vs_MLP": {
+          "needed_difference": -5.714073652946013,
+          "share_difference_pp": 0.8777607976973578
+        }
+      },
+      "7": {
+        "C2+avail_vs_C2": {
+          "needed_difference": -40.705638076362334,
+          "share_difference_pp": -0.5257953786997227
+        },
+        "MLP+avail_vs_MLP": {
+          "needed_difference": -47.7570847533982,
+          "share_difference_pp": -1.4480000892526768
+        }
+      }
+    },
+    "tables": {
+      "absent|both|C2+avail|R1": {
+        "captured_share": 0.656223244331454,
+        "needed_for_sales": 962.9621038835004,
+        "pair_days": 5942,
+        "spare": 3989.260142852003,
+        "transfer": 3580.8073373079956,
+        "transfer_day_share": 0.9587680915516661,
+        "transferred_spare": 2617.8452334245007
+      },
+      "absent|both|C2+avail|R2": {
+        "captured_share": 0.4686916278388733,
+        "needed_for_sales": 406.61375568407124,
+        "pair_days": 5942,
+        "spare": 3989.260142852003,
+        "transfer": 2276.346585910118,
+        "transfer_day_share": 0.8719286435543588,
+        "transferred_spare": 1869.7328302260414
+      },
+      "absent|both|C2|R1": {
+        "captured_share": 0.6536147095798055,
+        "needed_for_sales": 986.6155770209998,
+        "pair_days": 5942,
+        "spare": 3989.260142852003,
+        "transfer": 3594.0546867295084,
+        "transfer_day_share": 0.9648266576910132,
+        "transferred_spare": 2607.4391097085054
+      },
+      "absent|both|C2|R2": {
+        "captured_share": 0.4868479897290649,
+        "needed_for_sales": 472.68953160695276,
+        "pair_days": 5942,
+        "spare": 3989.260142852003,
+        "transfer": 2414.8528126607357,
+        "transfer_day_share": 0.9020531807472232,
+        "transferred_spare": 1942.1632810537799
+      },
+      "absent|both|MLP+avail|R1": {
+        "captured_share": 0.6437518727514029,
+        "needed_for_sales": 872.8884720209995,
+        "pair_days": 5942,
+        "spare": 3989.260142852003,
+        "transfer": 3440.9821598745016,
+        "transfer_day_share": 0.9543924604510265,
+        "transferred_spare": 2568.093687853506
+      },
+      "absent|both|MLP+avail|R2": {
+        "captured_share": 0.4188408184213574,
+        "needed_for_sales": 305.1854411884802,
+        "pair_days": 5942,
+        "spare": 3989.260142852003,
+        "transfer": 1976.0504243163166,
+        "transfer_day_share": 0.8273308650286099,
+        "transferred_spare": 1670.864983127834
+      },
+      "absent|both|MLP|R1": {
+        "captured_share": 0.6484948217944484,
+        "needed_for_sales": 916.4683607340013,
+        "pair_days": 5942,
+        "spare": 3989.260142852003,
+        "transfer": 3503.482906164505,
+        "transfer_day_share": 0.9621339616290812,
+        "transferred_spare": 2587.014545430505
+      },
+      "absent|both|MLP|R2": {
+        "captured_share": 0.4265901503866322,
+        "needed_for_sales": 332.21619949665234,
+        "pair_days": 5942,
+        "spare": 3989.260142852003,
+        "transfer": 2033.9952837672865,
+        "transfer_day_share": 0.8635139683608213,
+        "transferred_spare": 1701.7790842706338
+      },
+      "absent|official_eval_week|C2+avail|R1": {
+        "captured_share": 0.6385819935040651,
+        "needed_for_sales": 405.1332695784997,
+        "pair_days": 2898,
+        "spare": 2089.1602857174985,
+        "transfer": 1739.2334095815013,
+        "transfer_day_share": 0.9565217391304348,
+        "transferred_spare": 1334.1001400030023
+      },
+      "absent|official_eval_week|C2+avail|R2": {
+        "captured_share": 0.4470276440477302,
+        "needed_for_sales": 168.3687039628562,
+        "pair_days": 2898,
+        "spare": 2089.1602857174985,
+        "transfer": 1102.2811045252306,
+        "transfer_day_share": 0.8716356107660456,
+        "transferred_spare": 933.9124005623762
+      },
+      "absent|official_eval_week|C2|R1": {
+        "captured_share": 0.6342733229374548,
+        "needed_for_sales": 414.22881186100034,
+        "pair_days": 2898,
+        "spare": 2089.1602857174985,
+        "transfer": 1739.3274484320052,
+        "transfer_day_share": 0.9648033126293996,
+        "transferred_spare": 1325.0986365710003
+      },
+      "absent|official_eval_week|C2|R2": {
+        "captured_share": 0.4642677573825396,
+        "needed_for_sales": 195.31873556301898,
+        "pair_days": 2898,
+        "spare": 2089.1602857174985,
+        "transfer": 1165.2484962257472,
+        "transfer_day_share": 0.8978605935127675,
+        "transferred_spare": 969.9297606627288
+      },
+      "absent|official_eval_week|MLP+avail|R1": {
+        "captured_share": 0.6510721583144852,
+        "needed_for_sales": 419.0353452900001,
+        "pair_days": 2898,
+        "spare": 2089.1602857174985,
+        "transfer": 1779.2294415769993,
+        "transfer_day_share": 0.9585921325051759,
+        "transferred_spare": 1360.1940962869983
+      },
+      "absent|official_eval_week|MLP+avail|R2": {
+        "captured_share": 0.4380664002961643,
+        "needed_for_sales": 149.01133943745037,
+        "pair_days": 2898,
+        "spare": 2089.1602857174985,
+        "transfer": 1064.2022654434206,
+        "transfer_day_share": 0.8554175293305728,
+        "transferred_spare": 915.1909260059706
+      },
+      "absent|official_eval_week|MLP|R1": {
+        "captured_share": 0.6489284728368245,
+        "needed_for_sales": 418.1428138595002,
+        "pair_days": 2898,
+        "spare": 2089.1602857174985,
+        "transfer": 1773.858407581497,
+        "transfer_day_share": 0.9585921325051759,
+        "transferred_spare": 1355.7155937220002
+      },
+      "absent|official_eval_week|MLP|R2": {
+        "captured_share": 0.43967928349355906,
+        "needed_for_sales": 148.97994258260732,
+        "pair_days": 2898,
+        "spare": 2089.1602857174985,
+        "transfer": 1067.5404401100752,
+        "transfer_day_share": 0.8554175293305728,
+        "transferred_spare": 918.5604975274689
+      },
+      "absent|public_test_week|C2+avail|R1": {
+        "captured_share": 0.6756198041914957,
+        "needed_for_sales": 557.8288343049991,
+        "pair_days": 3044,
+        "spare": 1900.0998571344996,
+        "transfer": 1841.5739277264986,
+        "transfer_day_share": 0.9609067017082786,
+        "transferred_spare": 1283.7450934214996
+      },
+      "absent|public_test_week|C2+avail|R2": {
+        "captured_share": 0.4925111836358718,
+        "needed_for_sales": 238.2450517212153,
+        "pair_days": 3044,
+        "spare": 1900.0998571344996,
+        "transfer": 1174.065481384879,
+        "transfer_day_share": 0.8722076215505913,
+        "transferred_spare": 935.8204296636634
+      },
+      "absent|public_test_week|C2|R1": {
+        "captured_share": 0.6748805692093303,
+        "needed_for_sales": 572.3867651599994,
+        "pair_days": 3044,
+        "spare": 1900.0998571344996,
+        "transfer": 1854.7272382975,
+        "transfer_day_share": 0.9648488830486203,
+        "transferred_spare": 1282.3404731374983
+      },
+      "absent|public_test_week|C2|R2": {
+        "captured_share": 0.5116749610503385,
+        "needed_for_sales": 277.3707960439353,
+        "pair_days": 3044,
+        "spare": 1900.0998571344996,
+        "transfer": 1249.604316434985,
+        "transfer_day_share": 0.9060446780551905,
+        "transferred_spare": 972.2335203910488
+      },
+      "absent|public_test_week|MLP+avail|R1": {
+        "captured_share": 0.6357032168762475,
+        "needed_for_sales": 453.85312673099907,
+        "pair_days": 3044,
+        "spare": 1900.0998571344996,
+        "transfer": 1661.7527182974995,
+        "transfer_day_share": 0.9503942181340341,
+        "transferred_spare": 1207.8995915664998
+      },
+      "absent|public_test_week|MLP+avail|R2": {
+        "captured_share": 0.39770228616378317,
+        "needed_for_sales": 156.17410175102987,
+        "pair_days": 3044,
+        "spare": 1900.0998571344996,
+        "transfer": 911.8481588728972,
+        "transfer_day_share": 0.8005913272010512,
+        "transferred_spare": 755.6740571218683
+      },
+      "absent|public_test_week|MLP|R1": {
+        "captured_share": 0.648018022360886,
+        "needed_for_sales": 498.32554687449954,
+        "pair_days": 3044,
+        "spare": 1900.0998571344996,
+        "transfer": 1729.6244985829996,
+        "transfer_day_share": 0.9655059132720105,
+        "transferred_spare": 1231.2989517085005
+      },
+      "absent|public_test_week|MLP|R2": {
+        "captured_share": 0.41219864514084814,
+        "needed_for_sales": 183.2362569140453,
+        "pair_days": 3044,
+        "spare": 1900.0998571344996,
+        "transfer": 966.4548436572065,
+        "transfer_day_share": 0.871222076215506,
+        "transferred_spare": 783.2185867431599
+      },
+      "full|both|C2+avail|R1": {
+        "captured_share": 0.7572130790249851,
+        "needed_for_sales": 1486.9351547205042,
+        "pair_days": 8058,
+        "spare": 5049.119428608493,
+        "transfer": 5310.194423622001,
+        "transfer_day_share": 0.9637627202779846,
+        "transferred_spare": 3823.2592689015105
+      },
+      "full|both|C2+avail|R2": {
+        "captured_share": 0.5706715681112325,
+        "needed_for_sales": 667.1886988156128,
+        "pair_days": 8058,
+        "spare": 5049.119428608493,
+        "transfer": 3548.577600720506,
+        "transfer_day_share": 0.8888061553735418,
+        "transferred_spare": 2881.3889019048993
+      },
+      "full|both|C2|R1": {
+        "captured_share": 0.7478923247641851,
+        "needed_for_sales": 1451.002892287001,
+        "pair_days": 8058,
+        "spare": 5049.119428608493,
+        "transfer": 5227.200559761029,
+        "transfer_day_share": 0.9708364358401589,
+        "transferred_spare": 3776.19766747402
+      },
+      "full|both|C2|R2": {
+        "captured_share": 0.5770876533747912,
+        "needed_for_sales": 717.0881245929619,
+        "pair_days": 8058,
+        "spare": 5049.119428608493,
+        "transfer": 3630.8726072577033,
+        "transfer_day_share": 0.9132539091586002,
+        "transferred_spare": 2913.7844826647415
+      },
+      "full|both|MLP+avail|R1": {
+        "captured_share": 0.7503543689805589,
+        "needed_for_sales": 1277.9878382914983,
+        "pair_days": 8058,
+        "spare": 5049.119428608493,
+        "transfer": 5066.61666105249,
+        "transfer_day_share": 0.959915611814346,
+        "transferred_spare": 3788.6288227610057
+      },
+      "full|both|MLP+avail|R2": {
+        "captured_share": 0.5093191948022892,
+        "needed_for_sales": 468.7634669225436,
+        "pair_days": 8058,
+        "spare": 5049.119428608493,
+        "transfer": 3040.376908762016,
+        "transfer_day_share": 0.8616281955820303,
+        "transferred_spare": 2571.6134418394718
+      },
+      "full|both|MLP|R1": {
+        "captured_share": 0.7452594301618717,
+        "needed_for_sales": 1277.2974414350012,
+        "pair_days": 8058,
+        "spare": 5049.119428608493,
+        "transfer": 5040.2013096190085,
+        "transfer_day_share": 0.9704641350210971,
+        "transferred_spare": 3762.9038681840007
+      },
+      "full|both|MLP|R2": {
+        "captured_share": 0.5041941240788005,
+        "needed_for_sales": 480.4386882084052,
+        "pair_days": 8058,
+        "spare": 5049.119428608493,
+        "transfer": 3026.1750358849163,
+        "transfer_day_share": 0.8900471581037478,
+        "transferred_spare": 2545.7363476765127
+      },
+      "full|official_eval_week|C2+avail|R1": {
+        "captured_share": 0.7586591031217941,
+        "needed_for_sales": 714.1864107145,
+        "pair_days": 4102,
+        "spare": 2766.8666428714946,
+        "transfer": 2813.2949764529953,
+        "transfer_day_share": 0.9605070697220868,
+        "transferred_spare": 2099.1085657384974
+      },
+      "full|official_eval_week|C2+avail|R2": {
+        "captured_share": 0.5715032722209776,
+        "needed_for_sales": 296.470011739324,
+        "pair_days": 4102,
+        "spare": 2766.8666428714946,
+        "transfer": 1877.7433519394547,
+        "transfer_day_share": 0.8832276938078986,
+        "transferred_spare": 1581.2733402001302
+      },
+      "full|official_eval_week|C2|R1": {
+        "captured_share": 0.7490954823028542,
+        "needed_for_sales": 690.8780424260003,
+        "pair_days": 4102,
+        "spare": 2766.8666428714946,
+        "transfer": 2763.5253447355067,
+        "transfer_day_share": 0.9653827401267674,
+        "transferred_spare": 2072.6473023095014
+      },
+      "full|official_eval_week|C2|R2": {
+        "captured_share": 0.5773244091686488,
+        "needed_for_sales": 317.2934085808329,
+        "pair_days": 4102,
+        "spare": 2766.8666428714946,
+        "transfer": 1914.6730584250613,
+        "transfer_day_share": 0.9100438810336421,
+        "transferred_spare": 1597.3796498442284
+      },
+      "full|official_eval_week|MLP+avail|R1": {
+        "captured_share": 0.7671482748214911,
+        "needed_for_sales": 653.9345157144991,
+        "pair_days": 4102,
+        "spare": 2766.8666428714946,
+        "transfer": 2776.5314874545097,
+        "transfer_day_share": 0.9597757191613847,
+        "transferred_spare": 2122.5969717399976
+      },
+      "full|official_eval_week|MLP+avail|R2": {
+        "captured_share": 0.5293523927109497,
+        "needed_for_sales": 240.66109823546452,
+        "pair_days": 4102,
+        "spare": 2766.8666428714946,
+        "transfer": 1705.308575951602,
+        "transfer_day_share": 0.8798147245246222,
+        "transferred_spare": 1464.6474777161384
+      },
+      "full|official_eval_week|MLP|R1": {
+        "captured_share": 0.7524856084658423,
+        "needed_for_sales": 642.9648808579996,
+        "pair_days": 4102,
+        "spare": 2766.8666428714946,
+        "transfer": 2724.992210163001,
+        "transfer_day_share": 0.9648951730862994,
+        "transferred_spare": 2082.027329304999
+      },
+      "full|official_eval_week|MLP|R2": {
+        "captured_share": 0.5140957636378737,
+        "needed_for_sales": 240.3948415143026,
+        "pair_days": 4102,
+        "spare": 2766.8666428714946,
+        "transfer": 1662.8292611654815,
+        "transfer_day_share": 0.8766455387615797,
+        "transferred_spare": 1422.4344196511809
+      },
+      "full|public_test_week|C2+avail|R1": {
+        "captured_share": 0.755460005980989,
+        "needed_for_sales": 772.7487440060011,
+        "pair_days": 3956,
+        "spare": 2282.252785737001,
+        "transfer": 2496.8994471690057,
+        "transfer_day_share": 0.9671385237613751,
+        "transferred_spare": 1724.1507031630035
+      },
+      "full|public_test_week|C2+avail|R2": {
+        "captured_share": 0.5696632598412743,
+        "needed_for_sales": 370.7186870762887,
+        "pair_days": 3956,
+        "spare": 2282.252785737001,
+        "transfer": 1670.8342487810544,
+        "transfer_day_share": 0.8945904954499494,
+        "transferred_spare": 1300.1155617047693
+      },
+      "full|public_test_week|C2|R1": {
+        "captured_share": 0.7464336885952724,
+        "needed_for_sales": 760.1248498609982,
+        "pair_days": 3956,
+        "spare": 2282.252785737001,
+        "transfer": 2463.6752150255084,
+        "transfer_day_share": 0.9764914054600606,
+        "transferred_spare": 1703.5503651645054
+      },
+      "full|public_test_week|C2|R2": {
+        "captured_share": 0.5768006248244789,
+        "needed_for_sales": 399.79471601213027,
+        "pair_days": 3956,
+        "spare": 2282.252785737001,
+        "transfer": 1716.1995488326372,
+        "transfer_day_share": 0.916582406471183,
+        "transferred_spare": 1316.4048328205097
+      },
+      "full|public_test_week|MLP+avail|R1": {
+        "captured_share": 0.729994442961318,
+        "needed_for_sales": 624.0533225769993,
+        "pair_days": 3956,
+        "spare": 2282.252785737001,
+        "transfer": 2290.085173597997,
+        "transfer_day_share": 0.9600606673407482,
+        "transferred_spare": 1666.0318510209981
+      },
+      "full|public_test_week|MLP+avail|R2": {
+        "captured_share": 0.4850321450109969,
+        "needed_for_sales": 228.10236868707855,
+        "pair_days": 3956,
+        "spare": 2282.252785737001,
+        "transfer": 1335.0683328104178,
+        "transfer_day_share": 0.8427704752275025,
+        "transferred_spare": 1106.9659641233407
+      },
+      "full|public_test_week|MLP|R1": {
+        "captured_share": 0.7364988442050266,
+        "needed_for_sales": 634.3325605769993,
+        "pair_days": 3956,
+        "spare": 2282.252785737001,
+        "transfer": 2315.2090994560044,
+        "transfer_day_share": 0.9762386248736097,
+        "transferred_spare": 1680.8765388790036
+      },
+      "full|public_test_week|MLP|R2": {
+        "captured_share": 0.49218996907153667,
+        "needed_for_sales": 240.04384669410217,
+        "pair_days": 3956,
+        "spare": 2282.252785737001,
+        "transfer": 1363.3457747194254,
+        "transfer_day_share": 0.9039433771486349,
+        "transferred_spare": 1123.301928025323
+      }
+    }
+  }
+}

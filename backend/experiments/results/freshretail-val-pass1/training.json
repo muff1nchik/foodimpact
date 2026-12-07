@@ -1,0 +1,25 @@
+{
+  "early_stopping_rows": 14000,
+  "early_stopping_targets": [
+    "2024-05-22",
+    "2024-06-04"
+  ],
+  "feature_importance": {
+    "lag_1": 17.3865,
+    "lag_7": 18.9868,
+    "mean_7": 57.9667,
+    "weekday": 5.2725,
+    "zero_rate_7": 0.3875
+  },
+  "iterations_run": 353,
+  "train_rows": 48000,
+  "train_targets": [
+    "2024-04-04",
+    "2024-05-21"
+  ],
+  "trees_used": 303,
+  "validation_targets": [
+    "2024-06-05",
+    "2024-06-18"
+  ]
+}

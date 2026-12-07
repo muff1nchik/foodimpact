@@ -1,0 +1,26 @@
+{
+  "C2:official_eval_week": {
+    "max_abs_difference": 0.0,
+    "passed": true,
+    "predictions": 7000
+  },
+  "C2:public_test_week": {
+    "max_abs_difference": 0.0,
+    "passed": true,
+    "predictions": 7000
+  },
+  "Hybrid": {
+    "column": "Hybrid",
+    "max_abs_difference": 0.0,
+    "passed": true,
+    "predictions": 14000,
+    "reference": "experiments/results/forecast-hybrid-pass1/predictions.csv"
+  },
+  "MLP": {
+    "column": "MLP+avail",
+    "max_abs_difference": 0.0,
+    "passed": true,
+    "predictions": 14000,
+    "reference": "experiments/results/availability-pass1/predictions.csv"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "calendar_gaps": 0,
+  "duplicate_pair_dates": 0,
+  "first_date": "2024-03-28",
+  "last_date": "2024-06-25",
+  "null_ids_or_dates": 0,
+  "pairs": 50000,
+  "pairs_without_all_dates": 0,
+  "rows": 4500000,
+  "unique_dates": 90
+}

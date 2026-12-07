@@ -1,0 +1,17 @@
+{
+  "early_stopping": false,
+  "feature_importance": {
+    "lag_1": 17.4088,
+    "lag_7": 19.4148,
+    "mean_7": 58.8098,
+    "weekday": 3.9984,
+    "zero_rate_7": 0.3682
+  },
+  "train_days": 76,
+  "train_rows": 76000,
+  "train_targets": [
+    "2024-04-04",
+    "2024-06-18"
+  ],
+  "trees_used": 303
+}

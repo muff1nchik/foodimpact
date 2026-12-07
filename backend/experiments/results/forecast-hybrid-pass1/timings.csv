@@ -1,0 +1,6 @@
+step,seconds
+fit_C2_public_test_week,1.8285
+fit_residual_public_test_week,1.2048
+fit_C2_official_eval_week,2.0749
+fit_residual_official_eval_week,1.1687
+whole_run,17.6477

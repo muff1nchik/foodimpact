@@ -1,0 +1,95 @@
+{
+  "after_viewing": "фактический результат фиксируется при любом исходе; кандидаты, признаки, параметры, пары и метрики не меняются; интеграция в демо — отдельным этапом",
+  "availability": {
+    "absent": "stock_hour6_22_cnt > 0",
+    "full": "stock_hour6_22_cnt == 0",
+    "use": "только разбор результатов, не признак"
+  },
+  "c2_params": {
+    "boosting_type": "Plain",
+    "depth": 4,
+    "iterations": 303,
+    "l2_leaf_reg": 5,
+    "learning_rate": 0.05,
+    "loss_function": "RMSE",
+    "random_seed": 42,
+    "task_type": "CPU",
+    "thread_count": 4,
+    "use_best_model": false
+  },
+  "calendar": {
+    "history_from": "2024-03-28",
+    "test": [
+      "2024-06-26",
+      "2024-07-02"
+    ],
+    "test_note": "ожидаемые даты eval: 7 дней сразу после train (350000 строк / 50000 пар по карточке); проверяются по ключам и датам до расчёта метрик",
+    "train_targets": [
+      "2024-04-04",
+      "2024-06-25"
+    ]
+  },
+  "categorical_features": [
+    "weekday"
+  ],
+  "combined_table": {
+    "public_test": "experiments/results/freshretail-public-test",
+    "validation": "experiments/results/freshretail-val-pass1"
+  },
+  "coverage_stop_rules": [
+    "даты eval пересекаются с train",
+    "календарь разорван: eval не начинается на следующий день после train, есть пропуски или даты отличаются от ожидаемых",
+    "повторы пара × дата или пустые ключи",
+    "выбранная пара отсутствует в eval или имеет не все даты",
+    "у выбранной пары нет полной истории train для обучения и лагов"
+  ],
+  "data_origin": "real_public_dataset",
+  "dataset": {
+    "eval_file": "data/eval.parquet",
+    "eval_sha256": "1b118840664280c6b88bffc84c80ee1f54c05d911e354b7599e5da10995e960e",
+    "file": "data/train.parquet",
+    "id": "Dingdong-Inc/FreshRetailNet-50K",
+    "license": "CC BY 4.0",
+    "revision": "c374e85975c82816c495acfa904cc55ab14a47d3",
+    "sha256": "6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d",
+    "units": "sale_amount: дневные продажи после глобальной нормализации коэффициентом"
+  },
+  "features": [
+    "lag_1",
+    "lag_7",
+    "mean_7",
+    "zero_rate_7",
+    "weekday"
+  ],
+  "fit": "одно обучение на всех целевых днях train_targets (официальный train); 303 дерева; без ранней остановки; веса на eval не меняются",
+  "forecasting": "на день вперёд: для даты T доступны продажи только до T-1; история пополняется после каждого завершившегося дня",
+  "four_week_mean_lags": [
+    7,
+    14,
+    21,
+    28
+  ],
+  "methods_order": [
+    "FourWeekMean",
+    "C2"
+  ],
+  "name": "freshretail-official-eval",
+  "pairs": {
+    "count": 1000,
+    "file": "experiments/results/freshretail-val-pass1/pairs.csv",
+    "sha256": "c024e7572de96a0206539a87535e94d344f9d47aec4b8fd0fc85c5c1f9ad032a"
+  },
+  "pairs_replacement": "запрещена",
+  "postprocessing": "прогноз C2 не меньше 0; прогнозы сохраняются с 6 знаками, без округления до целых",
+  "primary_metric": "общая MAE по всем прогнозам eval в нормализованных единицах продаж; меньше — лучше, при равенстве до 6 знаков предпочтение FourWeekMean",
+  "protocol_fixed_at": "2026-12-04T06:19:31-05:00",
+  "secondary_metrics": [
+    "WAPE",
+    "смещение (прогноз - факт)",
+    "результаты по дням",
+    "результаты по парам",
+    "число прогнозов",
+    "в дни полного наличия: доля прогнозов ниже факта и среднее max(факт - прогноз, 0) по всем таким дням"
+  ],
+  "task": "в конце дня D предсказать нормализованные продажи D+1"
+}

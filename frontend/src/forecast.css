@@ -1,0 +1,64 @@
+.forecast-header { margin: 23px 0 20px; }
+.forecast-header h1 {
+  color: var(--forest);
+  font-size: clamp(32px, 4.8vw, 55px);
+  font-weight: 780;
+  letter-spacing: -.05em;
+  line-height: 1.06;
+}
+.forecast-header p { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
+.forecast-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(275px, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+.forecast-page .card { border-radius: 15px; }
+.forecast-page h2 { margin: 0; font-size: 20px; line-height: 1.2; }
+.forecast-example-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.forecast-example-heading .picker { max-width: 100%; color: var(--muted); }
+.forecast-example-heading select { min-height: 44px; color: var(--ink); background: #fffaf0; }
+.forecast-selection { margin: 9px 0 0; }
+.forecast-figure { margin: 0; }
+.forecast-legend { display: flex; flex-wrap: wrap; gap: 5px 15px; margin: 14px 0 12px; padding: 0; list-style: none; }
+.forecast-legend li { display: flex; gap: 6px; align-items: baseline; font-size: 13px; }
+.forecast-legend svg { flex: none; align-self: center; }
+.forecast-figure figcaption { font-size: 13px; font-weight: 650; color: var(--muted); }
+.forecast-plot { display: block; }
+.forecast-plot text { fill: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.forecast-exact { border-top: 1px solid var(--line); margin: 10px 0 0; }
+.forecast-exact summary { min-height: 44px; padding-block: 11px; color: var(--green); font-weight: 650; }
+.forecast-table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.forecast-table caption { text-align: left; font-size: 13px; color: var(--muted); }
+.forecast-table th, .forecast-table td { padding: 7px 5px; text-align: right; border-bottom: 1px solid var(--line); }
+.forecast-table th:first-child { text-align: left; padding-left: 0; }
+.forecast-table th:last-child, .forecast-table td:last-child { padding-right: 0; }
+.forecast-table thead th { vertical-align: bottom; }
+.forecast-table td { white-space: nowrap; }
+.forecast-metrics { background: var(--panel-green); }
+.forecast-metrics h2 + p { margin: 6px 0 12px; }
+.forecast-metrics tbody tr:last-child { color: var(--green); font-weight: 700; }
+.forecast-improvement { display: flex; gap: 6px 12px; flex-wrap: wrap; align-items: center; justify-content: space-between; margin: 12px 0 0; }
+.forecast-improvement strong { color: var(--forest); font-size: 23px; letter-spacing: -.035em; white-space: nowrap; }
+.forecast-units { margin: 5px 0 0; }
+.forecast-protocol p { max-width: 78ch; margin: 8px 0 0; }
+.forecast-protocol a { color: var(--green); }
+
+@media (max-width: 820px) {
+  .forecast-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}
+@media (max-width: 640px) {
+  nav.fund-tabs { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 5px; }
+  .fund-tabs a { width: fit-content; max-width: 100%; min-height: 44px; align-content: center; padding: 7px 10px; font-size: 14px; }
+  .fund-tabs a:last-child { grid-column: 1 / -1; }
+  .forecast-header { margin: 15px 0 12px; }
+  .forecast-page .card { padding: 12px; }
+  .forecast-example-heading .picker { width: 100%; }
+  .forecast-table { font-size: 12px; }
+  .forecast-table th, .forecast-table td { padding-inline: 3px; }
+}
+@media (forced-colors: active) {
+  .forecast-legend line, .forecast-plot polyline, .forecast-plot line { stroke: CanvasText; }
+  .forecast-gridlines line { stroke: GrayText; }
+  .forecast-plot text { fill: CanvasText; }
+}

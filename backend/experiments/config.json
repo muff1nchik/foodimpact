@@ -1,0 +1,36 @@
+{
+  "name": "block2-pass1",
+  "data_origin": "synthetic",
+  "forecast": {
+    "seeds": [101, 102, 103, 104, 105],
+    "start_date": "2026-06-01",
+    "days": 168,
+    "series": [
+      {"id": "regular-high", "base": 20, "weekend_uplift": 8, "noise": 4, "zero_probability": 0.0},
+      {"id": "regular-low", "base": 5, "weekend_uplift": 2, "noise": 2, "zero_probability": 0.0},
+      {"id": "level-shift", "base": 8, "weekend_uplift": 3, "noise": 2, "zero_probability": 0.0, "shift_day": 100, "shift": 6},
+      {"id": "sparse", "base": 2, "weekend_uplift": 0, "noise": 1, "zero_probability": 0.8},
+      {"id": "no-demand", "base": 0, "weekend_uplift": 0, "noise": 0, "zero_probability": 1.0}
+    ],
+    "horizon_days": 7,
+    "validation_cutoff_days": [84, 98, 112, 126],
+    "final_period_start_day": 140
+  },
+  "allocation": {
+    "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+    "handover_at": "2026-12-06T09:00:00+03:00",
+    "households": 12,
+    "batches": 10,
+    "budget_kopecks_per_base_household": 20000,
+    "near_expiry_hours": 72,
+    "scenarios": {
+      "normal": {},
+      "low_budget": {"budget_percent": 30},
+      "zero_budget": {"budget_percent": 0},
+      "perishable_surplus": {"batch_pack_multiplier": 4, "force_near_expiry": true},
+      "more_households": {"extra_households": 12},
+      "forecast_error": {"not_applicable": "ни одна из четырёх стратегий не использует прогноз: результат совпал бы с normal"},
+      "no_transport": {"not_applicable": "транспорт и временные окна в модели не реализованы"}
+    }
+  }
+}

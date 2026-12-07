@@ -1,0 +1,27 @@
+{
+  "command": "uv run python -I experiments/forecast_hybrid/run.py",
+  "cpu": "Apple M1 Pro",
+  "cpu_count": 8,
+  "inputs": {
+    "config_sha256": "48e5c820a624abe9ea6ffc0b1cd47e6b300a4ddcb08e05717795924d87d33df5",
+    "heldout_saved_at": "2026-12-04T14:53:21-05:00",
+    "heldout_sha256": "cf73ed848f48b669ce50c0ede396febbf0099616fa764031b5044995edb9acb1"
+  },
+  "packages": {
+    "catboost": "1.2.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1"
+  },
+  "platform": "Darwin arm64",
+  "python": "3.12.2",
+  "source_sha256": {
+    "experiments/forecast_h1/model.py": "c4a9109f8e85d23ef2b42cac67a6528b6a79344a89661a688d149c9c6de62bcc",
+    "experiments/forecast_hybrid/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/forecast_hybrid/run.py": "4879d8f62844cbef4abc48a77301c0ba48ac19af268b2b3a12e17651324e7926",
+    "experiments/forecast_hybrid/select.py": "e0a34f168c021bd75df56f5f28170659abaa32480a5c78b3dc00bdd29ed0413c",
+    "experiments/freshretail_test/run.py": "7964c60bbeaf4e083807c59ba7cc73de24bc8a89c9e5853f1df970106552f639",
+    "experiments/transfer_margin/run.py": "4aadc522cf1f2ea8fa15ea4892db0bb0473cdb22058900af8bdcc0c3c3a4e3da"
+  },
+  "uv_lock_sha256": "bcf39b6a25132a4c91e8b5ca4017f8f0064a37a4e2a000c77a80c5aedc1b3c9f"
+}

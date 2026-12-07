@@ -1,0 +1,105 @@
+{
+  "name": "block2-forecast-h1",
+  "data_origin": "synthetic",
+  "task": "по продажам до конца дня D включительно предсказать продажи дня D+1",
+  "selection_rule": "минимальная общая MAE (неокруглённые прогнозы) по всем точкам окон проверки; между C1 и C2 при равенстве до 6 знаков выбирается более простая C2",
+  "data": {
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "start_date": "2026-06-01",
+    "days": 168,
+    "series": [
+      {
+        "id": "regular-high",
+        "base": 20,
+        "weekend_uplift": 8,
+        "noise": 4,
+        "zero_probability": 0.0
+      },
+      {
+        "id": "regular-low",
+        "base": 5,
+        "weekend_uplift": 2,
+        "noise": 2,
+        "zero_probability": 0.0
+      },
+      {
+        "id": "level-shift",
+        "base": 8,
+        "weekend_uplift": 3,
+        "noise": 2,
+        "zero_probability": 0.0,
+        "shift_day": 100,
+        "shift": 6
+      },
+      {
+        "id": "sparse",
+        "base": 2,
+        "weekend_uplift": 0,
+        "noise": 1,
+        "zero_probability": 0.8
+      },
+      {
+        "id": "no-demand",
+        "base": 0,
+        "weekend_uplift": 0,
+        "noise": 0,
+        "zero_probability": 1.0
+      }
+    ],
+    "final_period_start_day": 140
+  },
+  "validation": {
+    "window_starts_day": [
+      84,
+      98,
+      112,
+      126
+    ],
+    "window_days": 14,
+    "early_stopping_days": 14
+  },
+  "features": [
+    "lag_1",
+    "lag_7",
+    "mean_7",
+    "zero_rate_7",
+    "weekday"
+  ],
+  "categorical_features": [
+    "weekday"
+  ],
+  "common_params": {
+    "iterations": 1000,
+    "random_seed": 42,
+    "early_stopping_rounds": 50,
+    "use_best_model": true,
+    "task_type": "CPU",
+    "thread_count": 4
+  },
+  "candidates": {
+    "C1": {
+      "loss_function": "RMSE",
+      "depth": 6,
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 3,
+      "boosting_type": "Plain"
+    },
+    "C2": {
+      "loss_function": "RMSE",
+      "depth": 4,
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 5,
+      "boosting_type": "Plain"
+    }
+  },
+  "analysis_slices": {
+    "rare_series": "sparse",
+    "zero_series": "no-demand"
+  }
+}

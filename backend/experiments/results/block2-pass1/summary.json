@@ -1,0 +1,1435 @@
+{
+  "allocation": {
+    "not_applicable": {
+      "forecast_error": "ни одна из четырёх стратегий не использует прогноз: результат совпал бы с normal",
+      "no_transport": "транспорт и временные окна в модели не реализованы"
+    },
+    "paired": [
+      {
+        "current_better": 8,
+        "current_worse": 22,
+        "equal": 0,
+        "mean_delta": -0.017901,
+        "metric": "coverage_mean",
+        "scenario": "normal",
+        "versus": "even"
+      },
+      {
+        "current_better": 19,
+        "current_worse": 0,
+        "equal": 11,
+        "mean_delta": 0.108565,
+        "metric": "coverage_min",
+        "scenario": "normal",
+        "versus": "even"
+      },
+      {
+        "current_better": 0,
+        "current_worse": 30,
+        "equal": 0,
+        "mean_delta": -0.071701,
+        "metric": "coverage_mean",
+        "scenario": "normal",
+        "versus": "greedy"
+      },
+      {
+        "current_better": 20,
+        "current_worse": 0,
+        "equal": 10,
+        "mean_delta": 0.196528,
+        "metric": "coverage_min",
+        "scenario": "normal",
+        "versus": "greedy"
+      },
+      {
+        "current_better": 26,
+        "current_worse": 4,
+        "equal": 0,
+        "mean_delta": 0.055073,
+        "metric": "coverage_mean",
+        "scenario": "normal",
+        "versus": "fefo"
+      },
+      {
+        "current_better": 28,
+        "current_worse": 0,
+        "equal": 2,
+        "mean_delta": 0.475694,
+        "metric": "coverage_min",
+        "scenario": "normal",
+        "versus": "fefo"
+      },
+      {
+        "current_better": 9,
+        "current_worse": 21,
+        "equal": 0,
+        "mean_delta": -0.021296,
+        "metric": "coverage_mean",
+        "scenario": "low_budget",
+        "versus": "even"
+      },
+      {
+        "current_better": 25,
+        "current_worse": 0,
+        "equal": 5,
+        "mean_delta": 0.138426,
+        "metric": "coverage_min",
+        "scenario": "low_budget",
+        "versus": "even"
+      },
+      {
+        "current_better": 0,
+        "current_worse": 30,
+        "equal": 0,
+        "mean_delta": -0.100598,
+        "metric": "coverage_mean",
+        "scenario": "low_budget",
+        "versus": "greedy"
+      },
+      {
+        "current_better": 29,
+        "current_worse": 0,
+        "equal": 1,
+        "mean_delta": 0.234722,
+        "metric": "coverage_min",
+        "scenario": "low_budget",
+        "versus": "greedy"
+      },
+      {
+        "current_better": 26,
+        "current_worse": 4,
+        "equal": 0,
+        "mean_delta": 0.061979,
+        "metric": "coverage_mean",
+        "scenario": "low_budget",
+        "versus": "fefo"
+      },
+      {
+        "current_better": 29,
+        "current_worse": 0,
+        "equal": 1,
+        "mean_delta": 0.40625,
+        "metric": "coverage_min",
+        "scenario": "low_budget",
+        "versus": "fefo"
+      },
+      {
+        "current_better": 10,
+        "current_worse": 18,
+        "equal": 2,
+        "mean_delta": -0.010436,
+        "metric": "coverage_mean",
+        "scenario": "zero_budget",
+        "versus": "even"
+      },
+      {
+        "current_better": 13,
+        "current_worse": 2,
+        "equal": 15,
+        "mean_delta": 0.047222,
+        "metric": "coverage_min",
+        "scenario": "zero_budget",
+        "versus": "even"
+      },
+      {
+        "current_better": 0,
+        "current_worse": 30,
+        "equal": 0,
+        "mean_delta": -0.067438,
+        "metric": "coverage_mean",
+        "scenario": "zero_budget",
+        "versus": "greedy"
+      },
+      {
+        "current_better": 21,
+        "current_worse": 1,
+        "equal": 8,
+        "mean_delta": 0.132407,
+        "metric": "coverage_min",
+        "scenario": "zero_budget",
+        "versus": "greedy"
+      },
+      {
+        "current_better": 27,
+        "current_worse": 2,
+        "equal": 1,
+        "mean_delta": 0.047492,
+        "metric": "coverage_mean",
+        "scenario": "zero_budget",
+        "versus": "fefo"
+      },
+      {
+        "current_better": 22,
+        "current_worse": 0,
+        "equal": 8,
+        "mean_delta": 0.228241,
+        "metric": "coverage_min",
+        "scenario": "zero_budget",
+        "versus": "fefo"
+      },
+      {
+        "current_better": 7,
+        "current_worse": 5,
+        "equal": 18,
+        "mean_delta": 0.005189,
+        "metric": "coverage_mean",
+        "scenario": "perishable_surplus",
+        "versus": "even"
+      },
+      {
+        "current_better": 2,
+        "current_worse": 0,
+        "equal": 28,
+        "mean_delta": 0.019676,
+        "metric": "coverage_min",
+        "scenario": "perishable_surplus",
+        "versus": "even"
+      },
+      {
+        "current_better": 0,
+        "current_worse": 12,
+        "equal": 18,
+        "mean_delta": -0.005652,
+        "metric": "coverage_mean",
+        "scenario": "perishable_surplus",
+        "versus": "greedy"
+      },
+      {
+        "current_better": 3,
+        "current_worse": 0,
+        "equal": 27,
+        "mean_delta": 0.024306,
+        "metric": "coverage_min",
+        "scenario": "perishable_surplus",
+        "versus": "greedy"
+      },
+      {
+        "current_better": 11,
+        "current_worse": 1,
+        "equal": 18,
+        "mean_delta": 0.008719,
+        "metric": "coverage_mean",
+        "scenario": "perishable_surplus",
+        "versus": "fefo"
+      },
+      {
+        "current_better": 5,
+        "current_worse": 0,
+        "equal": 25,
+        "mean_delta": 0.040972,
+        "metric": "coverage_min",
+        "scenario": "perishable_surplus",
+        "versus": "fefo"
+      },
+      {
+        "current_better": 7,
+        "current_worse": 23,
+        "equal": 0,
+        "mean_delta": -0.025366,
+        "metric": "coverage_mean",
+        "scenario": "more_households",
+        "versus": "even"
+      },
+      {
+        "current_better": 27,
+        "current_worse": 0,
+        "equal": 3,
+        "mean_delta": 0.155093,
+        "metric": "coverage_min",
+        "scenario": "more_households",
+        "versus": "even"
+      },
+      {
+        "current_better": 0,
+        "current_worse": 30,
+        "equal": 0,
+        "mean_delta": -0.132812,
+        "metric": "coverage_mean",
+        "scenario": "more_households",
+        "versus": "greedy"
+      },
+      {
+        "current_better": 27,
+        "current_worse": 0,
+        "equal": 3,
+        "mean_delta": 0.238426,
+        "metric": "coverage_min",
+        "scenario": "more_households",
+        "versus": "greedy"
+      },
+      {
+        "current_better": 30,
+        "current_worse": 0,
+        "equal": 0,
+        "mean_delta": 0.075125,
+        "metric": "coverage_mean",
+        "scenario": "more_households",
+        "versus": "fefo"
+      },
+      {
+        "current_better": 27,
+        "current_worse": 0,
+        "equal": 3,
+        "mean_delta": 0.302315,
+        "metric": "coverage_min",
+        "scenario": "more_households",
+        "versus": "fefo"
+      }
+    ],
+    "runs_ok": 600,
+    "table": [
+      {
+        "batch_packs_given": {
+          "max": 56,
+          "mean": 37.066667,
+          "min": 21,
+          "stdev": 8.689801
+        },
+        "coverage_mean": {
+          "max": 0.944444,
+          "mean": 0.774074,
+          "min": 0.598958,
+          "stdev": 0.093327
+        },
+        "coverage_min": {
+          "max": 0.6875,
+          "mean": 0.421991,
+          "min": 0.0,
+          "stdev": 0.144242
+        },
+        "coverage_p25": {
+          "max": 1.0,
+          "mean": 0.609722,
+          "min": 0.333333,
+          "stdev": 0.144607
+        },
+        "deficit_packs": {
+          "max": 40,
+          "mean": 25.7,
+          "min": 6,
+          "stdev": 9.225714
+        },
+        "near_expiry_packs_left": {
+          "max": 13,
+          "mean": 1.266667,
+          "min": 0,
+          "stdev": 2.803118
+        },
+        "runs": 30,
+        "scenario": "normal",
+        "spent_kopecks": {
+          "max": 239739,
+          "mean": 235595.5,
+          "min": 209550,
+          "stdev": 5454.658039
+        },
+        "strategy": "even",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 57,
+          "mean": 36.966667,
+          "min": 21,
+          "stdev": 8.794525
+        },
+        "coverage_mean": {
+          "max": 0.946181,
+          "mean": 0.827874,
+          "min": 0.690972,
+          "stdev": 0.066427
+        },
+        "coverage_min": {
+          "max": 0.75,
+          "mean": 0.334028,
+          "min": 0.0,
+          "stdev": 0.182319
+        },
+        "coverage_p25": {
+          "max": 1.0,
+          "mean": 0.667824,
+          "min": 0.416667,
+          "stdev": 0.126627
+        },
+        "deficit_packs": {
+          "max": 39,
+          "mean": 24.6,
+          "min": 6,
+          "stdev": 9.14104
+        },
+        "near_expiry_packs_left": {
+          "max": 13,
+          "mean": 1.266667,
+          "min": 0,
+          "stdev": 2.803118
+        },
+        "runs": 30,
+        "scenario": "normal",
+        "spent_kopecks": {
+          "max": 239945,
+          "mean": 234678.3,
+          "min": 209550,
+          "stdev": 5588.236778
+        },
+        "strategy": "greedy",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 56,
+          "mean": 37.0,
+          "min": 21,
+          "stdev": 8.79263
+        },
+        "coverage_mean": {
+          "max": 0.944444,
+          "mean": 0.701099,
+          "min": 0.520833,
+          "stdev": 0.103547
+        },
+        "coverage_min": {
+          "max": 0.666667,
+          "mean": 0.054861,
+          "min": 0.0,
+          "stdev": 0.145626
+        },
+        "coverage_p25": {
+          "max": 1.0,
+          "mean": 0.341667,
+          "min": 0.0,
+          "stdev": 0.256652
+        },
+        "deficit_packs": {
+          "max": 44,
+          "mean": 27.7,
+          "min": 6,
+          "stdev": 9.886075
+        },
+        "near_expiry_packs_left": {
+          "max": 5,
+          "mean": 0.333333,
+          "min": 0,
+          "stdev": 1.154701
+        },
+        "runs": 30,
+        "scenario": "normal",
+        "spent_kopecks": {
+          "max": 239892,
+          "mean": 236775.066667,
+          "min": 209550,
+          "stdev": 5317.913364
+        },
+        "strategy": "fefo",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 56,
+          "mean": 36.866667,
+          "min": 21,
+          "stdev": 8.696941
+        },
+        "coverage_mean": {
+          "max": 0.932292,
+          "mean": 0.756173,
+          "min": 0.588542,
+          "stdev": 0.094905
+        },
+        "coverage_min": {
+          "max": 0.833333,
+          "mean": 0.530555,
+          "min": 0.0,
+          "stdev": 0.183303
+        },
+        "coverage_p25": {
+          "max": 0.916667,
+          "mean": 0.709028,
+          "min": 0.5,
+          "stdev": 0.104021
+        },
+        "deficit_packs": {
+          "max": 45,
+          "mean": 27.6,
+          "min": 8,
+          "stdev": 9.877177
+        },
+        "near_expiry_packs_left": {
+          "max": 8,
+          "mean": 0.433333,
+          "min": 0,
+          "stdev": 1.695498
+        },
+        "runs": 30,
+        "scenario": "normal",
+        "spent_kopecks": {
+          "max": 239886,
+          "mean": 237363.9,
+          "min": 230760,
+          "stdev": 2344.982117
+        },
+        "strategy": "current",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 56,
+          "mean": 37.066667,
+          "min": 21,
+          "stdev": 8.689801
+        },
+        "coverage_mean": {
+          "max": 0.763889,
+          "mean": 0.589275,
+          "min": 0.420718,
+          "stdev": 0.095551
+        },
+        "coverage_min": {
+          "max": 0.5,
+          "mean": 0.278241,
+          "min": 0.0,
+          "stdev": 0.1127
+        },
+        "coverage_p25": {
+          "max": 0.625,
+          "mean": 0.406481,
+          "min": 0.125,
+          "stdev": 0.114802
+        },
+        "deficit_packs": {
+          "max": 60,
+          "mean": 44.966667,
+          "min": 24,
+          "stdev": 9.600587
+        },
+        "near_expiry_packs_left": {
+          "max": 13,
+          "mean": 1.266667,
+          "min": 0,
+          "stdev": 2.803118
+        },
+        "runs": 30,
+        "scenario": "low_budget",
+        "spent_kopecks": {
+          "max": 71990,
+          "mean": 68620.366667,
+          "min": 63712,
+          "stdev": 1911.372381
+        },
+        "strategy": "even",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 57,
+          "mean": 36.966667,
+          "min": 21,
+          "stdev": 8.794525
+        },
+        "coverage_mean": {
+          "max": 0.810764,
+          "mean": 0.668576,
+          "min": 0.528935,
+          "stdev": 0.084588
+        },
+        "coverage_min": {
+          "max": 0.5,
+          "mean": 0.181944,
+          "min": 0.0,
+          "stdev": 0.138942
+        },
+        "coverage_p25": {
+          "max": 0.666667,
+          "mean": 0.41412,
+          "min": 0.25,
+          "stdev": 0.135034
+        },
+        "deficit_packs": {
+          "max": 61,
+          "mean": 43.633333,
+          "min": 22,
+          "stdev": 10.162417
+        },
+        "near_expiry_packs_left": {
+          "max": 13,
+          "mean": 1.266667,
+          "min": 0,
+          "stdev": 2.803118
+        },
+        "runs": 30,
+        "scenario": "low_budget",
+        "spent_kopecks": {
+          "max": 71710,
+          "mean": 68317.533333,
+          "min": 62590,
+          "stdev": 2262.636877
+        },
+        "strategy": "greedy",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 56,
+          "mean": 37.0,
+          "min": 21,
+          "stdev": 8.79263
+        },
+        "coverage_mean": {
+          "max": 0.736111,
+          "mean": 0.505999,
+          "min": 0.326389,
+          "stdev": 0.103047
+        },
+        "coverage_min": {
+          "max": 0.25,
+          "mean": 0.010417,
+          "min": 0.0,
+          "stdev": 0.046665
+        },
+        "coverage_p25": {
+          "max": 0.5,
+          "mean": 0.136111,
+          "min": 0.0,
+          "stdev": 0.153067
+        },
+        "deficit_packs": {
+          "max": 63,
+          "mean": 46.0,
+          "min": 23,
+          "stdev": 9.934267
+        },
+        "near_expiry_packs_left": {
+          "max": 5,
+          "mean": 0.333333,
+          "min": 0,
+          "stdev": 1.154701
+        },
+        "runs": 30,
+        "scenario": "low_budget",
+        "spent_kopecks": {
+          "max": 71743,
+          "mean": 69455.966667,
+          "min": 66038,
+          "stdev": 1410.475427
+        },
+        "strategy": "fefo",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 56,
+          "mean": 36.866667,
+          "min": 21,
+          "stdev": 8.696941
+        },
+        "coverage_mean": {
+          "max": 0.724537,
+          "mean": 0.567978,
+          "min": 0.434028,
+          "stdev": 0.086713
+        },
+        "coverage_min": {
+          "max": 0.645833,
+          "mean": 0.416667,
+          "min": 0.0,
+          "stdev": 0.130098
+        },
+        "coverage_p25": {
+          "max": 0.666667,
+          "mean": 0.484491,
+          "min": 0.3125,
+          "stdev": 0.095665
+        },
+        "deficit_packs": {
+          "max": 62,
+          "mean": 46.166667,
+          "min": 28,
+          "stdev": 9.232937
+        },
+        "near_expiry_packs_left": {
+          "max": 8,
+          "mean": 0.433333,
+          "min": 0,
+          "stdev": 1.695498
+        },
+        "runs": 30,
+        "scenario": "low_budget",
+        "spent_kopecks": {
+          "max": 72000,
+          "mean": 69213.133333,
+          "min": 66138,
+          "stdev": 1396.88073
+        },
+        "strategy": "current",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 56,
+          "mean": 37.066667,
+          "min": 21,
+          "stdev": 8.689801
+        },
+        "coverage_mean": {
+          "max": 0.640046,
+          "mean": 0.47907,
+          "min": 0.272569,
+          "stdev": 0.095275
+        },
+        "coverage_min": {
+          "max": 0.416667,
+          "mean": 0.187269,
+          "min": 0.0,
+          "stdev": 0.136186
+        },
+        "coverage_p25": {
+          "max": 0.5,
+          "mean": 0.333102,
+          "min": 0.125,
+          "stdev": 0.100029
+        },
+        "deficit_packs": {
+          "max": 69,
+          "mean": 53.7,
+          "min": 36,
+          "stdev": 9.311283
+        },
+        "near_expiry_packs_left": {
+          "max": 13,
+          "mean": 1.266667,
+          "min": 0,
+          "stdev": 2.803118
+        },
+        "runs": 30,
+        "scenario": "zero_budget",
+        "spent_kopecks": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        },
+        "strategy": "even",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 57,
+          "mean": 36.966667,
+          "min": 21,
+          "stdev": 8.794525
+        },
+        "coverage_mean": {
+          "max": 0.710069,
+          "mean": 0.536073,
+          "min": 0.329861,
+          "stdev": 0.10971
+        },
+        "coverage_min": {
+          "max": 0.333333,
+          "mean": 0.102083,
+          "min": 0.0,
+          "stdev": 0.125281
+        },
+        "coverage_p25": {
+          "max": 0.5,
+          "mean": 0.311343,
+          "min": 0.0,
+          "stdev": 0.132743
+        },
+        "deficit_packs": {
+          "max": 69,
+          "mean": 53.8,
+          "min": 36,
+          "stdev": 9.363907
+        },
+        "near_expiry_packs_left": {
+          "max": 13,
+          "mean": 1.266667,
+          "min": 0,
+          "stdev": 2.803118
+        },
+        "runs": 30,
+        "scenario": "zero_budget",
+        "spent_kopecks": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        },
+        "strategy": "greedy",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 56,
+          "mean": 37.0,
+          "min": 21,
+          "stdev": 8.79263
+        },
+        "coverage_mean": {
+          "max": 0.611111,
+          "mean": 0.421142,
+          "min": 0.25,
+          "stdev": 0.092741
+        },
+        "coverage_min": {
+          "max": 0.125,
+          "mean": 0.00625,
+          "min": 0.0,
+          "stdev": 0.025161
+        },
+        "coverage_p25": {
+          "max": 0.5,
+          "mean": 0.133333,
+          "min": 0.0,
+          "stdev": 0.150092
+        },
+        "deficit_packs": {
+          "max": 71,
+          "mean": 53.766667,
+          "min": 36,
+          "stdev": 9.521965
+        },
+        "near_expiry_packs_left": {
+          "max": 5,
+          "mean": 0.333333,
+          "min": 0,
+          "stdev": 1.154701
+        },
+        "runs": 30,
+        "scenario": "zero_budget",
+        "spent_kopecks": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        },
+        "strategy": "fefo",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 56,
+          "mean": 36.866667,
+          "min": 21,
+          "stdev": 8.696941
+        },
+        "coverage_mean": {
+          "max": 0.626736,
+          "mean": 0.468634,
+          "min": 0.282986,
+          "stdev": 0.089338
+        },
+        "coverage_min": {
+          "max": 0.5,
+          "mean": 0.234491,
+          "min": 0.0,
+          "stdev": 0.167599
+        },
+        "coverage_p25": {
+          "max": 0.583333,
+          "mean": 0.374074,
+          "min": 0.166667,
+          "stdev": 0.102578
+        },
+        "deficit_packs": {
+          "max": 70,
+          "mean": 53.9,
+          "min": 36,
+          "stdev": 9.189011
+        },
+        "near_expiry_packs_left": {
+          "max": 8,
+          "mean": 0.433333,
+          "min": 0,
+          "stdev": 1.695498
+        },
+        "runs": 30,
+        "scenario": "zero_budget",
+        "spent_kopecks": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        },
+        "strategy": "current",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 100,
+          "mean": 65.733333,
+          "min": 32,
+          "stdev": 18.279314
+        },
+        "coverage_mean": {
+          "max": 1.0,
+          "mean": 0.926196,
+          "min": 0.765046,
+          "stdev": 0.065088
+        },
+        "coverage_min": {
+          "max": 1.0,
+          "mean": 0.568518,
+          "min": 0.0,
+          "stdev": 0.234767
+        },
+        "coverage_p25": {
+          "max": 1.0,
+          "mean": 0.910417,
+          "min": 0.583333,
+          "stdev": 0.134254
+        },
+        "deficit_packs": {
+          "max": 24,
+          "mean": 7.366667,
+          "min": 0,
+          "stdev": 6.250425
+        },
+        "near_expiry_packs_left": {
+          "max": 150,
+          "mean": 96.133333,
+          "min": 28,
+          "stdev": 30.981344
+        },
+        "runs": 30,
+        "scenario": "perishable_surplus",
+        "spent_kopecks": {
+          "max": 239940,
+          "mean": 160518.4,
+          "min": 0,
+          "stdev": 85289.485045
+        },
+        "strategy": "even",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 100,
+          "mean": 65.733333,
+          "min": 33,
+          "stdev": 18.233984
+        },
+        "coverage_mean": {
+          "max": 1.0,
+          "mean": 0.937037,
+          "min": 0.8125,
+          "stdev": 0.049105
+        },
+        "coverage_min": {
+          "max": 1.0,
+          "mean": 0.563889,
+          "min": 0.0,
+          "stdev": 0.242397
+        },
+        "coverage_p25": {
+          "max": 1.0,
+          "mean": 0.913194,
+          "min": 0.666667,
+          "stdev": 0.129016
+        },
+        "deficit_packs": {
+          "max": 23,
+          "mean": 7.333333,
+          "min": 0,
+          "stdev": 6.166278
+        },
+        "near_expiry_packs_left": {
+          "max": 150,
+          "mean": 96.133333,
+          "min": 28,
+          "stdev": 30.999147
+        },
+        "runs": 30,
+        "scenario": "perishable_surplus",
+        "spent_kopecks": {
+          "max": 239843,
+          "mean": 159970.2,
+          "min": 0,
+          "stdev": 84794.375265
+        },
+        "strategy": "greedy",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 100,
+          "mean": 65.7,
+          "min": 34,
+          "stdev": 17.786376
+        },
+        "coverage_mean": {
+          "max": 1.0,
+          "mean": 0.922666,
+          "min": 0.756944,
+          "stdev": 0.069642
+        },
+        "coverage_min": {
+          "max": 1.0,
+          "mean": 0.547222,
+          "min": 0.0,
+          "stdev": 0.244365
+        },
+        "coverage_p25": {
+          "max": 1.0,
+          "mean": 0.870139,
+          "min": 0.333333,
+          "stdev": 0.203072
+        },
+        "deficit_packs": {
+          "max": 26,
+          "mean": 7.566667,
+          "min": 0,
+          "stdev": 6.526779
+        },
+        "near_expiry_packs_left": {
+          "max": 150,
+          "mean": 96.166667,
+          "min": 29,
+          "stdev": 31.012882
+        },
+        "runs": 30,
+        "scenario": "perishable_surplus",
+        "spent_kopecks": {
+          "max": 239620,
+          "mean": 162073.6,
+          "min": 0,
+          "stdev": 82866.849089
+        },
+        "strategy": "fefo",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 100,
+          "mean": 65.8,
+          "min": 34,
+          "stdev": 17.943205
+        },
+        "coverage_mean": {
+          "max": 1.0,
+          "mean": 0.931385,
+          "min": 0.77662,
+          "stdev": 0.057377
+        },
+        "coverage_min": {
+          "max": 1.0,
+          "mean": 0.588194,
+          "min": 0.0,
+          "stdev": 0.234919
+        },
+        "coverage_p25": {
+          "max": 1.0,
+          "mean": 0.93588,
+          "min": 0.666667,
+          "stdev": 0.089504
+        },
+        "deficit_packs": {
+          "max": 25,
+          "mean": 7.566667,
+          "min": 0,
+          "stdev": 6.574157
+        },
+        "near_expiry_packs_left": {
+          "max": 150,
+          "mean": 96.066667,
+          "min": 27,
+          "stdev": 31.082685
+        },
+        "runs": 30,
+        "scenario": "perishable_surplus",
+        "spent_kopecks": {
+          "max": 239517,
+          "mean": 161140.4,
+          "min": 0,
+          "stdev": 84107.498879
+        },
+        "strategy": "current",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 62,
+          "mean": 40.466667,
+          "min": 21,
+          "stdev": 9.612253
+        },
+        "coverage_mean": {
+          "max": 0.657986,
+          "mean": 0.46983,
+          "min": 0.3614,
+          "stdev": 0.066504
+        },
+        "coverage_min": {
+          "max": 0.361111,
+          "mean": 0.147222,
+          "min": 0.0,
+          "stdev": 0.083122
+        },
+        "coverage_p25": {
+          "max": 0.5,
+          "mean": 0.298611,
+          "min": 0.194444,
+          "stdev": 0.070088
+        },
+        "deficit_packs": {
+          "max": 134,
+          "mean": 116.366667,
+          "min": 72,
+          "stdev": 12.986686
+        },
+        "near_expiry_packs_left": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        },
+        "runs": 30,
+        "scenario": "more_households",
+        "spent_kopecks": {
+          "max": 239838,
+          "mean": 237920.733333,
+          "min": 234789,
+          "stdev": 1452.835656
+        },
+        "strategy": "even",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 62,
+          "mean": 40.466667,
+          "min": 21,
+          "stdev": 9.612253
+        },
+        "coverage_mean": {
+          "max": 0.746528,
+          "mean": 0.577276,
+          "min": 0.493056,
+          "stdev": 0.059629
+        },
+        "coverage_min": {
+          "max": 0.333333,
+          "mean": 0.063889,
+          "min": 0.0,
+          "stdev": 0.113046
+        },
+        "coverage_p25": {
+          "max": 0.5,
+          "mean": 0.338889,
+          "min": 0.25,
+          "stdev": 0.087355
+        },
+        "deficit_packs": {
+          "max": 131,
+          "mean": 112.933333,
+          "min": 66,
+          "stdev": 14.195515
+        },
+        "near_expiry_packs_left": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        },
+        "runs": 30,
+        "scenario": "more_households",
+        "spent_kopecks": {
+          "max": 239816,
+          "mean": 237708.166667,
+          "min": 234429,
+          "stdev": 1615.514268
+        },
+        "strategy": "greedy",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 62,
+          "mean": 40.366667,
+          "min": 21,
+          "stdev": 9.675719
+        },
+        "coverage_mean": {
+          "max": 0.572917,
+          "mean": 0.369338,
+          "min": 0.260417,
+          "stdev": 0.062653
+        },
+        "coverage_min": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "stdev": 0.0
+        },
+        "coverage_p25": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "stdev": 0.0
+        },
+        "deficit_packs": {
+          "max": 139,
+          "mean": 121.3,
+          "min": 75,
+          "stdev": 14.066713
+        },
+        "near_expiry_packs_left": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        },
+        "runs": 30,
+        "scenario": "more_households",
+        "spent_kopecks": {
+          "max": 239892,
+          "mean": 237750.4,
+          "min": 235078,
+          "stdev": 1371.185231
+        },
+        "strategy": "fefo",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      },
+      {
+        "batch_packs_given": {
+          "max": 62,
+          "mean": 40.4,
+          "min": 21,
+          "stdev": 9.651157
+        },
+        "coverage_mean": {
+          "max": 0.651042,
+          "mean": 0.444464,
+          "min": 0.337095,
+          "stdev": 0.067415
+        },
+        "coverage_min": {
+          "max": 0.541667,
+          "mean": 0.302315,
+          "min": 0.0,
+          "stdev": 0.12729
+        },
+        "coverage_p25": {
+          "max": 0.583333,
+          "mean": 0.375231,
+          "min": 0.25,
+          "stdev": 0.072157
+        },
+        "deficit_packs": {
+          "max": 138,
+          "mean": 120.633333,
+          "min": 78,
+          "stdev": 13.626757
+        },
+        "near_expiry_packs_left": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        },
+        "runs": 30,
+        "scenario": "more_households",
+        "spent_kopecks": {
+          "max": 239956,
+          "mean": 237447.933333,
+          "min": 234610,
+          "stdev": 1640.676436
+        },
+        "strategy": "current",
+        "violations": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "stdev": 0.0
+        }
+      }
+    ],
+    "violations_total": 0
+  },
+  "forecast": {
+    "by_cutoff": [
+      {
+        "abs_error_sum": 255,
+        "actual_sum": 1310,
+        "cutoff": "2026-08-24",
+        "mae": 1.457143,
+        "n": 175,
+        "wape": 0.194656
+      },
+      {
+        "abs_error_sum": 330,
+        "actual_sum": 1462,
+        "cutoff": "2026-09-07",
+        "mae": 1.885714,
+        "n": 175,
+        "wape": 0.225718
+      },
+      {
+        "abs_error_sum": 252,
+        "actual_sum": 1510,
+        "cutoff": "2026-09-21",
+        "mae": 1.44,
+        "n": 175,
+        "wape": 0.166887
+      },
+      {
+        "abs_error_sum": 225,
+        "actual_sum": 1521,
+        "cutoff": "2026-10-05",
+        "mae": 1.285714,
+        "n": 175,
+        "wape": 0.147929
+      }
+    ],
+    "by_series": [
+      {
+        "abs_error_sum": 347,
+        "actual_sum": 1816,
+        "mae": 2.478571,
+        "n": 140,
+        "series": "level-shift",
+        "wape": 0.191079
+      },
+      {
+        "abs_error_sum": 0,
+        "actual_sum": 0,
+        "mae": 0.0,
+        "n": 140,
+        "series": "no-demand",
+        "wape": null
+      },
+      {
+        "abs_error_sum": 412,
+        "actual_sum": 3116,
+        "mae": 2.942857,
+        "n": 140,
+        "series": "regular-high",
+        "wape": 0.132221
+      },
+      {
+        "abs_error_sum": 214,
+        "actual_sum": 804,
+        "mae": 1.528571,
+        "n": 140,
+        "series": "regular-low",
+        "wape": 0.266169
+      },
+      {
+        "abs_error_sum": 89,
+        "actual_sum": 67,
+        "mae": 0.635714,
+        "n": 140,
+        "series": "sparse",
+        "wape": 1.328358
+      }
+    ],
+    "final_period": {
+      "evaluated": false,
+      "start": "2026-10-19"
+    },
+    "horizon_days": 7,
+    "model": "seasonal_naive_7d",
+    "overall": {
+      "abs_error_sum": 1062,
+      "actual_sum": 5803,
+      "mae": 1.517143,
+      "n": 700,
+      "wape": 0.183009
+    }
+  }
+}

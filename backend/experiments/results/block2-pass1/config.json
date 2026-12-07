@@ -1,0 +1,123 @@
+{
+  "allocation": {
+    "batches": 10,
+    "budget_kopecks_per_base_household": 20000,
+    "handover_at": "2026-12-06T09:00:00+03:00",
+    "households": 12,
+    "near_expiry_hours": 72,
+    "scenarios": {
+      "forecast_error": {
+        "not_applicable": "ни одна из четырёх стратегий не использует прогноз: результат совпал бы с normal"
+      },
+      "low_budget": {
+        "budget_percent": 30
+      },
+      "more_households": {
+        "extra_households": 12
+      },
+      "no_transport": {
+        "not_applicable": "транспорт и временные окна в модели не реализованы"
+      },
+      "normal": {},
+      "perishable_surplus": {
+        "batch_pack_multiplier": 4,
+        "force_near_expiry": true
+      },
+      "zero_budget": {
+        "budget_percent": 0
+      }
+    },
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ]
+  },
+  "data_origin": "synthetic",
+  "forecast": {
+    "days": 168,
+    "final_period_start_day": 140,
+    "horizon_days": 7,
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "series": [
+      {
+        "base": 20,
+        "id": "regular-high",
+        "noise": 4,
+        "weekend_uplift": 8,
+        "zero_probability": 0.0
+      },
+      {
+        "base": 5,
+        "id": "regular-low",
+        "noise": 2,
+        "weekend_uplift": 2,
+        "zero_probability": 0.0
+      },
+      {
+        "base": 8,
+        "id": "level-shift",
+        "noise": 2,
+        "shift": 6,
+        "shift_day": 100,
+        "weekend_uplift": 3,
+        "zero_probability": 0.0
+      },
+      {
+        "base": 2,
+        "id": "sparse",
+        "noise": 1,
+        "weekend_uplift": 0,
+        "zero_probability": 0.8
+      },
+      {
+        "base": 0,
+        "id": "no-demand",
+        "noise": 0,
+        "weekend_uplift": 0,
+        "zero_probability": 1.0
+      }
+    ],
+    "start_date": "2026-06-01",
+    "validation_cutoff_days": [
+      84,
+      98,
+      112,
+      126
+    ]
+  },
+  "name": "block2-pass1"
+}

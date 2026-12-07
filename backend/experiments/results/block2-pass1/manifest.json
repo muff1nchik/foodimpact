@@ -1,0 +1,25 @@
+{
+  "command": "uv run python -m experiments.run",
+  "python": "3.12.2",
+  "source_sha256": {
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/allocation.py": "a3ae908d632c4e7a4c813a57b780d081f4eb20ba29b0c56eaf813612084c8244",
+    "app/config.py": "7015abc63a2fd6a085b20b4a44363384020a9e90d590c5ec6ba07325bc385e1b",
+    "app/db.py": "d0b6e40a6ebfe31881983bc063bf2dd64c92f92d06844db88120575d47109582",
+    "app/forecast.py": "7c1d599e9b616abc28cc1f4c8b972e381730c3095e16cc25c623e3baa095ff6f",
+    "app/main.py": "3ecfe0b4dc70e396bddc026f68bdc4fdca25edbcebe378254bef2e2491e7a486",
+    "app/models.py": "51907d87030cdf18cd1f2297151a684cd2113b67ed7cc19a7e6792c50c582a59",
+    "app/rules.py": "82d9b29286a4372238dec554b259dab8a3cffe89bee4376736eed58efc0ac81e",
+    "app/schemas.py": "1bc184bcadabfab091ba7577210e35a6c17cd45afc6ec93cd8274148deda9573",
+    "app/seed.py": "62bbd142fc630b7695a14e012822731e8a582f154ac9e0a85d235e2a49049204",
+    "app/services.py": "671213b36aee1d8a3d9f6b5aa961b151195c78916d920fc68eee44eed2a986e0",
+    "app/validation.py": "6e7ec177848e13f37d6af935ac9b7165f2a0e0f04525683505fe9dc3ed5e4ed7",
+    "experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/backtest.py": "5e1779c31ac38552b119259313f543aee7942cd730b0896d1abcb402e4b3ef65",
+    "experiments/metrics.py": "b891f0554220b5501f1cc268178dd420c18a7ab7576f97baf994ae552bf983e6",
+    "experiments/report.py": "301c9f86009d2b3353011d57d070335a57a0f558629e1a445c56e33a4c9cdc70",
+    "experiments/run.py": "6535360803ea87d73517fabc377e06daab16e74b766f0234628600829852f863",
+    "experiments/scenarios.py": "dac18d862512c0e0bef22d1a31ec58f8e3a7d9f7daabd046112ac75907e706ab",
+    "experiments/strategies.py": "b73621df0a7148b34ca17d2b5bd5b97752059ebd0c70fd69de7b5eb173cf1960"
+  }
+}

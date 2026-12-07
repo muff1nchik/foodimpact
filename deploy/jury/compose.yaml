@@ -1,0 +1,39 @@
+name: foodimpact-jury
+
+services:
+  db:
+    ports: !reset []
+    environment:
+      POSTGRES_PASSWORD: "${JURY_DB_PASSWORD:?Set JURY_DB_PASSWORD in deploy/jury/.env}"
+    restart: unless-stopped
+
+  api:
+    ports: !reset []
+    environment:
+      GUEST_MODE: "1"
+      GUEST_COOKIE_SECURE: "1"
+      DATABASE_URL: "postgresql+psycopg://foodimpact:${JURY_DB_PASSWORD:?Set JURY_DB_PASSWORD in deploy/jury/.env}@db:5432/foodimpact"
+    restart: unless-stopped
+
+  web:
+    ports: !reset []
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2.11.9-alpine
+    environment:
+      JURY_DOMAIN: "${JURY_DOMAIN:?Set JURY_DOMAIN in deploy/jury/.env}"
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/jury/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      web: { condition: service_healthy }
+    restart: unless-stopped
+
+volumes:
+  caddy_data:
+  caddy_config:

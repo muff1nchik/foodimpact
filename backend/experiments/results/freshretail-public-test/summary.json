@@ -1,0 +1,354 @@
+{
+  "test": {
+    "availability": {
+      "absent": {
+        "C2": {
+          "bias": -0.060320249263984306,
+          "days": 7,
+          "mae": 0.4501172273470723,
+          "mean_actual": 1.2466041871115474,
+          "mean_underforecast": 0.2552187383055283,
+          "pairs": 888,
+          "predictions": 3057,
+          "under_share": 0.5786719005561007,
+          "wape": 0.3610746955615635
+        },
+        "FourWeekMean": {
+          "bias": -0.1508133791298659,
+          "days": 7,
+          "mae": 0.505415930650965,
+          "mean_actual": 1.2466041871115474,
+          "mean_underforecast": 0.32811465489041547,
+          "pairs": 888,
+          "predictions": 3057,
+          "under_share": 0.6097481190709846,
+          "wape": 0.4054341673775719
+        }
+      },
+      "full": {
+        "C2": {
+          "bias": -0.06699316763885367,
+          "days": 7,
+          "mae": 0.35723118184123764,
+          "mean_actual": 1.1355516104488967,
+          "mean_underforecast": 0.21211217474004565,
+          "pairs": 971,
+          "predictions": 3943,
+          "under_share": 0.4920111590159777,
+          "wape": 0.3145882393667867
+        },
+        "FourWeekMean": {
+          "bias": -0.15163771240172458,
+          "days": 7,
+          "mae": 0.4365489475019021,
+          "mean_actual": 1.1355516104488967,
+          "mean_underforecast": 0.2940933299518133,
+          "pairs": 971,
+          "predictions": 3943,
+          "under_share": 0.5551610448896779,
+          "wape": 0.3844377864334403
+        }
+      }
+    },
+    "by_date": {
+      "2024-06-19": {
+        "C2": {
+          "bias": -0.139885114,
+          "days": 1,
+          "mae": 0.392450988,
+          "mean_actual": 1.09262,
+          "mean_underforecast": 0.266168051,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.616,
+          "wape": 0.35918341967015066
+        },
+        "FourWeekMean": {
+          "bias": -0.1884625,
+          "days": 1,
+          "mae": 0.43574250000000003,
+          "mean_actual": 1.09262,
+          "mean_underforecast": 0.3121025,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.636,
+          "wape": 0.3988051655653384
+        }
+      },
+      "2024-06-20": {
+        "C2": {
+          "bias": -0.089267513,
+          "days": 1,
+          "mae": 0.34162588699999996,
+          "mean_actual": 1.0614400000000002,
+          "mean_underforecast": 0.2154467,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.545,
+          "wape": 0.32185134063159476
+        },
+        "FourWeekMean": {
+          "bias": -0.1758775,
+          "days": 1,
+          "mae": 0.4099375,
+          "mean_actual": 1.0614400000000002,
+          "mean_underforecast": 0.29290750000000004,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.601,
+          "wape": 0.3862088295146216
+        }
+      },
+      "2024-06-21": {
+        "C2": {
+          "bias": -0.101708933,
+          "days": 1,
+          "mae": 0.37728940899999996,
+          "mean_actual": 1.133529,
+          "mean_underforecast": 0.23949917099999998,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.551,
+          "wape": 0.33284495500335676
+        },
+        "FourWeekMean": {
+          "bias": -0.1870265,
+          "days": 1,
+          "mae": 0.4612765,
+          "mean_actual": 1.133529,
+          "mean_underforecast": 0.3241515,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.595,
+          "wape": 0.40693841974929623
+        }
+      },
+      "2024-06-22": {
+        "C2": {
+          "bias": -0.13328283400000002,
+          "days": 1,
+          "mae": 0.462751954,
+          "mean_actual": 1.4219300000000001,
+          "mean_underforecast": 0.29801739400000005,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.552,
+          "wape": 0.3254393352696687
+        },
+        "FourWeekMean": {
+          "bias": -0.2192125,
+          "days": 1,
+          "mae": 0.5579775,
+          "mean_actual": 1.4219300000000001,
+          "mean_underforecast": 0.38859499999999997,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.595,
+          "wape": 0.3924085573832748
+        }
+      },
+      "2024-06-23": {
+        "C2": {
+          "bias": -0.030864565000000004,
+          "days": 1,
+          "mae": 0.453840927,
+          "mean_actual": 1.40222,
+          "mean_underforecast": 0.242352746,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.526,
+          "wape": 0.3236588602359116
+        },
+        "FourWeekMean": {
+          "bias": -0.1851525,
+          "days": 1,
+          "mae": 0.5423025,
+          "mean_actual": 1.40222,
+          "mean_underforecast": 0.36372750000000004,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.611,
+          "wape": 0.3867456604527107
+        }
+      },
+      "2024-06-24": {
+        "C2": {
+          "bias": 0.112744368,
+          "days": 1,
+          "mae": 0.372163934,
+          "mean_actual": 1.0184900000000001,
+          "mean_underforecast": 0.12970978300000002,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.389,
+          "wape": 0.3654075484295378
+        },
+        "FourWeekMean": {
+          "bias": 0.05386999999999999,
+          "days": 1,
+          "mae": 0.40663499999999997,
+          "mean_actual": 1.0184900000000001,
+          "mean_underforecast": 0.1763825,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.422,
+          "wape": 0.39925281544246877
+        }
+      },
+      "2024-06-25": {
+        "C2": {
+          "bias": -0.066288471,
+          "days": 1,
+          "mae": 0.38444781499999997,
+          "mean_actual": 1.1581199999999998,
+          "mean_underforecast": 0.225368143,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.53,
+          "wape": 0.33195853193106073
+        },
+        "FourWeekMean": {
+          "bias": -0.1570825,
+          "days": 1,
+          "mae": 0.4524975,
+          "mean_actual": 1.1581199999999998,
+          "mean_underforecast": 0.30479,
+          "pairs": 1000,
+          "predictions": 1000,
+          "under_share": 0.593,
+          "wape": 0.39071728318308985
+        }
+      }
+    },
+    "days": {
+      "c2_better": 7,
+      "c2_worse": 0,
+      "equal": 0,
+      "total": 7
+    },
+    "mae_difference_c2_minus_four_week": -0.06882829800000001,
+    "mae_reduction_percent": 14.750265080277215,
+    "mae_relative_difference_percent": -14.750265080277215,
+    "overall": {
+      "C2": {
+        "bias": -0.06407900885714286,
+        "days": 7,
+        "mae": 0.39779584485714287,
+        "mean_actual": 1.1840498571428573,
+        "mean_underforecast": 0.23093742685714286,
+        "pairs": 1000,
+        "predictions": 7000,
+        "under_share": 0.5298571428571428,
+        "wape": 0.3359620732669437
+      },
+      "FourWeekMean": {
+        "bias": -0.1512777142857143,
+        "days": 7,
+        "mae": 0.4666241428571429,
+        "mean_actual": 1.1840498571428573,
+        "mean_underforecast": 0.3089509285714286,
+        "pairs": 1000,
+        "predictions": 7000,
+        "under_share": 0.579,
+        "wape": 0.39409163393095537
+      }
+    },
+    "pairs": {
+      "c2_better": 640,
+      "c2_worse": 360,
+      "equal": 0,
+      "total": 1000
+    }
+  },
+  "validation": {
+    "availability": {
+      "absent": {
+        "C2": {
+          "bias": -0.010948622286788584,
+          "days": 14,
+          "mae": 0.3810077188514784,
+          "mean_actual": 1.0810630661425398,
+          "mean_underforecast": 0.1959781705691335,
+          "pairs": 956,
+          "predictions": 5851,
+          "under_share": 0.5216202358571185,
+          "wape": 0.35243801290057386
+        },
+        "FourWeekMean": {
+          "bias": -0.015522132968723299,
+          "days": 14,
+          "mae": 0.44125705007690996,
+          "mean_actual": 1.0810630661425398,
+          "mean_underforecast": 0.22838959152281663,
+          "pairs": 956,
+          "predictions": 5851,
+          "under_share": 0.530507605537515,
+          "wape": 0.4081695729846806
+        }
+      },
+      "full": {
+        "C2": {
+          "bias": -0.0009016128359307902,
+          "days": 14,
+          "mae": 0.33579914234875446,
+          "mean_actual": 1.0132912013744018,
+          "mean_underforecast": 0.16835037759234261,
+          "pairs": 990,
+          "predictions": 8149,
+          "under_share": 0.4345318443980857,
+          "wape": 0.3313945111664695
+        },
+        "FourWeekMean": {
+          "bias": -0.009887102711989204,
+          "days": 14,
+          "mae": 0.39413056816787334,
+          "mean_actual": 1.0132912013744018,
+          "mean_underforecast": 0.20200883543993128,
+          "pairs": 990,
+          "predictions": 8149,
+          "under_share": 0.44655785986010554,
+          "wape": 0.38896081169291213
+        }
+      }
+    },
+    "days": {
+      "c2_better": 14,
+      "c2_worse": 0,
+      "equal": 0,
+      "total": 14
+    },
+    "mae_difference_c2_minus_four_week": -0.05913297328571432,
+    "mae_reduction_percent": 14.289330075696059,
+    "mae_relative_difference_percent": -14.289330075696059,
+    "overall": {
+      "C2": {
+        "bias": -0.005100545142857144,
+        "days": 14,
+        "mae": 0.3546930981428571,
+        "mean_actual": 1.041615,
+        "mean_underforecast": 0.17989682164285714,
+        "pairs": 1000,
+        "predictions": 14000,
+        "under_share": 0.4709285714285714,
+        "wape": 0.34052226412144326
+      },
+      "FourWeekMean": {
+        "bias": -0.01224214285714286,
+        "days": 14,
+        "mae": 0.4138260714285714,
+        "mean_actual": 1.041615,
+        "mean_underforecast": 0.21303410714285714,
+        "pairs": 1000,
+        "predictions": 14000,
+        "under_share": 0.48164285714285715,
+        "wape": 0.3972927342910494
+      }
+    },
+    "pairs": {
+      "c2_better": 699,
+      "c2_worse": 301,
+      "equal": 0,
+      "total": 1000
+    }
+  }
+}

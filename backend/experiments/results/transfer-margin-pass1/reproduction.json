@@ -1,0 +1,46 @@
+{
+  "official_eval_week": {
+    "max_abs_difference": 0.0,
+    "passed": true,
+    "predictions": 7000,
+    "training": {
+      "early_stopping": false,
+      "feature_importance": {
+        "lag_1": 17.5395,
+        "lag_7": 17.6594,
+        "mean_7": 60.9959,
+        "weekday": 3.4828,
+        "zero_rate_7": 0.3224
+      },
+      "train_days": 83,
+      "train_rows": 83000,
+      "train_targets": [
+        "2024-04-04",
+        "2024-06-25"
+      ],
+      "trees_used": 303
+    }
+  },
+  "public_test_week": {
+    "max_abs_difference": 0.0,
+    "passed": true,
+    "predictions": 7000,
+    "training": {
+      "early_stopping": false,
+      "feature_importance": {
+        "lag_1": 17.4088,
+        "lag_7": 19.4148,
+        "mean_7": 58.8098,
+        "weekday": 3.9984,
+        "zero_rate_7": 0.3682
+      },
+      "train_days": 76,
+      "train_rows": 76000,
+      "train_targets": [
+        "2024-04-04",
+        "2024-06-18"
+      ],
+      "trees_used": 303
+    }
+  }
+}

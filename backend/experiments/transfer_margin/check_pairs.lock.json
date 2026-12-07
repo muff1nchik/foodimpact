@@ -1,0 +1,11 @@
+{
+  "columns_read": [
+    "store_id",
+    "product_id"
+  ],
+  "count": 1000,
+  "file": "experiments/transfer_margin/check_pairs.csv",
+  "original_pairs_sha256": "c024e7572de96a0206539a87535e94d344f9d47aec4b8fd0fc85c5c1f9ad032a",
+  "saved_at": "2026-12-04T06:48:14-05:00",
+  "sha256": "102c4f90a7ffc886eeb07efd9da2a57fc00dd67bfb4bed54da03f6a149bdc096"
+}

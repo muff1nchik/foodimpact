@@ -1,0 +1,5 @@
+https://{$JURY_DOMAIN} {
+	reverse_proxy web:80 {
+		header_up -Authorization
+	}
+}

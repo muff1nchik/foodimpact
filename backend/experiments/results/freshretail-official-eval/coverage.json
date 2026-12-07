@@ -1,0 +1,49 @@
+{
+  "columns_read": [
+    "store_id",
+    "product_id",
+    "dt"
+  ],
+  "days_from_train_end_to_eval_start": 1,
+  "eval": {
+    "calendar_gaps": 0,
+    "duplicate_pair_dates": 0,
+    "first_date": "2024-06-26",
+    "last_date": "2024-07-02",
+    "null_keys": 0,
+    "pairs": 50000,
+    "pairs_without_all_dates": 0,
+    "rows": 350000,
+    "unique_dates": 7
+  },
+  "eval_pairs_missing_in_train": 0,
+  "history_covers_lags": true,
+  "longest_lag_days": 28,
+  "overlap_dates": [],
+  "problems": [],
+  "selected_pairs": {
+    "count": 1000,
+    "eval": {
+      "examples": [],
+      "incomplete": 0,
+      "missing": 0
+    },
+    "train": {
+      "examples": [],
+      "incomplete": 0,
+      "missing": 0
+    }
+  },
+  "train": {
+    "calendar_gaps": 0,
+    "duplicate_pair_dates": 0,
+    "first_date": "2024-03-28",
+    "last_date": "2024-06-25",
+    "null_keys": 0,
+    "pairs": 50000,
+    "pairs_without_all_dates": 0,
+    "rows": 4500000,
+    "unique_dates": 90
+  },
+  "train_pairs_missing_in_eval": 0
+}

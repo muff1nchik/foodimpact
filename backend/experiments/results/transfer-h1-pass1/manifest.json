@@ -1,0 +1,13 @@
+{
+  "command": "uv run python -I experiments/transfer_h1/run.py",
+  "inputs": {
+    "official_eval": "6989ef30c4e7bd988aa2460882b2d7f26eb25ae0648fa32d39f0573bf1918451",
+    "public_test": "3ea13196260efd7f58bb1c682a84f504d093e02f2e84c7011bdbf67e33ffd694"
+  },
+  "python": "3.12.2",
+  "source_sha256": {
+    "experiments/report.py": "301c9f86009d2b3353011d57d070335a57a0f558629e1a445c56e33a4c9cdc70",
+    "experiments/run.py": "6535360803ea87d73517fabc377e06daab16e74b766f0234628600829852f863",
+    "experiments/transfer_h1/run.py": "7c3e8ae3581adb3a8c6091381ab671186aecc1e5de37bfef6160de4c2b7c429d"
+  }
+}

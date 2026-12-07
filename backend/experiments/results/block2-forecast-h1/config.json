@@ -1,0 +1,105 @@
+{
+  "analysis_slices": {
+    "rare_series": "sparse",
+    "zero_series": "no-demand"
+  },
+  "candidates": {
+    "C1": {
+      "boosting_type": "Plain",
+      "depth": 6,
+      "l2_leaf_reg": 3,
+      "learning_rate": 0.05,
+      "loss_function": "RMSE"
+    },
+    "C2": {
+      "boosting_type": "Plain",
+      "depth": 4,
+      "l2_leaf_reg": 5,
+      "learning_rate": 0.05,
+      "loss_function": "RMSE"
+    }
+  },
+  "categorical_features": [
+    "weekday"
+  ],
+  "common_params": {
+    "early_stopping_rounds": 50,
+    "iterations": 1000,
+    "random_seed": 42,
+    "task_type": "CPU",
+    "thread_count": 4,
+    "use_best_model": true
+  },
+  "data": {
+    "days": 168,
+    "final_period_start_day": 140,
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "series": [
+      {
+        "base": 20,
+        "id": "regular-high",
+        "noise": 4,
+        "weekend_uplift": 8,
+        "zero_probability": 0.0
+      },
+      {
+        "base": 5,
+        "id": "regular-low",
+        "noise": 2,
+        "weekend_uplift": 2,
+        "zero_probability": 0.0
+      },
+      {
+        "base": 8,
+        "id": "level-shift",
+        "noise": 2,
+        "shift": 6,
+        "shift_day": 100,
+        "weekend_uplift": 3,
+        "zero_probability": 0.0
+      },
+      {
+        "base": 2,
+        "id": "sparse",
+        "noise": 1,
+        "weekend_uplift": 0,
+        "zero_probability": 0.8
+      },
+      {
+        "base": 0,
+        "id": "no-demand",
+        "noise": 0,
+        "weekend_uplift": 0,
+        "zero_probability": 1.0
+      }
+    ],
+    "start_date": "2026-06-01"
+  },
+  "data_origin": "synthetic",
+  "features": [
+    "lag_1",
+    "lag_7",
+    "mean_7",
+    "zero_rate_7",
+    "weekday"
+  ],
+  "name": "block2-forecast-h1",
+  "selection_rule": "минимальная общая MAE (неокруглённые прогнозы) по всем точкам окон проверки; между C1 и C2 при равенстве до 6 знаков выбирается более простая C2",
+  "task": "по продажам до конца дня D включительно предсказать продажи дня D+1",
+  "validation": {
+    "early_stopping_days": 14,
+    "window_days": 14,
+    "window_starts_day": [
+      84,
+      98,
+      112,
+      126
+    ]
+  }
+}

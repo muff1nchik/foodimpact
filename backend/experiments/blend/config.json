@@ -1,0 +1,260 @@
+{
+  "name": "blend-pass1",
+  "protocol_fixed_at": "2026-12-04T15:25:34-05:00",
+  "data_origin": "продажи и наличие реальные (FreshRetailNet-50K, Dingdong-Inc, CC BY 4.0, продажи нормализованы авторами); остатки и передачи смоделированы",
+  "dataset": {
+    "id": "Dingdong-Inc/FreshRetailNet-50K",
+    "revision": "c374e85975c82816c495acfa904cc55ab14a47d3",
+    "license": "CC BY 4.0",
+    "train_sha256": "6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d",
+    "eval_sha256": "1b118840664280c6b88bffc84c80ee1f54c05d911e354b7599e5da10995e960e"
+  },
+  "question": "улучшает ли прогноз на завтра смесь MLP с историей наличия и старого гибрида Ridge + поправка CatBoost по сравнению с одиночной MLP и со смесью MLP + C2",
+  "result_label": "проверка переноса на новые пары: отложенные пары новые, но недели 19.06–02.07 уже использовались на других парах",
+  "components": {
+    "MLP": {
+      "what": "MLP с историей наличия (MLP+avail из availability)",
+      "config": "experiments/availability/config.json",
+      "config_sha256": "404ff5a8031e6ca600d0ee506ae31f5547c256c20209df090fabea8a5c85a383",
+      "size": "11 эпох из experiments/results/availability-pass1/tuning.json",
+      "size_sha256": "eddd9230699930b40792ef4f8362baf120da053944e1a200b5a433ac2e27bcb2",
+      "features": [
+        "lag_1",
+        "lag_7",
+        "mean_7",
+        "zero_rate_7",
+        "weekday",
+        "oos_hours_lag_1",
+        "oos_share_7",
+        "full_days_7"
+      ]
+    },
+    "C2": {
+      "what": "CatBoost C2, текущие признаки, 303 дерева, параметры availability.catboost, seed 42",
+      "features": [
+        "lag_1",
+        "lag_7",
+        "mean_7",
+        "zero_rate_7",
+        "weekday"
+      ]
+    },
+    "Hybrid": {
+      "what": "старый гибрид: Hybrid = max(Ridge + R, 0); Ridge alpha 1; R — CatBoost с параметрами C2 (303 дерева) на остатке «факт − Ridge_oof»; Ridge_oof — 7 последовательных недельных блоков из последних 49 целевых дней обучения, Ridge каждого блока обучен только на днях до начала блока",
+      "config": "experiments/forecast_hybrid/config.json",
+      "config_sha256": "48e5c820a624abe9ea6ffc0b1cd47e6b300a4ddcb08e05717795924d87d33df5",
+      "features": [
+        "lag_1",
+        "lag_7",
+        "mean_7",
+        "zero_rate_7",
+        "weekday"
+      ]
+    }
+  },
+  "variants_order": [
+    "MLP",
+    "Hybrid",
+    "Blend_C2",
+    "Blend_Hybrid"
+  ],
+  "variants": {
+    "MLP": "одиночная MLP с историей наличия — основной ориентир",
+    "Hybrid": "старый гибрид Ridge + поправка CatBoost",
+    "Blend_C2": "контроль: (1 − w) × MLP + w × C2",
+    "Blend_Hybrid": "основной кандидат: (1 − w) × MLP + w × Hybrid"
+  },
+  "weights": {
+    "grid": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "rule": "w — вес второго прогноза; минимум MAE на ранней валидации (MAE округляется до 6 знаков); при равенстве — меньший w",
+    "window": "ранняя валидация: обучающие пары, прогнозы 2024-06-05 … 2024-06-18 моделями, обученными на целевых днях 2024-04-04 … 2024-06-04",
+    "inputs": "сохранённые (≥ 0, 6 знаков) прогнозы компонентов",
+    "fixed_before_heldout": "веса записываются в weights.json до чтения продаж отложенных пар и не меняются"
+  },
+  "training_pairs": {
+    "file": "experiments/results/freshretail-val-pass1/pairs.csv",
+    "sha256": "c024e7572de96a0206539a87535e94d344f9d47aec4b8fd0fc85c5c1f9ad032a",
+    "count": 1000,
+    "note": "исходные пары (ранги 1–1000); все модели обучаются только на них"
+  },
+  "heldout_pairs": {
+    "rule": "все пары train ранжируются по sha256('20261204:store_id:product_id'); ранги 1–4000 уже использованы (исходные, проверочные страхового запаса, отложенные гибрида, отложенные availability); новые отложенные — ранги 4001–5000",
+    "count": 1000,
+    "first_rank": 4001,
+    "file": "experiments/blend/heldout_pairs.csv",
+    "lock": "experiments/blend/heldout_pairs.lock.json",
+    "disjoint_from": [
+      "experiments/results/freshretail-val-pass1/pairs.csv",
+      "experiments/transfer_margin/check_pairs.csv",
+      "experiments/forecast_hybrid/heldout_pairs.csv",
+      "experiments/availability/heldout_pairs.csv"
+    ],
+    "selection_reads": "только store_id и product_id",
+    "replacement": "запрещена; при отсутствии пары в eval или неполной истории — остановка до расчёта"
+  },
+  "check_weeks": {
+    "public_test_week": {
+      "dates": [
+        "2024-06-19",
+        "2024-06-25"
+      ],
+      "c2_config": "experiments/freshretail_test/config.json",
+      "c2_config_sha256": "05cdd5455e3d9bb57d5a81551d8dfeb1fef17777852a67d07f217cccae484dd4",
+      "reproduction_reference": "experiments/results/freshretail-public-test/predictions.csv",
+      "reproduction_sha256": "3ea13196260efd7f58bb1c682a84f504d093e02f2e84c7011bdbf67e33ffd694",
+      "train_targets": [
+        "2024-04-04",
+        "2024-06-18"
+      ]
+    },
+    "official_eval_week": {
+      "dates": [
+        "2024-06-26",
+        "2024-07-02"
+      ],
+      "c2_config": "experiments/freshretail_eval/config.json",
+      "c2_config_sha256": "959ff7f0d9a1b2a4f8a848340b27193f84adcd851663d2c10a49ff9acc0538f1",
+      "reproduction_reference": "experiments/results/freshretail-official-eval/predictions.csv",
+      "reproduction_sha256": "6989ef30c4e7bd988aa2460882b2d7f26eb25ae0648fa32d39f0573bf1918451",
+      "train_targets": [
+        "2024-04-04",
+        "2024-06-25"
+      ]
+    }
+  },
+  "windows": {
+    "history_from": "2024-03-28",
+    "validation": {
+      "fit_targets": [
+        "2024-04-04",
+        "2024-06-04"
+      ],
+      "targets": [
+        "2024-06-05",
+        "2024-06-18"
+      ],
+      "pairs": "обучающие",
+      "use": "выбор весов смесей, калибровка буферов и рабочих точек передачи"
+    },
+    "test": {
+      "public_test_week": {
+        "fit_targets": [
+          "2024-04-04",
+          "2024-06-18"
+        ],
+        "targets": [
+          "2024-06-19",
+          "2024-06-25"
+        ]
+      },
+      "official_eval_week": {
+        "fit_targets": [
+          "2024-04-04",
+          "2024-06-25"
+        ],
+        "targets": [
+          "2024-06-26",
+          "2024-07-02"
+        ]
+      },
+      "pairs": "отложенные; все компоненты обучены на обучающих парах на общих отсечках"
+    },
+    "hybrid_oof_note": "правило блоков то же: последние 49 целевых дней окна; на ранней валидации Ridge первого блока видит 13 дней (04.04–16.04)",
+    "forecasting": "для даты D все признаки читают только D−7 … D−1; внутри окна модели не переобучаются; наличие дня D — только для оценки"
+  },
+  "reproduction": {
+    "rule": "до чтения отложенных пар: (1) C2 воспроизводит сохранённые прогнозы исходных пар обеих недель; (2) гибрид — сохранённые Hybrid отложенных пар forecast-hybrid-pass1 (ранги 2001–3000); (3) MLP — сохранённые MLP+avail отложенных пар availability-pass1 (ранги 3001–4000); расхождение ≤ 1e-6, иначе остановка",
+    "hybrid_reference": "experiments/results/forecast-hybrid-pass1/predictions.csv",
+    "hybrid_reference_sha256": "c97bf9bf8ecc2f3de64f5ffeef4ffa2aa9ed6d8c9b220385c018b890401eeeb7",
+    "mlp_reference": "experiments/results/availability-pass1/predictions.csv",
+    "mlp_reference_sha256": "e20f846557b872c4ac05e015cf3abd6645b4542013ca771d60a9906ce061604d"
+  },
+  "seeds": {
+    "main": 42,
+    "spread": [
+      7,
+      2024
+    ],
+    "use": "веса и все выводы — по seed 42; для разброса MLP переобучается с seed 7 и 2024, смеси считаются с теми же весами"
+  },
+  "postprocessing": "все прогнозы, включая смеси, не меньше 0 и сохраняются с 6 знаками; метрики и симуляция — по сохранённым значениям",
+  "metrics": {
+    "primary": "MAE по всем прогнозам двух недель на отложенных парах (14 000 на вариант), seed 42",
+    "secondary": [
+      "WAPE",
+      "смещение",
+      "средний недопрогноз и доля ниже факта при полном наличии (stock_hour6_22_cnt == 0)",
+      "каждая неделя отдельно",
+      "разброс по seed"
+    ],
+    "comparisons": [
+      "Blend_Hybrid − MLP",
+      "Blend_Hybrid − Blend_C2",
+      "Blend_C2 − MLP",
+      "Hybrid − MLP",
+      "Blend_Hybrid − Hybrid"
+    ],
+    "bootstrap": {
+      "unit": "пара (все 14 дней вместе)",
+      "replicates": 2000,
+      "seed": 20261204,
+      "interval": "2,5–97,5 перцентили"
+    }
+  },
+  "criteria": {
+    "beats": "A обошла B: MAE(A) < MAE(B), 95 % интервал разницы целиком ниже 0, A точнее в обеих неделях",
+    "practical_gain": "практический выигрыш A над B: A обошла B, снижение MAE ≥ 1,0 %, средний недопрогноз при полном наличии не больше, чем у B, более чем на 5 %",
+    "answers": [
+      "Blend_Hybrid обошла MLP? практический выигрыш?",
+      "Blend_Hybrid обошла Blend_C2? практический выигрыш?"
+    ],
+    "add_hybrid": "добавлять гибрид в смесь стоит, только если у Blend_Hybrid практический выигрыш и над MLP, и над Blend_C2",
+    "threshold_note": "порог 1 % и допуск 5 % — те же, что в forecast_hybrid; заданы до расчёта как минимальная практическая значимость"
+  },
+  "simulation": {
+    "reuse": "формулы, сценарии остатков, квантили и выбор τ — функции experiments/availability/run.py",
+    "variants": [
+      "MLP",
+      "Blend_C2",
+      "Blend_Hybrid"
+    ],
+    "stock_scenarios": {
+      "rolling_7d": "S = k × среднее продаж пары за D−7 … D−1",
+      "fixed_period": "S = k × среднее продаж пары за 28 дней перед окном оценки: 2024-05-08 … 2024-06-04 для validation, 2024-05-22 … 2024-06-18 для обеих недель проверки",
+      "multipliers": [
+        0.75,
+        1.0,
+        1.5
+      ],
+      "main": "rolling_7d, k = 1,5",
+      "alternative_check": "fixed_period, k = 1,0; остальные ячейки — в приложении"
+    },
+    "rules": {
+      "R1": "без буфера: M = 0",
+      "R2": "страховой запас M = max(0, q_τ) × F, q_τ — квантиль (тип 7) относительной ошибки (A − F)/F прогнозов этой модели на validation, строки полного наличия и F > 1e-6; одна методика для всех моделей и seed"
+    },
+    "tau_grid": "0,50 … 0,99 с шагом 0,01",
+    "operating_points": "для каждого сценария: целевая доля s* = доля переданного излишка у MLP с τ = 0,70 на ранней валидации (полное наличие); для каждого варианта — τ из сетки с долей validation, ближайшей к s* (при равенстве — меньший τ); τ фиксируются в calibration.json до чтения отложенных пар",
+    "slices": {
+      "full": "основной: полное наличие с 6 до 22 в день D (только для оценки)",
+      "absent": "хотя бы час отсутствия в день D — отдельно, продажи могут занижать спрос"
+    },
+    "comparable_share": "доли сопоставимы, если на проверке различаются не больше чем на 2 п.п.; иначе указывается обмен: сколько свободного фонд получил или потерял на единицу снижения L",
+    "risk_reduced_criterion": "смесь X снижает риск против MLP: ΣL(X) < ΣL(MLP) с 95 % интервалом разницы ниже 0 при разнице долей ≤ 2 п.п.",
+    "scenario_dependence": "вывод для X меняется, если в альтернативном сценарии (fixed_period × 1) другая категория или знак разницы ΣL",
+    "tolerance": 1e-06
+  },
+  "after_viewing": "фактический результат фиксируется при любом исходе; компоненты, веса, пары, метрики, критерии, сценарии и рабочие точки не меняются; подключение к демо — отдельным этапом после ревью"
+}

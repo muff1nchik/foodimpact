@@ -1,0 +1,1156 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FoodImpact AI — конкурсный прототип</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #f4f5ef;
+  --surface: #fff;
+  --ink: #18261d;
+  --muted: #526359;
+  --line: #e1e7df;
+  --pine: #15392b;
+  --mint: #edf4df;
+  --lime: #ddf4a5;
+  --amber: #86512c;
+  --amber-bg: #f8efe0;
+  --radius: 23px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; }
+button, a, summary { touch-action: manipulation; }
+a { color: inherit; text-decoration: none; }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid #247d5b; outline-offset: 4px; }
+h1, h2, h3, p, dl, dd, ul { margin: 0; }
+ul { list-style: none; padding: 0; }
+[hidden] { display: none !important; }
+.number { font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+.top .mobile-only { display: none; }
+.shell { min-height: 100vh; display: grid; grid-template-columns: 218px minmax(0, 1fr); }
+
+.brand { display: flex; align-items: center; gap: 11px; white-space: nowrap; font-size: 17px; font-weight: 760; letter-spacing: -.035em; }
+.brand-mark { display: grid; width: 34px; height: 34px; place-items: center; flex: none; background: var(--lime); border-radius: 11px; }
+.brand-mark i { position: relative; display: block; width: 18px; height: 20px; }
+.brand-mark i::before, .brand-mark i::after { position: absolute; display: block; background: #204632; content: ""; }
+.brand-mark i::before { width: 11px; height: 16px; left: 1px; top: 3px; transform: rotate(-24deg); border-radius: 1px 12px 3px 11px; }
+.brand-mark i::after { width: 8px; height: 11px; right: 0; top: 0; transform: rotate(33deg); border-radius: 10px 1px 10px 2px; }
+.brand small { display: block; color: #abbfb0; font-size: 10px; font-weight: 600; letter-spacing: .035em; margin-top: 3px; }
+
+
+
+
+
+
+
+
+
+
+.content { min-width: 0; }
+.top { padding: 0 34px; min-height: 61px; display: flex; align-items: center; justify-content: space-between; gap: 12px; background: #fafbf7; border-bottom: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+
+
+.demo { background: #edf0e8; display: inline-flex; align-items: center; gap: 6px; border-radius: 50px; padding: 6px 10px; font-weight: 650; color: #415348; white-space: nowrap; font-size: 11px; }
+.demo::before, .status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.workspace { max-width: 1470px; margin: auto; padding: 29px 34px 32px; }
+.heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; margin-bottom: 20px; }
+.heading h1 { font-size: clamp(29px, 3.2vw, 46px); line-height: 1.02; letter-spacing: -.057em; margin-top: 9px; }
+.kicker { font-size: 12px; color: #506659; font-weight: 680; letter-spacing: .035em; }
+.status { display: inline-flex; gap: 6px; align-items: center; border-radius: 30px; padding: 6px 9px; font-size: 11px; letter-spacing: 0; margin-left: 6px; color: #784c26; background: var(--amber-bg); }
+.status.approved { color: #225c42; background: #e8f2e5; }
+.actions { display: flex; gap: 8px; align-items: center; flex-shrink: 0; }
+.action { cursor: pointer; display: inline-flex; min-height: 43px; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 10px; padding: 8px 13px; background: var(--surface); color: var(--ink); font-size: 13px; font-weight: 680; text-align: center; }
+.action:hover { background: #f0f4ed; }
+.action.primary { background: var(--pine); color: #f6fbf5; border-color: var(--pine); }
+.action.primary:hover { background: #24553f; }
+.action:disabled { cursor: default; opacity: .6; }
+.metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 13px; }
+.metric { min-width: 0; min-height: 102px; padding: 15px 16px 13px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); }
+.metric:first-child { background: #eaf2dc; border-color: #e0eacb; }
+.metric b { display: block; margin: 5px 0 2px; font-size: clamp(23px, 2.6vw, 33px); line-height: 1; letter-spacing: -.05em; }
+.metric .caption { color: #44584c; font-size: 12px; font-weight: 650; }
+.metric small { color: var(--muted); font-size: 11px; }
+.metric small.caution { color: var(--amber); }
+.notice { display: flex; align-items: center; gap: 10px; min-height: 42px; padding: 8px 13px; color: #4a4235; background: #f8f0e0; border: 1px solid #eee1c9; border-radius: 12px; font-size: 12px; line-height: 1.45; margin-bottom: 15px; }
+.notice-icon { width: 18px; height: 18px; display: grid; place-items: center; border-radius: 50%; flex: none; border: 1px solid #a97a49; font-weight: 760; color: #88542c; }
+.panel { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.period { display: inline-flex; padding: 3px; background: #eef1e9; border-radius: 9px; flex: none; }
+.period button { min-height: 31px; border: 0; border-radius: 7px; background: transparent; padding: 5px 9px; font-size: 11px; color: #40564a; cursor: pointer; white-space: nowrap; }
+.period button[aria-pressed="true"] { background: var(--surface); box-shadow: 0 1px 2px #17261e1a; color: #1c3428; font-weight: 690; }
+summary { cursor: pointer; font-weight: 630; }
+.deficit { color: #784b30; }
+.delta-card { display: grid; grid-template-columns: minmax(185px, .9fr) minmax(0, 2.1fr); gap: 16px; padding: 16px; margin-top: 12px; align-items: center; }
+.delta-card h2 { font-size: 18px; letter-spacing: -.035em; }
+.delta-card p { color: var(--muted); font-size: 11px; line-height: 1.35; margin-top: 4px; }
+.delta-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px; }
+.delta-grid div { background: #f2f5ec; padding: 9px 10px; border-radius: 10px; font-size: 11px; color: var(--muted); min-width: 0; }
+.delta-grid b { display: block; color: var(--ink); font-size: 15px; margin-top: 3px; white-space: nowrap; }
+.dialog { border: 1px solid var(--line); border-radius: 18px; width: min(420px, calc(100% - 30px)); padding: 20px; color: var(--ink); }
+.dialog::backdrop { background: #10211980; }
+.dialog h2 { font-size: 23px; letter-spacing: -.04em; }
+.dialog p { color: var(--muted); margin: 9px 0 15px; font-size: 14px; line-height: 1.5; }
+.dialog .actions { justify-content: flex-end; }
+.family { width: min(100%, 492px); padding: 23px 22px 30px; margin: 0 auto; }
+.family h1 { margin-top: 6px; font-size: 42px; letter-spacing: -.063em; line-height: 1.02; }
+.family-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.family-top .kicker { font-size: 12px; }
+.family-top .status { margin: 0; }
+.pickup { margin: 14px 0 22px; background: var(--lime); border-radius: 22px; padding: 20px 17px; min-height: 134px; position: relative; isolation: isolate; overflow: hidden; }
+.pickup-label { font-size: 12px; color: #2d5238; font-weight: 660; display: block; }
+.pickup h2 { margin: 4px 0; font-size: 30px; letter-spacing: -.065em; line-height: 1.03; max-width: 215px; }
+.pickup p { margin-top: 7px; font-size: 12px; color: #345746; }
+.pickup-art { position: absolute; z-index: -1; right: -40px; top: -30px; width: 201px; height: 201px; display: grid; place-items: center; border-radius: 50%; border: 1px solid #aac67c; box-shadow: inset 0 0 0 15px #d7ef9e, inset 0 0 0 16px #aac67c, inset 0 0 0 32px #d7ef9e, inset 0 0 0 33px #aac67c; }
+.family-section { margin-bottom: 22px; }
+.section-line { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+.section-line h2 { font-size: 21px; letter-spacing: -.05em; }
+.section-line span { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.food-list, .needs-card { border-radius: 17px; border: 1px solid var(--line); background: var(--surface); overflow: hidden; }
+.food-row { display: grid; min-height: 56px; grid-template-columns: 35px minmax(0, 1fr) auto; align-items: center; padding: 8px 11px; gap: 9px; border-bottom: 1px solid #e8ece6; }
+.food-row:last-child { border-bottom: 0; }
+
+
+
+
+.food-row strong { display: block; font-size: 13px; line-height: 1.25; }
+.food-row small { display: block; color: var(--muted); margin-top: 3px; font-size: 10.5px; }
+.food-row .qty { font-size: 12px; font-weight: 730; white-space: nowrap; }
+.needs-card { padding: 2px 12px; }
+.need { border-bottom: 1px solid #e8ece6; }
+.need:last-child { border: 0; }
+.need summary { display: flex; min-height: 43px; align-items: center; gap: 6px; font-size: 13px; }
+.need summary::after { content: "＋"; margin-left: 4px; color: #476152; }
+.need[open] summary::after { content: "−"; }
+.need summary::-webkit-details-marker { display: none; }
+.need .count { margin-left: auto; color: #704522; background: #f7eee1; padding: 4px 7px; white-space: nowrap; font-size: 10px; border-radius: 20px; }
+.need .body { color: var(--muted); font-size: 12px; line-height: 1.43; padding: 0 0 10px; }
+.need ul { margin-top: 6px; }
+.need li { display: flex; justify-content: space-between; gap: 6px; color: var(--ink); padding: 3px 0; }
+.family-note { font-size: 11px; color: var(--muted); line-height: 1.5; }
+@media (max-width: 1110px) {
+  .shell { grid-template-columns: 182px minmax(0, 1fr); }
+
+  .workspace, .top { padding-inline: 22px; }
+}
+@media (max-width: 940px) {
+  .shell { grid-template-columns: minmax(0, 1fr); }
+
+  .top .mobile-only { display: flex; }
+  .top { padding-inline: 17px; min-height: 58px; }
+  .top .brand { font-size: 15px; gap: 7px; }
+  .top .brand-mark { width: 29px; height: 29px; border-radius: 9px; }
+  .top-links { display: flex; align-items: center; gap: 10px; }
+  .top-links a { display: grid; min-height: 44px; align-items: center; font-size: 12px; }
+  .top-links a[aria-current="page"] { font-weight: 720; }
+
+}
+@media (max-width: 659px) {
+  .workspace { padding: 19px 14px; }
+  .heading { display: block; margin-bottom: 13px; }
+  .heading h1 { margin-top: 6px; }
+  .actions { margin-top: 11px; }
+  .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+  .metric { min-height: 82px; padding: 11px 10px; }
+  .delta-card { grid-template-columns: minmax(0, 1fr); }
+  .delta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .delta-grid div { padding: 8px; }
+  .delta-grid b { font-size: 13px; }
+}
+@media (max-width: 380px) {
+  .top { padding-inline: 13px; gap: 7px; }
+  .top .brand { font-size: 13px; gap: 6px; }
+  .top-links { gap: 8px; }
+  .demo { padding-inline: 7px; font-size: 10px; }
+  .pickup h2 { font-size: 27px; }
+  .pickup-art { right: -48px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.icon-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.rune { width: 17px; height: 17px; flex: none; display: inline-block; vertical-align: -.26em; color: currentColor; }
+.shell { display: block; }
+.top { position: sticky; top: 0; z-index: 4; display: grid; grid-template-columns: 1fr auto 1fr; min-height: 65px; padding-inline: max(24px, calc((100vw - 1250px) / 2)); background: #fafaf6; }
+.top .mobile-only { display: flex; }
+.top .demo { justify-self: end; }
+.top .brand { width: fit-content; color: #16372a; }
+.top-links { gap: 3px; padding: 3px; border-radius: 9px; background: #edf0e8; }
+.top-links a { padding: 8px 15px; min-height: 34px; display: grid; align-items: center; color: #42574a; border-radius: 7px; font-size: 12px; }
+.top-links a[aria-current="page"] { color: #183c2b; background: #fff; font-weight: 690; box-shadow: 0 1px 3px #182c2016; }
+.workspace { max-width: 1320px; padding-top: 39px; }
+.heading { margin-bottom: 23px; }
+.heading h1 { font-size: clamp(30px, 4.4vw, 59px); }
+#comparison, #route { scroll-margin-top: 84px; }
+.metrics { gap: 0; border: 1px solid #dce4d7; border-radius: 15px; overflow: hidden; background: #fffffc; }
+.metric, .metric:first-child { border: 0; border-right: 1px solid #e1e7df; border-radius: 0; background: transparent; padding: 13px 17px; }
+.metric:last-child { border-right: 0; }
+.metric:first-child b { color: #215c40; }
+.metric .caption { display: flex; align-items: center; gap: 6px; }
+.metric .caption .rune { width: 14px; height: 14px; }
+.notice { background: transparent; border: 0; border-radius: 0; padding: 4px 0 9px; min-height: 31px; }
+.segmented { position: relative; isolation: isolate; }
+.segmented::before { content: ""; position: absolute; z-index: -1; inset: 3px auto 3px 3px; width: calc(50% - 3px); border-radius: 7px; background: white; box-shadow: 0 1px 3px #182c2024; transition: transform 210ms cubic-bezier(.2,.7,.2,1); }
+.segmented[data-selected="after"]::before, .segmented[data-selected="conflict"]::before { transform: translateX(100%); }
+.segmented button { flex: 1 1 0; min-width: 0; }
+.segmented button[aria-pressed="true"] { background: transparent; box-shadow: none; }
+.delta-card { border: 0; border-radius: 0; background: transparent; margin-top: 9px; padding: 13px 0; }
+.delta-grid div { background: transparent; border-left: 1px solid #d7e3d8; border-radius: 0; padding: 5px 10px; }
+.route-lab { padding: 20px; margin-top: 12px; border-radius: 16px; background: #18392b; color: #f2f7ed; }
+.route-header { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; }
+.route-header h2 { margin-top: 3px; font-size: clamp(23px,3vw,36px); line-height: 1; letter-spacing: -.05em; }
+.route-kicker { color: #bdd2bf; font-size: 12px; font-weight: 650; }
+.route-kicker .rune { margin-right: 4px; }
+.route-metrics { display: grid; grid-template-columns: 1fr 1fr; margin-top: 17px; gap: 8px; }
+.route-metrics div { border-radius: 10px; padding: 11px 12px; background: #224736; }
+.route-metrics span, .route-metrics small { display: block; color: #cbe0cc; font-size: 12px; line-height: 1.3; }
+.route-metrics strong { display: block; color: #e5f5c9; margin: 4px 0; font-size: 25px; letter-spacing: -.04em; }
+.route-outcome { margin: 13px 0 11px; color: #e5f5c9; font-size: 13px; line-height: 1.4; }
+.route-controls { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.route-controls h3 { font-size: 15px; letter-spacing: -.02em; }
+.route-play { min-height: 37px; flex: none; border-color: #4a6958; color: #eff7e9; background: #224736; }
+.route-play:hover { background: #325744; }
+#route-steps { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; list-style: none; padding: 0; margin: 10px 0; }
+.route-step { width: 100%; min-height: 53px; color: #d8e8da; background: #224736; border: 1px solid #3b624b; border-radius: 8px; padding: 7px 6px; cursor: pointer; font-size: 12px; }
+.route-step[aria-current="step"] { background: #dff0b4; color: #1b3c2a; border-color: #dbedaa; font-weight: 740; }
+.route-step .step-time { display: block; margin-top: 3px; font-size: 10px; }
+.stop-info { min-height: 18px; color: #edf6e4; font-size: 12px; }
+.route-note { margin-top: 11px; color: #aec5b1; font-size: 11px; line-height: 1.45; }
+.family { padding-top: 30px; }
+.family h1 { margin-top: 9px; }
+.pickup { background: #e9f2d6; border-radius: 15px; border: 1px solid #dce8c9; padding: 16px 14px; min-height: 132px; }
+.pickup h2 { font-size: 29px; margin-block: 7px 6px; }
+.pickup-art { right: -16px; top: -17px; width: 149px; height: 149px; background: #e2edcf; border: 1px dashed #b2c8a0; box-shadow: inset 0 0 0 23px #eaf2db; }
+.pickup-art .rune { width: 54px; height: 54px; color: #3b7050; }
+.pickup strong { color: #214c36; }
+.food-list, .needs-card { border-radius: 12px; }
+.food-row { grid-template-columns: minmax(0, 1fr) auto; min-height: 55px; padding-inline: 13px; }
+.food-row strong { font-size: 14px; }
+.food-row small { font-size: 11px; }
+.need .count { font-weight: 630; }
+@media (max-width: 659px) {
+  .top { min-height: 57px; padding-inline: 12px; grid-template-columns: auto auto auto; gap: 6px; }
+  .top .brand { font-size: 13px; }
+  .top-links a { padding: 5px 7px; min-height: 34px; }
+  .top-links { gap: 0; }
+  .workspace { padding-top: 22px; }
+  .metric, .metric:first-child { padding: 9px 10px; }
+  .metric:nth-child(2) { border-right: 0; }
+  .metric:nth-child(-n+2) { border-bottom: 1px solid #e1e7df; }
+  .route-lab { padding: 13px; }
+  .route-header { flex-wrap: wrap; gap: 9px; }
+  #route-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .route-play { font-size: 11px; padding: 5px; }
+  .pickup h2 { font-size: 27px; }
+  .pickup-art { right: -37px; }
+  .pickup-art .rune { margin-right: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .segmented::before { transition: none; }
+}
+
+:root {
+  --paper: #f7f6f2;
+  --ink: #17251b;
+  --muted: #4b5a4d;
+  --line: #dce3d9;
+  --pine: #0f5a05;
+  --graph-ink: #276523;
+  --selection: #eaf3e5;
+  --amber: #81430d;
+  --amber-bg: #fff0de;
+  --radius: 20px;
+}
+body { font-size: 16px; line-height: 1.45; }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline-color: #2e6b2b; }
+.top { min-height: 76px; padding-inline: max(24px, calc((100vw - 1246px) / 2)); background: white; color: var(--ink); }
+.top .brand { font-size: 21px; color: var(--ink); }
+.brand-mark { background: #eaf3e3; }
+.top-links { background: #f1f2ee; }
+.top-links a { color: #445447; min-height: 42px; padding: 7px 18px; font-size: 15px; }
+.top-links a[aria-current="page"] { color: #17251b; box-shadow: 0 1px 4px #20312023; }
+.contest { display: flex; align-items: center; justify-self: end; gap: 12px; font-size: 13px; font-weight: 640; }
+.contest img { display: block; width: 54px; height: auto; }
+.overview { max-width: 1314px; margin: 0 auto; padding: 38px 34px 64px; }
+.intro { display: grid; grid-template-columns: 1fr .91fr; align-items: center; gap: clamp(32px, 6vw, 86px); padding: 46px clamp(24px,4vw,60px); border: 1px solid #eadfce; border-radius: 28px; background: #fff6ea; }
+.intro h1 { max-width: 720px; font-size: clamp(36px,5vw,68px); letter-spacing: -.045em; line-height: 1.04; text-wrap: balance; }
+.intro p { font-size: clamp(16px,1.6vw,19px); color: #4b5a4d; max-width: 45ch; margin-top: 19px; }
+.intro .action { margin-top: 26px; min-height: 48px; padding-inline: 18px; }
+.intro-example { border: 1px solid #e5dbce; border-radius: 20px; padding: 22px; background: white; }
+.intro-example h2 { font-size: 17px; }
+.intro-equation { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: 9px; margin-top: 18px; }
+.intro-amount { min-width: 0; min-height: 102px; padding: 12px 13px; border-radius: 12px; background: var(--selection); }
+.intro-amount:nth-child(3) { background: #eaf5e5; }
+.intro-amount b { display: block; font-size: clamp(26px,3.7vw,49px); line-height: 1.05; letter-spacing: -.055em; }
+.intro-amount span { display: block; margin-top: 5px; font-size: 14px; font-weight: 630; }
+.intro-plus { font-size: 23px; color: var(--muted); }
+.intro-total { display: flex; align-items: baseline; gap: 7px; margin-top: 14px; padding-top: 13px; border-top: 1px solid var(--line); color: var(--ink); font-size: 15px; }
+.intro-total b { font-size: 22px; letter-spacing: -.045em; }
+.explain, .impact { margin-top: 48px; }
+.overview h2, .delta-card h2 { letter-spacing: -.045em; line-height: 1.12; }
+.explain > h2, .impact > h2 { margin-bottom: 16px; font-size: clamp(27px,3.2vw,40px); }
+.flow { padding: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: white; }
+.flow-options { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 9px; }
+.flow-step { display: flex; align-items: center; justify-content: center; gap: 9px; position: relative; min-height: 59px; padding: 8px; border: 1px solid #dce3d9; border-radius: 11px; background: #f8f9f6; color: var(--ink); font-weight: 690; cursor: pointer; transition: background-color .2s, border-color .2s; }
+.flow-step:hover { border-color: #82a376; }
+.flow-step[aria-pressed="true"] { background: var(--selection); color: #164c18; border-color: #82a376; }
+.flow-step .rune { width: 21px; height: 21px; }
+.flow-progress { height: 3px; margin: 9px 2px 3px; border-radius: 5px; background: #e9eee5; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 9px; }
+.flow-progress i { border-radius: inherit; background: #3a7830; transition: transform .28s ease; }
+.flow[data-step="fund"] .flow-progress i { transform: translateX(calc(100% + 9px)); }
+.flow[data-step="family"] .flow-progress i { transform: translateX(calc(200% + 18px)); }
+.flow-detail { min-height: 124px; padding: 17px 9px 9px; }
+.flow-detail h3 { font-size: clamp(19px,2.4vw,27px); line-height: 1.2; letter-spacing: -.035em; }
+.flow-detail p, .impact-note p { margin-top: 6px; color: var(--muted); max-width: 68ch; }
+.impact-layout { display: grid; grid-template-columns: 1.17fr .83fr; gap: 13px; }
+.impact-chart, .impact-note { padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: white; }
+.impact-note { display: flex; flex-direction: column; justify-content: center; background: var(--selection); border-color: #dce3d9; }
+.impact-chart h3, .impact-note h3 { font-size: clamp(19px,2.4vw,26px); letter-spacing: -.045em; line-height: 1.15; }
+.impact-chart .period { margin-top: 14px; }
+.chart-rows { display: grid; gap: 11px; margin-top: 16px; }
+.chart-row { display: grid; grid-template-columns: minmax(70px,auto) minmax(0,1fr) minmax(46px,auto); gap: 10px; align-items: center; font-size: 14px; }
+.chart-row b { white-space: nowrap; text-align: right; }
+.chart-track { min-width: 0; height: 9px; display: block; border-radius: 7px; background: #f2eae2; overflow: hidden; }
+.chart-fill { height: 100%; display: block; border-radius: inherit; background: #b2580a; transform: scaleX(var(--portion)); transform-origin: left; transition: transform .36s cubic-bezier(.2,.75,.2,1); }
+.chart-scale { margin-top: 9px; color: var(--muted); font-size: 13px; }
+.impact-result { margin-block: 13px; font-size: clamp(30px,4vw,51px); line-height: 1; letter-spacing: -.06em; font-weight: 760; color: #164c18; }
+.impact-note .action { align-self: flex-start; margin-top: 18px; }
+.workspace { max-width: 1314px; }
+.heading h1 { letter-spacing: -.045em; }
+.kicker, .family-top .kicker, .status, .metric small { font-size: 13px; }
+.kicker { color: var(--muted); letter-spacing: 0; }
+.status.approved { color: #19520d; background: #eaf5e5; }
+.action { min-height: 45px; font-size: 15px; }
+.action:hover { background: #eff4ed; }
+.action.primary:hover { background: #164a11; }
+.metrics { background: white; border-color: var(--line); }
+.metric, .metric:first-child { padding: 17px 18px; border-color: var(--line); }
+.metric .caption { color: var(--muted); font-size: 14px; }
+.metric:first-child b { color: var(--graph-ink); }
+.metric:last-child b { color: var(--amber); }
+.metric small.caution { color: var(--amber); }
+.notice { margin-bottom: 18px; padding: 11px 14px; border-radius: 10px; background: var(--amber-bg); color: #603b20; font-size: 15px; }
+.period { background: #f1f2ee; }
+.period button { min-height: 38px; padding-inline: 11px; color: #445447; font-size: 13px; }
+.period button[aria-pressed="true"] { color: #164c18; }
+.count { color: var(--amber); }
+.delta-card { display: block; margin-top: 17px; padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: white; }
+.delta-card h2 { font-size: 25px; }
+.delta-card p { font-size: 14px; }
+.delta-grid { margin-top: 14px; }
+.delta-grid div { font-size: 14px; border-color: var(--line); }
+.delta-grid b { margin-top: 4px; font-size: 19px; }
+.route-lab { margin-top: 17px; background: #19372b; color: white; }
+.route-kicker, .route-metrics span, .route-metrics small, .route-note, .route-step, .stop-info { color: #e4eee3; font-size: 14px; }
+.route-metrics div, .route-play, .route-step { background: #244638; border-color: #52715c; }
+.route-play { color: white; }
+.route-play:hover { background: #365944; }
+.route-metrics strong, .route-outcome { color: #deefcf; }
+.route-outcome { font-size: 16px; }
+.route-step[aria-current="step"] { background: #e5f0df; color: #19372b; border-color: #e5f0df; }
+.route-step .step-time { font-size: 12px; }
+.route-progress { margin: 15px 0 5px; }
+.route-progress figcaption { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 5px; font-size: 14px; color: #e4eee3; }
+.route-progress .chart-track { background: #3b5d4a; }
+.route-progress .chart-fill { background: #a4ce8d; }
+.family { width: min(100%,600px); padding: 34px 20px; }
+.family h1 { font-size: clamp(40px,6vw,57px); letter-spacing: -.045em; }
+.pickup h2 { letter-spacing: -.045em; }
+.pickup { min-height: 171px; padding: 17px; background: var(--selection); border-color: #dce3d9; }
+.pickup-label, .pickup p, .pickup strong { color: #294f36; font-size: 15px; }
+.pickup h2 { color: #19372b; max-width: none; font-size: 31px; }
+.pickup-art { background: #f0f4ed; border-color: #c8d6c5; box-shadow: inset 0 0 0 23px #f6f8f4; }
+.pickup-art .rune { color: #35623e; }
+.section-line span, .food-row small, .family-note, .need .count { font-size: 13px; }
+.food-row { min-height: 66px; }
+.food-row strong, .food-row .qty, .need summary { font-size: 16px; }
+.need summary { min-height: 53px; }
+.need .body { font-size: 15px; }
+#comparison, #route { scroll-margin-top: 91px; }
+@media (max-width: 980px) {
+  .delta-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 760px) {
+  .intro { grid-template-columns: 1fr; gap: 24px; }
+  .intro-amount { min-height: 78px; }
+  .impact-layout { grid-template-columns: 1fr; }
+  .explain, .impact { margin-top: 32px; }
+  .overview { padding: 23px 18px 48px; }
+}
+@media (max-width: 659px) {
+  .top { grid-template-columns: 1fr 1fr; grid-template-areas: "brand partner" "nav nav"; padding: 8px 14px 6px; gap: 4px; }
+  .top .brand { grid-area: brand; font-size: 17px; }
+  .top-links { grid-area: nav; width: 100%; }
+  .top-links a { justify-items: center; flex: 1; min-height: 37px; padding: 4px 9px; }
+  .contest { grid-area: partner; gap: 7px; font-size: 12px; }
+  .contest img { width: 42px; }
+  .intro { padding: 21px 16px; border-radius: 18px; }
+  .intro-example { padding: 14px; border-radius: 14px; }
+  .intro-equation { margin-top: 11px; }
+  .flow, .impact-chart, .impact-note { padding: 13px; }
+  .flow-step { gap: 4px; min-height: 50px; padding-inline: 5px; font-size: 13px; }
+  .flow-step .rune { width: 16px; height: 16px; }
+  .flow-detail { min-height: 157px; padding-inline: 2px; }
+  .metric, .metric:first-child { padding: 12px 10px; }
+  .delta-card { padding: 14px; }
+  .route-play { font-size: 13px; }
+  .family { padding-top: 24px; }
+  .pickup h2 { max-width: 230px; }
+  #comparison, #route { scroll-margin-top: 104px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chart-fill, .flow-progress i, .flow-step { transition: none; }
+}
+/* Warm canvas and white surfaces give the solid green actions room to stand out. */
+:root {
+  --paper: #f7f6f2;
+  --surface: #fff;
+  --ink: #17251b;
+  --muted: #4b5a4d;
+  --line: #dce3d9;
+  --pine: #0f5a05;
+  --selection: #eaf3e5;
+  --graph-fill: #3a7830;
+  --amber: #81430d;
+  --amber-bg: #fff0de;
+}
+.top-links, .period { background: #f1f2ee; }
+.brand-mark, .flow-step[aria-pressed="true"] { background: var(--selection); }
+.flow-step { background: #fff; border-color: var(--line); }
+.flow-step[aria-pressed="true"] { color: #164c18; border-color: #82a376; }
+.flow-progress { background: #e9eee5; }
+.flow-progress i { background: var(--graph-fill); }
+.intro { background: #fffaf2; }
+.intro-amount { background: #f3f3ee; }
+.intro-amount:nth-child(3) { background: var(--selection); }
+.impact-note { background: #fff; border-color: var(--line); }
+.impact-result { color: var(--pine); }
+.pickup { background: #fff; border-left: 4px solid var(--pine); }
+.pickup-label, .pickup p, .pickup strong { color: var(--ink); }
+.pickup-art { background: #f0f4ed; border-color: #c8d6c5; box-shadow: inset 0 0 0 23px #f6f8f4; }
+.family .section-line span { color: var(--muted); }
+
+.distribution { padding: 21px; border-radius: 16px; }
+.distribution-header { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.distribution-header h2 { font-size: clamp(23px,2.7vw,31px); line-height: 1.12; letter-spacing: -.035em; }
+.distribution-header p { margin-top: 5px; color: var(--muted); font-size: 15px; }
+.distribution-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; justify-content: space-between; margin: 15px 0 12px; }
+.distribution-toolbar span { color: var(--muted); font-size: 14px; }
+.distribution-group { display: flex; gap: 14px; }
+.distribution-group button { cursor: pointer; color: var(--muted); font-size: 15px; border: 0; border-bottom: 2px solid transparent; padding: 7px 3px; min-height: 42px; background: transparent; }
+.distribution-group button[aria-pressed="true"] { border-color: var(--pine); color: var(--pine); font-weight: 700; }
+.distribution-group button:hover { color: var(--pine); }
+.distribution-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); align-items: start; gap: 12px; }
+.distribution-card { min-width: 0; border: 1px solid var(--line); border-radius: 12px; padding: 15px 16px; }
+.distribution-card-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 6px 14px; margin-bottom: 12px; }
+.distribution-card h3 { font-size: 21px; letter-spacing: -.025em; line-height: 1.22; }
+.distribution-total { text-align: right; white-space: nowrap; }
+.distribution-total b { display: block; color: var(--pine); font-size: 22px; line-height: 1.15; letter-spacing: -.025em; }
+.distribution-total span { display: block; color: var(--muted); font-size: 13px; }
+.distribution-rows { display: grid; gap: 9px; padding: 4px 0 7px; }
+.distribution-row { display: grid; grid-template-columns: minmax(83px,auto) minmax(30px,1fr) minmax(47px,auto); gap: 10px; align-items: center; font-size: 15px; }
+.distribution-row b, .distribution-details-list b { text-align: right; white-space: nowrap; }
+.distribution-row .chart-track { height: 8px; background: #e9ede6; }
+.distribution-row .chart-fill { background: var(--graph-fill); }
+.distribution-details { margin-top: 6px; border-top: 1px solid var(--line); }
+.distribution-details summary { cursor: pointer; list-style: none; display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; column-gap: 10px; min-height: 44px; }
+.distribution-details summary::-webkit-details-marker { display: none; }
+.distribution-details .rune { margin-left: 4px; transition: transform .2s; }
+.distribution-details[open] .rune { transform: rotate(180deg); }
+.distribution-details-totals { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 13px; font-size: 14px; }
+.distribution-details .shortage { color: var(--amber); }
+.distribution-details-toggle { display: inline-flex; align-items: center; font-size: 14px; font-weight: 650; color: var(--pine); }
+.distribution-details-list { display: grid; gap: 6px; padding: 8px 0 1px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.distribution-details-list li { display: flex; justify-content: space-between; gap: 8px; }
+@media (max-width: 659px) {
+  .distribution { padding: 13px; }
+  .distribution-toolbar span { font-size: 13px; }
+  .distribution-group { gap: 8px; }
+  .distribution-group button { font-size: 14px; }
+  .distribution-card { padding: 13px; }
+  .distribution-row { gap: 8px; }
+  .distribution-details-totals { gap: 5px 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .distribution-details .rune { transition: none; }
+}
+.intro { padding: 0; gap: 0; overflow: hidden; grid-template-columns: 1fr .93fr; }
+.shell { background-image: radial-gradient(ellipse at 97% 2%, #ebf0e6, transparent 42rem); }
+.intro-copy { padding: clamp(26px,4vw,60px); }
+.intro h1 { font-size: clamp(36px,4.3vw,61px); }
+.intro-media { position: relative; align-self: stretch; display: flex; min-height: 445px; align-items: flex-end; padding: 20px; isolation: isolate; }
+.intro-media img { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 51% 42%; }
+.intro-example { width: 100%; padding: 0; overflow: hidden; border: 1px solid #deddd0; border-radius: 15px; box-shadow: 0 8px 27px #19251528; }
+.intro-example h2 { padding: 13px 15px; font-size: 16px; }
+.intro-equation { grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); gap: 7px; margin: 0; padding: 0 15px 11px; }
+.intro-amount, .intro-amount:nth-child(3) { min-height: 0; display: flex; align-items: baseline; gap: 6px; padding: 7px 9px; background: #f3f5f0; }
+.intro-amount b { font-size: 28px; color: var(--pine); }
+.intro-amount span { margin: 0; font-size: 13px; }
+.intro-total { margin: 0; padding: 10px 15px; border-color: var(--line); }
+.intro-total b { font-size: 20px; }
+.flow-options { gap: 8px; }
+.explain .flow { border-color: #dbe4d8; box-shadow: 0 1px 2px #2639260a; }
+.workspace .metric:first-child { background: #edf3e9; }
+.workspace .metric:last-child { background: #fffbf5; }
+.network-reading { display: flex; align-items: flex-start; gap: 9px; margin: 0 0 13px; max-width: 69ch; color: var(--muted); font-size: 15px; line-height: 1.4; }
+.network-reading .rune { margin-top: 2px; color: var(--pine); }
+.network-card { align-self: stretch; padding: 14px; border-color: #d8e2d5; border-radius: 13px; }
+.network-headers { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 8px; color: var(--muted); font-size: 13px; font-weight: 680; }
+.network-plot { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(34px,7vw,125px); padding: 9px; border: 1px solid #e0e7df; border-radius: 10px; background-color: #f4f7f2; background-image: radial-gradient(#d7e2d4 1px, transparent 1px); background-size: 13px 13px; }
+.network-lines { z-index: -1; position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.network-sources { display: grid; gap: 10px; margin: 0; padding: 0; }
+.network-source, .network-destination { min-width: 0; background: #fff; border: 1px solid #cbd9c8; border-radius: 8px; padding: 8px 10px; overflow-wrap: anywhere; }
+.network-source { display: flex; gap: 3px 8px; flex-wrap: wrap; align-items: baseline; justify-content: space-between; min-height: 41px; color: var(--ink); font-size: 14px; font-weight: 650; }
+.network-source b { font-size: 14px; color: var(--pine); white-space: nowrap; }
+.network-destination { justify-self: stretch; border-color: #869f7f; }
+.network-destination h3 { font-size: 19px; }
+.network-destination .distribution-total { text-align: left; margin-top: 2px; }
+.network-destination .distribution-total b { font-size: 20px; }
+.network-destination .distribution-total span { white-space: normal; font-size: 13px; }
+.network-card .distribution-details { margin-top: 10px; }
+.network-card .distribution-details summary { padding-inline: 1px; }
+.network-card .distribution-details[open] { margin-bottom: 2px; }
+.route-progress .chart-track { border: 1px solid #829e7d; }
+@media (max-width: 900px) {
+  .intro-media { min-height: 412px; padding: 13px; }
+  .intro-amount { flex-wrap: wrap; }
+}
+@media (max-width: 760px) {
+  .intro { grid-template-columns: 1fr; }
+  .shell { background-image: radial-gradient(ellipse at 97% 2%, #ebf0e6, transparent 42rem); }
+.intro-copy { padding: 24px 19px; }
+  .intro-media { min-height: 325px; }
+  .intro-media img { object-position: 50% 33%; }
+}
+@media (max-width: 659px) {
+  .distribution-group { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,.84fr) minmax(0,1.12fr); width: 100%; gap: 3px 7px; }
+  .distribution-group button { padding-inline: 1px; font-size: 13px; }
+  .distribution-toolbar { margin-top: 12px; }
+  .network-card { padding: 11px; }
+  .network-plot { gap: 43px; padding: 7px; }
+  .network-source, .network-destination { padding: 6px 7px; }
+  .network-source { flex-direction: column; line-height: 1.23; }
+  .network-destination h3 { font-size: 16px; }
+  .network-destination .distribution-total b { font-size: 18px; }
+  .network-destination .distribution-total span { font-size: 12px; }
+  .network-reading { font-size: 14px; }
+}
+:root {
+  --paper: #eee8d8;
+  --surface: #f8f3e6;
+  --panel-green: #eaeee1;
+  --panel-green-deep: #e0e8d8;
+  --panel-edge: #d0d4c4;
+  --line: #cdd2c2;
+  --pine: #0f5a05;
+  --forest: #19372b;
+  --ink: #17251b;
+  --muted: #4b5a4d;
+}
+body, .shell { background: var(--paper); }
+main {
+  position: relative;
+  isolation: isolate;
+  min-height: calc(100vh - 76px);
+  background:
+    radial-gradient(ellipse 850px 590px at 98% 5%, #dbe6d1 0%, transparent 100%),
+    radial-gradient(ellipse 640px 490px at 1% 63%, #f5ecda 0%, transparent 100%),
+    var(--paper);
+}
+main::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background:
+    repeating-radial-gradient(ellipse 70px 47px at 93% 22%, transparent 0 20px, #5d764e29 21px 22px, transparent 23px 31px),
+    radial-gradient(#5b654c18 .65px, transparent .8px) 0 0 / 5px 5px;
+  mask-image: radial-gradient(ellipse 510px 420px at calc(100% - 14px) 200px, #000 47%, transparent 100%);
+}
+main::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-radial-gradient(ellipse 88px 60px at 2% 77%, transparent 0 22px, #987c5830 23px 24px, transparent 25px 33px);
+  mask-image: radial-gradient(ellipse 410px 310px at 0 78%, #000 40%, transparent 100%);
+}
+
+.top {
+  background: var(--forest);
+  color: #edf3e8;
+  border-bottom-color: #355448;
+}
+.top .brand { color: #f8f3e6; }
+.top .brand-mark { background: #dce8d1; }
+.top .contest { color: #edf3e8; }
+.contest img {
+  box-sizing: content-box;
+  padding: 5px 8px;
+  border-radius: 8px;
+  background: #f8f3e6;
+}
+.top-links {
+  background: #254639;
+  border: 1px solid #476556;
+}
+.top-links a { color: #e6efe3; }
+.top-links a[aria-current="page"] {
+  background: #e4ebd9;
+  color: var(--ink);
+  box-shadow: none;
+}
+.top a:focus-visible { outline-color: #d0ecc0; }
+
+.intro { background: #f3ecda; border-color: #d7cbb5; }
+.intro-example { background: var(--surface); border-color: #dcd2be; }
+.intro-amount { background: #eee7d7; }
+.intro-amount:nth-child(3) { background: #e1ead9; }
+.explain .flow { background: #e9eddf; border-color: var(--panel-edge); }
+.flow-step { background: #f3f1e5; border-color: var(--panel-edge); }
+.flow-step[aria-pressed="true"] { background: #dbe8d2; border-color: #7c9c70; }
+.flow-progress { background: #d1dbc9; }
+.impact-chart { background: var(--surface); border-color: var(--panel-edge); }
+.impact-note { background: var(--panel-green); border-color: var(--panel-edge); }
+.impact-chart .chart-track { background: #eadecc; }
+.impact-note .action { background: #f6f2e7; }
+.impact-note .action:hover { background: #e2ead9; }
+
+.metrics { background: var(--surface); border-color: var(--panel-edge); }
+.workspace .metric:first-child { background: #e5eddb; }
+.workspace .metric:last-child { background: #f9eedc; }
+.notice { background: #f7ead4; border: 1px solid #e4d1af; }
+.distribution { background: var(--panel-green); border-color: #bdc9b5; }
+.distribution-card { background: var(--surface); border-color: #cbd0bd; }
+.distribution-row .chart-track { background: #e3e8dc; }
+.network-plot {
+  background-color: #e5eadc;
+  background-image: radial-gradient(#bac9b3 1px, transparent 1px);
+  border-color: #c7d1c1;
+}
+.network-source { background: #f9f2df; border-color: #c8cbb6; }
+.network-destination { background: #eef3e3; border-color: #8ca082; }
+.delta-card { background: var(--surface); border-color: var(--panel-edge); }
+.period { background: #dde4d6; }
+.segmented::before { background: #f8f3e6; }
+.route-lab .period { background: #315344; }
+.route-lab .period button { color: #e1edde; }
+.route-lab .period button[aria-pressed="true"] { color: #183c21; }
+.route-lab .segmented::before { background: #e0ead7; }
+.action:not(.primary):not(.route-play):hover { background: #e6eddd; }
+.dialog { background: var(--surface); border-color: var(--panel-edge); }
+
+.pickup { background: #e8eedf; border-top-color: #c7d3bf; border-right-color: #c7d3bf; border-bottom-color: #c7d3bf; }
+.pickup-art { background: #dce7d6; border-color: #b5c7ac; box-shadow: inset 0 0 0 23px #e2ebda; }
+.food-list, .needs-card { background: var(--surface); border-color: var(--panel-edge); }
+.food-row, .need { border-bottom-color: #dedccd; }
+.need .count { background: #f3e5d2; }
+@media (max-width: 659px) {
+  main::before { mask-image: radial-gradient(ellipse 240px 310px at 100% 120px, #000 34%, transparent 100%); }
+  .contest img { padding: 4px 6px; width: 34px; }
+  .top-links { padding: 2px; }
+}
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .top {
+    --header-blur: 15px;
+    background-color: rgb(25 55 43 / 82%);
+    background-image: linear-gradient(180deg, rgb(232 247 221 / 9%), rgb(11 31 22 / 6%));
+    -webkit-backdrop-filter: blur(var(--header-blur)) saturate(112%);
+    backdrop-filter: blur(var(--header-blur)) saturate(112%);
+    border-bottom-color: rgb(225 242 219 / 23%);
+    box-shadow: 0 5px 18px rgb(24 49 36 / 13%);
+  }
+  .top-links {
+    background-color: rgb(231 246 226 / 10%);
+    border-color: rgb(225 242 219 / 20%);
+  }
+  @media (max-width: 659px) {
+    .top { --header-blur: 11px; }
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .top {
+    background: var(--forest);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    border-bottom-color: #355448;
+    box-shadow: none;
+  }
+  .top-links {
+    background: #254639;
+    border-color: #476556;
+  }
+}
+
+@media (forced-colors: active) {
+  .top {
+    background: Canvas;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    border-bottom-color: CanvasText;
+    box-shadow: none;
+  }
+}
+</style>
+</head>
+<body>
+<!-- Runeicons outline assets: Apache-2.0. See Runeicons-LICENSE.txt alongside this file. -->
+<svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><symbol id="rune-map-pin" viewBox="0 0 24 24" fill="none"><path d="M20 10C20 14.993 14.461 20.193 12.601 21.799C12.4277 21.9293 12.2168 21.9998 12 21.9998C11.7832 21.9998 11.5723 21.9293 11.399 21.799C9.539 20.193 4 14.993 4 10C4 7.87827 4.84285 5.84344 6.34315 4.34315C7.84344 2.84285 9.87827 2 12 2C14.1217 2 16.1566 2.84285 17.6569 4.34315C19.1571 5.84344 20 7.87827 20 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol><symbol id="rune-package" viewBox="0 0 24 24" fill="none"><path d="M12 22V12M12 12L3.29004 7M12 12L20.71 7M7.5 4.27002L16.5 9.42002M11 21.7299C11.304 21.9054 11.6489 21.9979 12 21.9979C12.3511 21.9979 12.696 21.9054 13 21.7299L20 17.7299C20.3037 17.5545 20.556 17.3024 20.7315 16.9987C20.9071 16.6951 20.9996 16.3506 21 15.9999V7.9999C20.9996 7.64918 20.9071 7.30471 20.7315 7.00106C20.556 6.69742 20.3037 6.44526 20 6.2699L13 2.2699C12.696 2.09437 12.3511 2.00195 12 2.00195C11.6489 2.00195 11.304 2.09437 11 2.2699L4 6.2699C3.69626 6.44526 3.44398 6.69742 3.26846 7.00106C3.09294 7.30471 3.00036 7.64918 3 7.9999V15.9999C3.00036 16.3506 3.09294 16.6951 3.26846 16.9987C3.44398 17.3024 3.69626 17.5545 4 17.7299L11 21.7299Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol><symbol id="rune-shopping-bag" viewBox="0 0 24 24" fill="none"><path d="M16 10C16 11.0609 15.5786 12.0783 14.8284 12.8284C14.0783 13.5786 13.0609 14 12 14C10.9391 14 9.92172 13.5786 9.17157 12.8284C8.42143 12.0783 8 11.0609 8 10M3.10303 6.03418H20.897M3.4 5.467C3.14036 5.81319 3 6.23426 3 6.667V20C3 20.5304 3.21071 21.0391 3.58579 21.4142C3.96086 21.7893 4.46957 22 5 22H19C19.5304 22 20.0391 21.7893 20.4142 21.4142C20.7893 21.0391 21 20.5304 21 20V6.667C21 6.23426 20.8596 5.81319 20.6 5.467L18.6 2.8C18.4137 2.55161 18.1721 2.35 17.8944 2.21115C17.6167 2.07229 17.3105 2 17 2H7C6.68951 2 6.38328 2.07229 6.10557 2.21115C5.82786 2.35 5.58629 2.55161 5.4 2.8L3.4 5.467Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol><symbol id="rune-truck" viewBox="0 0 24 24" fill="none"><path d="M14 18V6C14 5.46957 13.7893 4.96086 13.4142 4.58579C13.0391 4.21071 12.5304 4 12 4H4C3.46957 4 2.96086 4.21071 2.58579 4.58579C2.21071 4.96086 2 5.46957 2 6V17C2 17.2652 2.10536 17.5196 2.29289 17.7071C2.48043 17.8946 2.73478 18 3 18H5M5 18C5 19.1046 5.89543 20 7 20C8.10457 20 9 19.1046 9 18M5 18C5 16.8954 5.89543 16 7 16C8.10457 16 9 16.8954 9 18M15 18H9M15 18C15 19.1046 15.8954 20 17 20C18.1046 20 19 19.1046 19 18M15 18C15 16.8954 15.8954 16 17 16C18.1046 16 19 16.8954 19 18M19 18H21C21.2652 18 21.5196 17.8946 21.7071 17.7071C21.8946 17.5196 22 17.2652 22 17V13.35C21.9996 13.1231 21.922 12.903 21.78 12.726L18.3 8.376C18.2065 8.25888 18.0878 8.16428 17.9528 8.0992C17.8178 8.03412 17.6699 8.00021 17.52 8H14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol><symbol id="rune-wallet" viewBox="0 0 24 24" fill="none"><path d="M21 16V20C21 20.2652 20.8946 20.5196 20.7071 20.7071C20.5196 20.8946 20.2652 21 20 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H18C18.2652 3 18.5196 3.10536 18.7071 3.29289C18.8946 3.48043 19 3.73478 19 4V7M3 5C3 5.53043 3.21071 6.03914 3.58579 6.41421C3.96086 6.78929 4.46957 7 5 7H20C20.2652 7 20.5196 7.10536 20.7071 7.29289C20.8946 7.48043 21 7.73478 21 8V12M21 12H18C17.4696 12 16.9609 12.2107 16.5858 12.5858C16.2107 12.9609 16 13.4696 16 14C16 14.5304 16.2107 15.0391 16.5858 15.4142C16.9609 15.7893 17.4696 16 18 16H21M21 12C21.2652 12 21.5196 12.1054 21.7071 12.2929C21.8946 12.4804 22 12.7348 22 13V15C22 15.2652 21.8946 15.5196 21.7071 15.7071C21.5196 15.8946 21.2652 16 21 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol><symbol id="rune-clock" viewBox="0 0 24 24" fill="none"><path d="M12 6V12L16 14M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol><symbol id="rune-users" viewBox="0 0 24 24" fill="none"><path d="M16 21V19C16 17.9391 15.5786 16.9217 14.8284 16.1716C14.0783 15.4214 13.0609 15 12 15H6C4.93913 15 3.92172 15.4214 3.17157 16.1716C2.42143 16.9217 2 17.9391 2 19V21M16 3.12793C16.8578 3.3503 17.6174 3.85119 18.1597 4.55199C18.702 5.25279 18.9962 6.11382 18.9962 6.99993C18.9962 7.88604 18.702 8.74707 18.1597 9.44787C17.6174 10.1487 16.8578 10.6496 16 10.8719M22 20.9999V18.9999C21.9993 18.1136 21.7044 17.2527 21.1614 16.5522C20.6184 15.8517 19.8581 15.3515 19 15.1299M13 7C13 9.20914 11.2091 11 9 11C6.79086 11 5 9.20914 5 7C5 4.79086 6.79086 3 9 3C11.2091 3 13 4.79086 13 7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol><symbol id="rune-chevron-down" viewBox="0 0 24 24" fill="none"><path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol></svg>
+<div class="shell">
+  <div class="content">
+    <header class="top">
+      <a class="brand mobile-only" href="#about"><span class="brand-mark" aria-hidden="true"><i></i></span><span>FoodImpact AI</span></a>
+      <nav class="top-links mobile-only" aria-label="Разделы проекта"><a href="#about" data-view-link="about">О проекте</a><a href="#fund" data-view-link="fund">Фонд</a><a href="#family" data-view-link="family">Семья</a></nav>
+      <!-- Официальный логотип из https://mediahub.x5.ru/brandbook -->
+      <div class="contest"><span>Демо для конкурса</span><img alt="X5" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzEzIiBoZWlnaHQ9IjIxMSIgdmlld0JveD0iMCAwIDMxMyAyMTEiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0xOTYuOSAyMDguMDgxTDE3My42NzkgMTY5LjVMMTUwLjk1MyAyMDguMDgxSDEyMy43MzlMMTU4LjcgMTQ5Ljk3MkwxMjMuMDU5IDk2LjAxOTVIMTUxLjVMMTc0LjMxOCAxMzIuMDQzTDE5Ni4wOTUgOTYuMDE5NUgyMjMuMzA4TDE4OC4yNTUgMTUxLjczNkwyMjQuMjY4IDIwOC4wODFIMTk2LjlaIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMzEyLjczNiAxNjkuOTk2QzMxMi43MzYgMTk0LjY1MSAyOTQuNzc2IDIxMC4wMjIgMjcwLjQ0IDIxMC4wMjJDMjQ4Ljk4MyAyMTAuMDIyIDIzMC4zMjMgMTk4LjE3OSAyMjguNTU5IDE3Mi40SDI1MS43NjlDMjUzLjM2OCAxODMuNjAzIDI2MC42NzEgMTg4LjQxIDI3MC40NCAxODguNDFDMjgyLjYwMyAxODguNDEgMjg5LjUyNiAxODAuMjQgMjg5LjUyNiAxNjkuNjc2QzI4OS41MjYgMTU5LjExMyAyODEuNzk4IDE1MC4yMDYgMjcwLjQ0IDE1MC4yMDZDMjYyLjkyOCAxNTAuMjA2IDI1Ni4zNiAxNTIuNDk3IDI1MS40MjkgMTYxLjAzMkgyMjkuMjM5TDIzNi45MDQgOTYuMDMxMkgzMDkuODc5TDMwNy40NDQgMTE3LjgwOEgyNTUuMjM2TDI1My4xNjIgMTM5LjMxN0MyNTMuMTYyIDEzOS4zMTcgMjU4LjY1IDEzMi44NTkgMjc1LjI1OSAxMzIuODU5QzI5NS4yODIgMTMyLjg1OSAzMTIuNzI2IDE0Ni4zMDEgMzEyLjcyNiAxNjkuOTk2IiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMjMxLjMwMyA4Mi4wNzMzQzIxOC45NDUgMzMuODY3MSAxNzkuNzEzIDAgOTguMzAwMiAwSDBMMTMuMzM4NSA5MC4yMjI4QzIzLjM3NTggMTcxLjYzNiA1NC41MDkyIDE5Ny44MjggMTA5LjYxNyAyMDcuNDczQzEwOS44NzUgMjA3LjUxNSAxMTEuNjE4IDIwNy43NjIgMTExLjYzOSAyMDUuNzJDMTExLjYzOSAyMDQuOTg3IDExMS4xODUgMjA0LjM0OCAxMTAuNTQ1IDIwNC4wNzlDNzMuMzA0OCAxODguMzk5IDY5LjA1NDYgMTM2Ljk3NCA2MS4wOTA3IDg1LjM2NEw1NC45MzIyIDQ0LjIzNDZIMTExLjA0QzE2Mi43NzUgNDQuMjM0NiAyMDIuNzE4IDQzLjQxOTYgMjI4LjAwMiA4My4zNTI0QzIyOC4zNzMgODMuOTA5NSAyMjguOTYxIDg0LjMzMjUgMjI5LjY2MyA4NC4zMzI1QzIzMC42NDMgODQuMzMyNSAyMzEuMzY1IDgzLjUzODEgMjMxLjM2NSA4Mi41NTgxQzIzMS4zNjUgODIuMzgyNyAyMzEuMzQ0IDgyLjIxNzcgMjMxLjI5MyA4Mi4wNjMiIGZpbGw9IiM1RkFGMkQiLz4KPC9zdmc+Cg=="></div>
+    </header>
+    <main>
+      <section id="about" class="overview" aria-labelledby="about-title">
+        <div class="intro">
+          <div class="intro-copy">
+            <h1 id="about-title">Как продукты из магазинов доходят до семей</h1>
+            <p>FoodImpact AI помогает фонду распределять продукты по пунктам выдачи, планировать закупки и сообщать семьям, что они получат.</p>
+            <a class="action primary" href="#fund">Открыть кабинет фонда</a>
+          </div>
+          <div class="intro-media">
+            <img src="hero.webp" alt="" width="1200" height="800" fetchpriority="high">
+            <section class="intro-example" aria-labelledby="example-title">
+            <h2 id="example-title">Помощь в демосценарии</h2>
+            <div class="intro-equation">
+              <div class="intro-amount"><b id="about-stock">14</b><span>из магазинов</span></div>
+              <div class="intro-plus" aria-hidden="true">+</div>
+              <div class="intro-amount"><b id="about-bought">8</b><span>закупит фонд</span></div>
+            </div>
+              <div class="intro-total"><b id="about-total">22 упаковки</b><span>для 4 семей</span></div>
+            </section>
+          </div>
+        </div>
+        <section class="explain" aria-labelledby="explain-title">
+          <h2 id="explain-title">Как работает</h2>
+          <div class="flow" id="flow" data-step="store">
+            <div class="flow-options" role="group" aria-label="Этапы передачи продуктов">
+              <button class="flow-step" type="button" data-flow="store" aria-pressed="true"><svg class="rune" aria-hidden="true"><use href="#rune-shopping-bag"/></svg>Магазин</button>
+              <button class="flow-step" type="button" data-flow="fund" aria-pressed="false"><svg class="rune" aria-hidden="true"><use href="#rune-truck"/></svg>Фонд</button>
+              <button class="flow-step" type="button" data-flow="family" aria-pressed="false"><svg class="rune" aria-hidden="true"><use href="#rune-users"/></svg>Семья</button>
+            </div>
+            <div class="flow-progress" aria-hidden="true"><i></i></div>
+            <div class="flow-detail" aria-live="polite">
+              <h3 id="flow-title">Магазин подтверждает партию</h3>
+              <p id="flow-description">Прогноз продаж подсказывает, сколько упаковок может остаться. Сотрудник проверяет пригодность продуктов и подтверждает количество к передаче.</p>
+            </div>
+          </div>
+        </section>
+        <section class="impact" aria-labelledby="impact-title">
+          <h2 id="impact-title">Чему помогает</h2>
+          <div class="impact-layout">
+            <section class="impact-chart" aria-labelledby="impact-chart-title">
+              <h3 id="impact-chart-title">Увидеть, где не хватает продуктов</h3>
+              <div class="period segmented" data-selected="after" role="group" aria-label="План на графике дефицита">
+                <button type="button" data-overview-plan="before" aria-pressed="false">До пересчёта</button>
+                <button type="button" data-overview-plan="after" aria-pressed="true">После пересчёта</button>
+              </div>
+              <div class="chart-rows" id="overview-deficit" aria-live="polite">
+                <div class="chart-row"><span>Пункт А</span><span class="chart-track" aria-hidden="true"><i class="chart-fill" id="impact-bar-a"></i></span><b class="number" id="impact-value-a"></b></div>
+                <div class="chart-row"><span>Пункт Б</span><span class="chart-track" aria-hidden="true"><i class="chart-fill" id="impact-bar-b"></i></span><b class="number" id="impact-value-b"></b></div>
+              </div>
+              <p class="chart-scale" id="overview-chart-scale">Шкала от 0 до 4 упаковок</p>
+            </section>
+            <section class="impact-note" aria-labelledby="impact-route-title">
+              <h3 id="impact-route-title">Проверить, можно ли объединить рейсы</h3>
+              <div class="impact-result number">60 → 18 км</div>
+              <p>В симуляции один объединённый рейс перевозит те же 14 упаковок. При конфликте временных окон доступны отдельные рейсы.</p>
+              <a class="action" href="#route">Посмотреть рейс</a>
+            </section>
+          </div>
+        </section>
+      </section>
+      <section id="fund" class="workspace" aria-labelledby="fund-title" hidden>
+        <div class="heading">
+          <div><span class="kicker" id="plan-kicker">Городской план №2</span><span class="status" id="plan-status">Черновик</span><h1 id="fund-title">Куда пойдёт помощь</h1></div>
+          <div class="actions"><a class="action" href="#comparison">Сравнить планы</a><button class="action primary" id="approve" type="button">Утвердить план</button></div>
+        </div>
+        <div class="metrics" aria-label="Показатели городского плана">
+          <div class="metric"><span class="caption"><svg class="rune" aria-hidden="true" focusable="false"><use href="#rune-package"/></svg>Из магазинов</span><b class="number" id="kpi-stock">14 уп.</b><small id="kpi-stock-caption">Из подтверждённых партий</small></div>
+          <div class="metric"><span class="caption"><svg class="rune" aria-hidden="true" focusable="false"><use href="#rune-wallet"/></svg>Закупки по плану</span><b class="number" id="kpi-budget">890 ₽</b><small>Из бюджета 900 ₽</small></div>
+          <div class="metric"><span class="caption"><svg class="rune" aria-hidden="true" focusable="false"><use href="#rune-users"/></svg>Семьи с помощью</span><b class="number">4 из 4</b><small>В двух пунктах выдачи</small></div>
+          <div class="metric"><span class="caption"><svg class="rune" aria-hidden="true" focusable="false"><use href="#rune-shopping-bag"/></svg>Осталось закрыть</span><b class="number" id="kpi-missing">7 уп.</b><small class="caution" id="kpi-missing-caption">После пересчёта</small></div>
+        </div>
+        <p class="notice"><span class="notice-icon" aria-hidden="true">!</span><span><strong>Магазин 1 отозвал молоко.</strong> План №1 устарел. В плане №2 фонд закупает часть недостающего.</span></p>
+        <section class="panel distribution" aria-labelledby="distribution-title">
+          <div class="distribution-header">
+            <div>
+              <h2 id="distribution-title">Куда магазины отправят продукты</h2>
+              <p id="distribution-plan">План №2 · после пересчёта</p>
+            </div>
+            <div class="period segmented" role="group" aria-label="План распределения" data-selected="after">
+              <button type="button" data-plan="before" aria-pressed="false">План №1</button>
+              <button type="button" data-plan="after" aria-pressed="true">План №2</button>
+            </div>
+          </div>
+          <div class="distribution-toolbar">
+            <div class="distribution-group" role="group" aria-label="Группировка поставок">
+              <button type="button" data-group="network" aria-pressed="true">Схема потоков</button>
+              <button type="button" data-group="point" aria-pressed="false">По пунктам</button>
+              <button type="button" data-group="store" aria-pressed="false">По магазинам</button>
+            </div>
+            <span id="distribution-scale" hidden>Шкала 0–8 уп.</span>
+          </div>
+          <div id="distribution-network">
+            <p class="network-reading"><svg class="rune" aria-hidden="true"><use href="#rune-package"/></svg><span>Линии идут от магазинов к пунктам выдачи. Чем толще линия, тем больше упаковок.</span></p>
+            <div class="distribution-grid" id="network-cards"></div>
+          </div>
+          <div class="distribution-grid" id="distribution-points" aria-live="polite" hidden></div>
+          <div class="distribution-grid" id="distribution-stores" aria-live="polite" hidden></div>
+        </section>
+        <section class="panel delta-card" id="comparison" aria-labelledby="comparison-title">
+          <div><h2 id="comparison-title">Что изменилось</h2><p>Сравнение городских черновиков №1 и №2</p></div>
+          <div class="delta-grid">
+            <div>Из магазинов<b class="number">18 → 14 уп.</b></div>
+            <div>Закупки фонда<b class="number">860 → 890 ₽</b></div>
+            <div>Дефицит пункта А<b class="number">1 → 4 уп.</b></div>
+            <div>Дефицит пункта Б<b class="number">3 → 3 уп.</b></div>
+          </div>
+        </section>
+
+        <section class="panel route-lab" aria-labelledby="route-title" id="route">
+          <div class="route-header">
+            <div><p class="route-kicker"><svg class="rune" aria-hidden="true" focusable="false"><use href="#rune-truck"/></svg> Логистика · план №2</p><h2 id="route-title">Один рейс или четыре?</h2></div>
+            <div class="period segmented" data-selected="normal" role="group" aria-label="Сценарий рейсов">
+              <button type="button" data-window="normal" aria-pressed="true">Обычные окна</button>
+              <button type="button" data-window="conflict" aria-pressed="false">Конфликт окон</button>
+            </div>
+          </div>
+          <div class="route-metrics" aria-live="polite">
+            <div><span>Четыре отдельных рейса</span><strong>60 км</strong><small id="separate-time">209 мин суммарно</small></div>
+            <div><span>Объединённый рейс</span><strong id="joined-distance">18 км</strong><small id="joined-time">72 мин</small></div>
+          </div>
+          <p class="route-outcome" id="route-outcome" aria-live="polite"><strong>−42 км</strong> для тех же 14 упаковок</p>
+          <div id="route-player">
+            <div class="route-controls"><h3>Остановки объединённого рейса</h3><button class="action route-play" type="button" id="play-route">▶ Воспроизвести</button></div>
+            <figure class="route-progress">
+              <figcaption><span>Время в пути с остановками</span><b class="number" id="route-clock">0 из 72 мин</b></figcaption>
+              <span class="chart-track" aria-hidden="true"><i class="chart-fill" id="route-progress" style="--portion: 0"></i></span>
+            </figure>
+            <ol id="route-steps" aria-label="Остановки рейса"></ol>
+            <p class="stop-info" id="stop-info" aria-live="polite"></p>
+          </div>
+          <p class="route-note">Демосимуляция · условная матрица расстояний · закупки фонда учтены отдельно</p>
+        </section>
+      </section>
+      <section id="family" class="family" aria-labelledby="family-title" hidden>
+        <div class="family-top"><span class="kicker">Демо-семья 1 · план №2</span><span class="status approved">Утверждён</span></div>
+        <h1 id="family-title">Мой набор</h1>
+        <section class="pickup" aria-labelledby="pickup-title">
+          <div class="pickup-art" aria-hidden="true"><svg class="rune" aria-hidden="true" focusable="false"><use href="#rune-map-pin"/></svg></div>
+          <span class="pickup-label"><svg class="rune" aria-hidden="true" focusable="false"><use href="#rune-map-pin"/></svg> Где получить</span><h2 id="pickup-title">Пункт выдачи А</h2><p><svg class="rune" aria-hidden="true" focusable="false"><use href="#rune-clock"/></svg> <strong>6 декабря, 09:00 МСК</strong><br>Передача по плану</p>
+        </section>
+        <section class="family-section" aria-labelledby="items-title">
+          <div class="section-line"><h2 id="items-title">Что в наборе</h2><span>8 упаковок</span></div>
+          <ul class="food-list">
+            <li class="food-row"><div><strong>Хлеб 500 г</strong><small>1 из магазина · 1 закупил фонд</small></div><span class="qty">2 уп.</span></li>
+            <li class="food-row"><div><strong>Молоко 1 л</strong><small>Закупил фонд</small></div><span class="qty">2 уп.</span></li>
+            <li class="food-row"><div><strong>Гречка 800 г</strong><small>Из магазина</small></div><span class="qty">2 уп.</span></li>
+            <li class="food-row"><div><strong>Курица охлаждённая 1 кг</strong><small>Из магазина</small></div><span class="qty">2 уп.</span></li>
+          </ul>
+        </section>
+        <section class="family-section" aria-labelledby="needs-title">
+          <div class="section-line"><h2 id="needs-title">Чего не хватает</h2><span>3 упаковки</span></div>
+          <div class="needs-card">
+            <details class="need" open>
+              <summary>Молочные и аналоги <span class="count">Не хватает 2 уп.</span></summary>
+              <div class="body">В наборе 2 из 4. Остальные позиции не вошли из‑за бюджета фонда.
+                <ul aria-label="Допустимые варианты покупки"><li>Молоко 1 л <b>95 ₽</b></li><li>Овсяный напиток 1 л <b>160 ₽</b></li></ul>
+              </div>
+            </details>
+            <details class="need">
+              <summary>Хлеб <span class="count">Не хватает 1 уп.</span></summary>
+              <div class="body">В наборе 2 из 3. Для ещё одной упаковки не хватило бюджета фонда.
+                <ul aria-label="Допустимые варианты покупки"><li>Хлеб 500 г <b>55 ₽</b></li></ul>
+              </div>
+            </details>
+          </div>
+        </section>
+        <p class="family-note">Пункт выдачи условный. Данные синтетические.</p>
+      </section>
+    </main>
+  </div>
+</div>
+<dialog class="dialog" id="approval-confirm">
+  <form method="dialog">
+    <h2>Утвердить план №2?</h2>
+    <p>В рабочем приложении фонд направит 14 упаковок из магазинов и выделит 890 ₽ на закупки. В этом макете подтверждение работает только на экране.</p>
+    <div class="actions"><button class="action" value="cancel">Назад</button><button class="action primary" value="approve">Утвердить</button></div>
+  </form>
+</dialog>
+<script>
+  const plans = {
+    after: { s1: {a: 4, b: 3}, s2: {a: 4, b: 3}, a: {purchase: 5, missing: 4, deficits: {'Молочные и аналоги': 3, 'Хлеб': 1}}, b: {purchase: 3, missing: 3, deficits: {'Хлеб': 2, 'Белковые продукты': 1}} },
+    before: { s1: {a: 8, b: 3}, s2: {a: 4, b: 3}, a: {purchase: 4, missing: 1, deficits: {'Хлеб': 1}}, b: {purchase: 3, missing: 3, deficits: {'Хлеб': 2, 'Белковые продукты': 1}} }
+  }
+  const labels = {s1: 'Магазин 1', s2: 'Магазин 2', a: 'Пункт А', b: 'Пункт Б'}
+  const connections = [['s1','a'], ['s1','b'], ['s2','a'], ['s2','b']]
+  const get = (id) => document.getElementById(id)
+  let period = 'after'
+  let approved = false
+  const pointKeys = [...new Set(connections.map(([, point]) => point))]
+  const storeKeys = [...new Set(connections.map(([store]) => store))]
+  const maxShipment = Math.max(1, ...Object.values(plans).flatMap(plan =>
+    connections.map(([store, point]) => plan[store][point])
+  ))
+  const shipmentAmount = (value) => value + ' уп.'
+  const shipmentCard = (key, choices, view) => {
+    const network = view === 'network'
+    const isPoint = view !== 'store'
+    const card = document.createElement('article')
+    card.className = network ? 'distribution-card network-card' : 'distribution-card'
+    card.dataset.shipment = key
+    const amountLabel = isPoint ? 'из магазинов' : 'к передаче'
+    const rows = choices.map(other => `<li class="${network ? 'network-source' : 'distribution-row'}" data-shipment-row="${other}">
+      <span>${labels[other]}</span>${network ? '' : '<span class="chart-track" aria-hidden="true"><i class="chart-fill"></i></span>'}<b class="number"></b>
+    </li>`).join('')
+    const pointDetails = `<details class="distribution-details">
+      <summary>
+        <span class="distribution-details-totals"><span>Закупки <b class="number"></b></span><span class="shortage">Дефицит <b class="number"></b></span></span>
+        <span class="distribution-details-toggle">По категориям<svg class="rune" aria-hidden="true"><use href="#rune-chevron-down"/></svg></span>
+      </summary>
+      <ul class="distribution-details-list" aria-label="Дефицит по категориям"></ul>
+    </details>`
+    const total = `<h3>${labels[key]}</h3><div class="distribution-total"><b class="number"></b><span>${amountLabel}</span></div>`
+    const list = `<ul class="${network ? 'network-sources' : 'distribution-rows'}" aria-label="${isPoint ? 'Поставки из магазинов' : 'Поставки в пункты выдачи'}">${rows}</ul>`
+    const content = network
+      ? `<div class="network-headers" aria-hidden="true"><span>Магазины</span><span>Пункт выдачи</span></div>
+        <div class="network-plot"><canvas class="network-lines" aria-hidden="true"></canvas>${list}<header class="network-destination">${total}</header></div>`
+      : `<header class="distribution-card-header">${total}</header>${list}`
+    card.innerHTML = content + (isPoint ? pointDetails : '')
+    return card
+  }
+  get('network-cards').append(...pointKeys.map(key => shipmentCard(key, storeKeys, 'network')))
+  get('distribution-points').append(...pointKeys.map(key => shipmentCard(key, storeKeys, 'point')))
+  get('distribution-stores').append(...storeKeys.map(key => shipmentCard(key, pointKeys, 'store')))
+  const networkPlots = [...document.querySelectorAll('.network-plot')]
+  function drawNetwork(plot) {
+    const bounds = plot.getBoundingClientRect()
+    if (bounds.width === 0 || bounds.height === 0) return
+    const canvas = plot.querySelector('canvas')
+    const size = canvas.getBoundingClientRect()
+    const ratio = window.devicePixelRatio || 1
+    canvas.width = Math.ceil(size.width * ratio)
+    canvas.height = Math.ceil(size.height * ratio)
+    const context = canvas.getContext('2d')
+    context.scale(ratio, ratio)
+    context.lineCap = 'round'
+    context.strokeStyle = '#4d8241'
+    const target = plot.querySelector('.network-destination').getBoundingClientRect()
+    const rows = [...plot.querySelectorAll('.network-source')]
+    const canvasBox = canvas.getBoundingClientRect()
+    rows.forEach((row, index) => {
+      const amount = Number(row.dataset.amount)
+      if (!amount) return
+      const source = row.getBoundingClientRect()
+      const startX = source.right - canvasBox.left
+      const endX = target.left - canvasBox.left
+      const startY = source.top + source.height / 2 - canvasBox.top
+      const endY = target.top + target.height * ((index + 1) / (rows.length + 1)) - canvasBox.top
+      const gap = (endX - startX) * 0.5
+      context.lineWidth = amount * 2
+      context.beginPath()
+      context.moveTo(startX, startY)
+      context.bezierCurveTo(startX + gap, startY, endX - gap, endY, endX, endY)
+      context.stroke()
+    })
+  }
+  const networkObserver = new ResizeObserver(entries => {
+    for (const { target } of entries) drawNetwork(target)
+  })
+  for (const plot of networkPlots) networkObserver.observe(plot)
+  get('distribution-scale').textContent = 'Шкала 0–' + maxShipment + ' уп.'
+  const shipmentCards = [...document.querySelectorAll('[data-shipment]')]
+  const groupingButtons = [...document.querySelectorAll('[data-group]')]
+  for (const button of groupingButtons) button.addEventListener('click', () => {
+    const view = button.dataset.group
+    get('distribution-network').hidden = view !== 'network'
+    get('distribution-points').hidden = view !== 'point'
+    get('distribution-stores').hidden = view !== 'store'
+    get('distribution-scale').hidden = view === 'network'
+    for (const option of groupingButtons) option.setAttribute('aria-pressed', String(option === button))
+  })
+  function renderDistribution(plan) {
+    for (const card of shipmentCards) {
+      const key = card.dataset.shipment
+      const point = pointKeys.includes(key)
+      let total = 0
+      for (const row of card.querySelectorAll('[data-shipment-row]')) {
+        const other = row.dataset.shipmentRow
+        const amount = (point ? plan[other][key] : plan[key][other]) ?? 0
+        row.querySelector('b').textContent = shipmentAmount(amount)
+        row.querySelector('.chart-fill')?.style.setProperty('--portion', amount / maxShipment)
+        row.dataset.amount = String(amount)
+        total += amount
+      }
+      card.querySelector('.distribution-total b').textContent = shipmentAmount(total)
+      if (point) {
+        const [purchase, shortage] = card.querySelectorAll('.distribution-details-totals b')
+        purchase.textContent = shipmentAmount(plan[key].purchase)
+        shortage.textContent = shipmentAmount(plan[key].missing)
+        card.querySelector('.distribution-details-list').innerHTML = Object.entries(plan[key].deficits)
+          .map(([name, amount]) => `<li><span>${name}</span><b class="number">${shipmentAmount(amount)}</b></li>`).join('')
+      }
+    }
+    for (const plot of networkPlots) drawNetwork(plot)
+  }
+  function renderPlan() {
+    const plan = plans[period]
+    const after = period === 'after'
+    document.querySelector('[aria-label="План распределения"]').dataset.selected = period
+    get('plan-kicker').textContent = after ? 'Городской план №2' : 'Городской план №1'
+    get('plan-status').textContent = after ? approved ? 'Утверждён' : 'Черновик' : 'Устарел'
+    get('plan-status').classList.toggle('approved', after && approved)
+    get('approve').disabled = !after || approved
+    get('approve').textContent = after && approved ? 'План утверждён' : 'Утвердить план'
+    get('kpi-stock').textContent = after ? '14 уп.' : '18 уп.'
+    get('kpi-budget').textContent = after ? '890 ₽' : '860 ₽'
+    get('kpi-missing').textContent = after ? '7 уп.' : '4 уп.'
+    get('kpi-missing-caption').textContent = after ? 'После пересчёта' : 'До отзыва партии'
+    for (const button of document.querySelectorAll('[data-plan]')) button.setAttribute('aria-pressed', String(button.dataset.plan === period))
+    get('distribution-plan').textContent = after ? 'План №2 · после пересчёта' : 'План №1 · устарел'
+    renderDistribution(plan)
+  }
+  function showView() {
+    const hash = location.hash.slice(1)
+    const section = hash === 'route' || hash === 'comparison' ? hash : null
+    const view = hash === 'family' ? 'family' : hash === 'fund' || section ? 'fund' : 'about'
+    for (const name of ['about', 'fund', 'family']) get(name).hidden = name !== view
+    for (const link of document.querySelectorAll('[data-view-link]')) {
+      if (link.dataset.viewLink === view) link.setAttribute('aria-current', 'page')
+      else link.removeAttribute('aria-current')
+    }
+    if (section) get(section).scrollIntoView()
+    else window.scrollTo({top: 0, behavior: 'instant'})
+  }
+  for (const button of document.querySelectorAll('[data-plan]')) button.addEventListener('click', () => { period = button.dataset.plan; renderPlan() })
+  const confirmation = get('approval-confirm')
+  get('approve').addEventListener('click', () => { confirmation.returnValue = ''; confirmation.showModal() })
+  confirmation.addEventListener('close', () => {
+    if (confirmation.returnValue === 'approve') {
+      approved = true
+      renderPlan()
+    }
+  })
+
+  const stops = [
+    ['База', '07:00', 'Выезд с базы. Машина пуста.'],
+    ['Магазин 1', '07:17', 'Завершена погрузка 7 упаковок. В машине 7 упаковок.'],
+    ['Магазин 2', '07:28', 'Завершена погрузка 7 упаковок. В машине 14 упаковок.'],
+    ['Пункт А', '07:42', 'Завершена выгрузка 8 упаковок. В машине 6 упаковок.'],
+    ['Пункт Б', '07:53', 'Завершена выгрузка 6 упаковок. Машина пуста.'],
+    ['База', '08:12', 'Возвращение на базу. Рейс занял 72 минуты.']
+  ]
+  const elapsedMinutes = stops.map(([, time]) => {
+    const [hour, minute] = time.split(':').map(Number)
+    return (hour - 7) * 60 + minute
+  })
+  const routeMinutes = elapsedMinutes.at(-1)
+  let activeStop = 0
+  let timer = null
+  for (const [index, [name, time]] of stops.entries()) {
+    const item = document.createElement('li')
+    const button = document.createElement('button')
+    button.type = 'button'
+    button.className = 'route-step'
+    button.dataset.stop = String(index)
+    button.innerHTML = name + '<span class="step-time">' + time + ' МСК</span>'
+    button.addEventListener('click', () => { stopPlayback(); selectStop(index) })
+    item.append(button)
+    get('route-steps').append(item)
+  }
+  function selectStop(index) {
+    activeStop = index
+    for (const button of get('route-steps').querySelectorAll('button')) {
+      if (Number(button.dataset.stop) === index) button.setAttribute('aria-current', 'step')
+      else button.removeAttribute('aria-current')
+    }
+    get('stop-info').textContent = stops[index][2]
+    get('route-clock').textContent = elapsedMinutes[index] + ' из ' + routeMinutes + ' мин'
+    get('route-progress').style.setProperty('--portion', elapsedMinutes[index] / routeMinutes)
+    updatePlayLabel()
+  }
+  function updatePlayLabel() {
+    const canContinue = activeStop > 0 && activeStop < stops.length - 1
+    get('play-route').textContent = timer !== null ? 'Ⅱ Пауза' : canContinue ? '▶ Продолжить' : '▶ Воспроизвести'
+  }
+  function stopPlayback() {
+    if (timer !== null) clearInterval(timer)
+    timer = null
+    updatePlayLabel()
+  }
+  get('play-route').addEventListener('click', () => {
+    if (timer !== null) { stopPlayback(); return }
+    if (activeStop === stops.length - 1) selectStop(0)
+    timer = setInterval(() => {
+      selectStop(activeStop + 1)
+      if (activeStop === stops.length - 1) stopPlayback()
+    }, 1000)
+    updatePlayLabel()
+  })
+  for (const button of document.querySelectorAll('[data-window]')) button.addEventListener('click', () => {
+    stopPlayback()
+    selectStop(0)
+    const normal = button.dataset.window === 'normal'
+    button.parentElement.dataset.selected = button.dataset.window
+    for (const option of button.parentElement.querySelectorAll('button')) option.setAttribute('aria-pressed', String(option === button))
+    get('separate-time').textContent = normal ? '209 мин суммарно' : '237 мин суммарно'
+    get('joined-distance').textContent = normal ? '18 км' : 'Недоступен'
+    get('joined-time').textContent = normal ? '72 мин' : 'Окна забора несовместимы'
+    get('route-outcome').innerHTML = normal ? '<strong>−42 км</strong> для тех же 14 упаковок' : 'Все четыре отдельных рейса выполнимы.'
+    get('route-player').hidden = !normal
+  })
+  window.addEventListener('hashchange', stopPlayback)
+  selectStop(0)
+
+  const flowContent = {
+    store: ['Магазин подтверждает партию', 'Прогноз продаж подсказывает, сколько упаковок может остаться. Сотрудник проверяет пригодность продуктов и подтверждает количество к передаче.'],
+    fund: ['Фонд составляет план выдачи', 'Система учитывает срок годности, аллергены, хранение и бюджет. Координатор видит, что отправить из магазинов, что докупить и где остаётся дефицит.'],
+    family: ['Семья видит свой набор', 'После утверждения плана семья видит пункт выдачи, время передачи по плану, продукты в наборе и какие потребности ещё остались.']
+  }
+  const flowButtons = [...document.querySelectorAll('[data-flow]')]
+  for (const button of flowButtons) button.addEventListener('click', () => {
+    const step = button.dataset.flow
+    const [title, description] = flowContent[step]
+    get('flow').dataset.step = step
+    get('flow-title').textContent = title
+    get('flow-description').textContent = description
+    for (const option of flowButtons) option.setAttribute('aria-pressed', String(option === button))
+  })
+  const overviewButtons = [...document.querySelectorAll('[data-overview-plan]')]
+  const chartMax = Math.max(...Object.values(plans).flatMap(plan => [plan.a.missing, plan.b.missing]))
+  function renderOverviewPlan(which) {
+    for (const key of ['a', 'b']) {
+      const value = plans[which][key].missing
+      get('impact-value-' + key).textContent = value + ' уп.'
+      get('impact-bar-' + key).style.setProperty('--portion', value / chartMax)
+    }
+    for (const option of overviewButtons) option.setAttribute('aria-pressed', String(option.dataset.overviewPlan === which))
+    overviewButtons[0].parentElement.dataset.selected = which
+  }
+  for (const option of overviewButtons) option.addEventListener('click', () => renderOverviewPlan(option.dataset.overviewPlan))
+  get('overview-chart-scale').textContent = 'Шкала от 0 до ' + chartMax + ' упаковок'
+  const storeTotal = connections.reduce((total, [store, point]) => total + plans.after[store][point], 0)
+  const purchaseTotal = plans.after.a.purchase + plans.after.b.purchase
+  get('about-stock').textContent = storeTotal
+  get('about-bought').textContent = purchaseTotal
+  get('about-total').textContent = (storeTotal + purchaseTotal) + ' упаковки'
+  renderOverviewPlan('after')
+
+  window.addEventListener('hashchange', showView)
+  renderPlan()
+  showView()
+</script>
+</body>
+</html>

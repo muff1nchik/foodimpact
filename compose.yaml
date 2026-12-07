@@ -1,0 +1,44 @@
+name: foodimpact
+services:
+  db:
+    image: postgres:17.6
+    environment:
+      POSTGRES_USER: foodimpact
+      POSTGRES_PASSWORD: foodimpact # локальное демо на синтетике, не секрет
+      POSTGRES_DB: foodimpact
+    ports: ["127.0.0.1:${DB_PORT:-54329}:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U foodimpact"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://foodimpact:foodimpact@db:5432/foodimpact
+      GUEST_MODE: "${GUEST_MODE:-0}"
+      GUEST_COOKIE_SECURE: "${GUEST_COOKIE_SECURE:-0}"
+      GUEST_SESSION_LIMIT: "${GUEST_SESSION_LIMIT:-40}"
+      GUEST_SESSION_TTL_SECONDS: "${GUEST_SESSION_TTL_SECONDS:-86400}"
+      APP_NOW: "${APP_NOW:-2026-12-05T09:00:00+03:00}"
+    ports: ["127.0.0.1:${API_PORT:-8000}:8000"]
+    depends_on:
+      db: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  web:
+    build: ./frontend
+    ports: ["127.0.0.1:${WEB_PORT:-8080}:80"]
+    depends_on:
+      api: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/api/health"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  pgdata:

@@ -1,0 +1,64 @@
+[
+  {
+    "early_stopping_rows": 350,
+    "early_stopping_targets": [
+      "2026-10-05",
+      "2026-10-18"
+    ],
+    "evaluation_targets": [
+      "2026-10-19",
+      "2026-11-01"
+    ],
+    "models": {
+      "C2": {
+        "best_iteration": 747,
+        "feature_importance": {
+          "lag_1": 22.7268,
+          "lag_7": 27.6663,
+          "mean_7": 34.4559,
+          "weekday": 1.938,
+          "zero_rate_7": 13.213
+        },
+        "iterations_run": 797,
+        "trees_used": 747
+      }
+    },
+    "train_rows": 2975,
+    "train_targets": [
+      "2026-06-08",
+      "2026-10-04"
+    ],
+    "window": 1
+  },
+  {
+    "early_stopping_rows": 350,
+    "early_stopping_targets": [
+      "2026-10-19",
+      "2026-11-01"
+    ],
+    "evaluation_targets": [
+      "2026-11-02",
+      "2026-11-15"
+    ],
+    "models": {
+      "C2": {
+        "best_iteration": 701,
+        "feature_importance": {
+          "lag_1": 23.2658,
+          "lag_7": 34.6907,
+          "mean_7": 27.6878,
+          "weekday": 2.9113,
+          "zero_rate_7": 11.4444
+        },
+        "iterations_run": 751,
+        "trees_used": 701
+      }
+    },
+    "train_rows": 3325,
+    "train_targets": [
+      "2026-06-08",
+      "2026-10-18"
+    ],
+    "window": 2
+  }
+]

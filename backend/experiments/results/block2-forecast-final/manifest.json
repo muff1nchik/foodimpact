@@ -1,0 +1,23 @@
+{
+  "command": "uv run python -m experiments.forecast_final.run --out <каталог>",
+  "cpu": "Apple M1 Pro",
+  "cpu_count": 8,
+  "packages": {
+    "catboost": "1.2.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1"
+  },
+  "platform": "Darwin arm64",
+  "python": "3.12.2",
+  "source_sha256": {
+    "app/forecast.py": "7c1d599e9b616abc28cc1f4c8b972e381730c3095e16cc25c623e3baa095ff6f",
+    "experiments/backtest.py": "5e1779c31ac38552b119259313f543aee7942cd730b0896d1abcb402e4b3ef65",
+    "experiments/forecast_final/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/forecast_final/run.py": "cb1f52fc82dc193c1b67383ecc98d8c1058dec37cb751e582931619379b978e0",
+    "experiments/forecast_h1/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/forecast_h1/model.py": "c4a9109f8e85d23ef2b42cac67a6528b6a79344a89661a688d149c9c6de62bcc",
+    "experiments/forecast_h1/run.py": "250a567ffdd86c22bc25a49e0ff9288e5dc4af320f6f2bec5eff44f660876da0"
+  },
+  "uv_lock_sha256": "96ef69cbfaf2638eeb219cacb879837fc0e2a75614557cc5b229f40d5bf90802"
+}
