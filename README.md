@@ -10,21 +10,9 @@ FoodImpact AI помогает фонду «Выручаем» спланиро�
 
 ## Путь продуктов от магазина до семьи
 
-```mermaid
-flowchart TD
-    accTitle: От излишка в магазине до набора семьи
-    accDescr: Магазин подтверждает продукты. Фонд собирает план, при необходимости добавляет закупки и утверждает наборы. Семья узнаёт, что и где получит.
-    Store["Магазин<br/>Подтверждает продукты"]
-    Fund["Фонд<br/>Распределяет и докупает"]
-    Pickup["Пункт выдачи<br/>Место передачи набора"]
-    Family["Семья<br/>Видит набор и время"]
-    Store --> Fund --> Pickup --> Family
-    classDef primary fill:#dcebd6,stroke:#487353,color:#162d1d
-    classDef support fill:#f7f2e7,stroke:#8a826d,color:#27261e
-    class Store,Fund,Family primary
-    class Pickup support
-    linkStyle default stroke:#617466,stroke-width:2px
-```
+![Путь продуктов от подтверждения в магазине до набора семьи](docs/readme/food-flow.svg)
+
+[Исходник Mermaid](docs/readme/food-flow.mmd)
 
 - **Магазин** видит остаток и оценку излишка. Сотрудник проверяет пригодность партии, подтверждает нужное количество или отзывает его, если ситуация изменилась.
 - **Фонд** видит бюджет, партии от нескольких магазинов и потребности семей. Он может сравнить черновики, посмотреть потоки по пунктам выдачи и утвердить новый план.
@@ -77,45 +65,17 @@ flowchart TD
 
 У CatBoost C2 средняя ошибка на **15,7% ниже** в этой выборке. MAE указана в нормализованных единицах датасета. На вкладке «Прогноз на реальных продажах» можно сравнить факт и оба прогноза для пяти примеров. Метрики над графиком относятся ко всей выборке из 1 000 пар.
 
-```mermaid
-flowchart TD
-    accTitle: От реальных продаж до графика в демо
-    accDescr: Офлайн эксперимент читает реальные продажи Dingdong, сравнивает два метода, сохраняет прогнозы и метрики. Браузер фонда показывает данные из готовой сборки.
-    Retail["FreshRetailNet-50K<br/>Реальные продажи"]
-    Eval["Офлайн эксперимент<br/>FourWeekMean и CatBoost C2"]
-    Report["Прогнозы и метрики<br/>CSV и JSON"]
-    Screen["Вкладка фонда<br/>График из файла сборки"]
-    Retail --> Eval --> Report --> Screen
-    classDef primary fill:#dcebd6,stroke:#487353,color:#162d1d
-    classDef support fill:#f7f2e7,stroke:#8a826d,color:#27261e
-    class Eval,Screen primary
-    class Retail,Report support
-    linkStyle default stroke:#617466,stroke-width:2px
-```
+![Подготовка прогноза. Реальные продажи, офлайн эксперимент, прогнозы и метрики, экран фонда](docs/readme/forecast-flow.svg)
+
+[Исходник Mermaid](docs/readme/forecast-flow.mmd)
 
 Обученный CatBoost используется в исследовании. Рабочий план фонда опирается на партии, которые подтвердил магазин. Семьи, запасы, бюджет закупок и рейсы в демо смоделированы. Влияние на реальные списания и объём выданной помощи предстоит проверить в пилоте.
 
 ## Техническая архитектура
 
-```mermaid
-flowchart TD
-    accTitle: Архитектура веб-приложения FoodImpact AI
-    accDescr: Браузер подключается по HTTPS к Caddy. Nginx отдаёт React и передаёт API запросы в FastAPI. FastAPI проверяет план и работает с PostgreSQL.
-    Browser["Браузер<br/>React и TypeScript"]
-    Caddy["Caddy<br/>Вход на VPS"]
-    Web["Nginx<br/>Файлы интерфейса"]
-    API["FastAPI<br/>Партии, планы, бюджет"]
-    DB[("PostgreSQL<br/>Данные демо")]
-    Browser -->|HTTPS| Caddy
-    Caddy --> Web
-    Web -->|/api/| API
-    API -->|SQLAlchemy| DB
-    classDef primary fill:#dcebd6,stroke:#487353,color:#162d1d
-    classDef support fill:#f7f2e7,stroke:#8a826d,color:#27261e
-    class Browser,API primary
-    class Caddy,Web,DB support
-    linkStyle default stroke:#617466,stroke-width:2px
-```
+![Браузер с React подключается через Caddy к Nginx. FastAPI обрабатывает запросы и работает с PostgreSQL](docs/readme/system-architecture.svg)
+
+[Исходник Mermaid](docs/readme/system-architecture.mmd)
 
 - **Интерфейс.** Vite собирает приложение React и TypeScript. В браузере работают три кабинета, карта потоков и сравнение рейсов. [Код интерфейса](frontend/src).
 - **API и данные.** FastAPI на Python 3.12 проверяет и утверждает планы. SQLAlchemy работает с PostgreSQL 17, Alembic применяет миграции. [Код API](backend/app), [миграции](backend/migrations).

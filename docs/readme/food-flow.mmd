@@ -1,0 +1,29 @@
+---
+config:
+  theme: base
+  htmlLabels: false
+  fontFamily: Arial, sans-serif
+  themeVariables:
+    fontFamily: Arial, sans-serif
+    fontSize: 16px
+    edgeLabelBackground: '#f7f2e7'
+    textColor: '#162d1d'
+  flowchart:
+    htmlLabels: false
+    padding: 28
+    rankSpacing: 36
+    diagramPadding: 12
+---
+flowchart TD
+    accTitle: От излишка в магазине до набора семьи
+    accDescr: Магазин подтверждает продукты. Фонд собирает план, при необходимости добавляет закупки и утверждает наборы. Семья узнаёт, что и где получит.
+    Store["Магазин<br/>Подтверждает продукты"]
+    Fund["Фонд<br/>Распределяет и докупает"]
+    Pickup["Пункт выдачи<br/>Место передачи набора"]
+    Family["Семья<br/>Видит набор и время"]
+    Store --> Fund --> Pickup --> Family
+    classDef primary fill:#dcebd6,stroke:#487353,color:#162d1d
+    classDef support fill:#f7f2e7,stroke:#8a826d,color:#27261e
+    class Store,Fund,Family primary
+    class Pickup support
+    linkStyle default stroke:#617466,stroke-width:2px
